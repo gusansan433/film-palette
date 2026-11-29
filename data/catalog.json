@@ -407333,10 +407333,895 @@
       "kind": "film",
       "photographer": "Chris",
       "sourceLabel": "维基共享资源",
-      "contentHash": "fe8ffcfbdf89fc0fc1fc0fc0f80f80100000"
+      "contentHash": "fe8ffcfbdf89fc0fc1fc0fc0f80f80100000",
+      "category": "film",
+      "people": "none",
+      "subjects": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "2b1381be-3c9f-49c8-ba0b-ae7958184e8f",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2b1381be-3c9f-49c8-ba0b-ae7958184e8f.jpg",
+      "thumbUrl": "/stills/2b1381be-3c9f-49c8-ba0b-ae7958184e8f.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_83182",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_83182",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#d7a762",
+          "rgb": [
+            215,
+            167,
+            98
+          ],
+          "ratio": 0.3704427083333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ce9d5b",
+          "rgb": [
+            206,
+            157,
+            91
+          ],
+          "ratio": 0.21278211805555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#dfaf67",
+          "rgb": [
+            223,
+            175,
+            103
+          ],
+          "ratio": 0.1796875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bd824d",
+          "rgb": [
+            189,
+            130,
+            77
+          ],
+          "ratio": 0.1482204861111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a5653d",
+          "rgb": [
+            165,
+            101,
+            61
+          ],
+          "ratio": 0.0888671875,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:37.607Z",
+      "fileKey": "archive:mma_dress_83182",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "bb9bb9bb9bb9bb9bb9b99b98b98b98b98b98",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "1dab31d4-ae94-4a60-9516-50d3628f0855",
+      "title": "Ad marginem (1930) painting high",
+      "titleEn": "Ad marginem (1930) painting high",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/1dab31d4-ae94-4a60-9516-50d3628f0855.jpg",
+      "thumbUrl": "/stills/1dab31d4-ae94-4a60-9516-50d3628f0855.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/3590286/illustration-image-abstract-art",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "brown",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#a19579",
+          "rgb": [
+            161,
+            149,
+            121
+          ],
+          "ratio": 0.2799479166666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#8c8067",
+          "rgb": [
+            140,
+            128,
+            103
+          ],
+          "ratio": 0.21983506944444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#aea78b",
+          "rgb": [
+            174,
+            167,
+            139
+          ],
+          "ratio": 0.2026909722222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#6e614f",
+          "rgb": [
+            110,
+            97,
+            79
+          ],
+          "ratio": 0.1618923611111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#50312b",
+          "rgb": [
+            80,
+            49,
+            43
+          ],
+          "ratio": 0.13563368055555555,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:40.070Z",
+      "fileKey": "openverse:abe47d49-9586-4e81-97fe-87abb1289a73",
+      "kind": "photo",
+      "photographer": "Ad marginem",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "7f27fe39e30f70f78c7de7de49e33c63c438",
+      "category": "painting",
+      "subjects": []
+    },
+    {
+      "id": "379fa842-78db-4ee8-bc05-5c304c4c2e96",
+      "title": "Dräkt, fransk. Två stående kvinnor i helfigur. Fransk Costume.",
+      "titleEn": "Dräkt, fransk. Två stående kvinnor i helfigur. Fransk Costume.",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/379fa842-78db-4ee8-bc05-5c304c4c2e96.jpg",
+      "thumbUrl": "/stills/379fa842-78db-4ee8-bc05-5c304c4c2e96.jpg",
+      "pageUrl": "https://archive.org/details/arkivkopia.se-aboaka-1160",
+      "author": "Åbo Akademis bildsamlingar",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/arkivkopia.se-aboaka-1160",
+      "buckets": [
+        "yellow",
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#e6d8bb",
+          "rgb": [
+            230,
+            216,
+            187
+          ],
+          "ratio": 0.5687934027777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#bcb095",
+          "rgb": [
+            188,
+            176,
+            149
+          ],
+          "ratio": 0.1880425347222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#eee1c8",
+          "rgb": [
+            238,
+            225,
+            200
+          ],
+          "ratio": 0.12141927083333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#7f755b",
+          "rgb": [
+            127,
+            117,
+            91
+          ],
+          "ratio": 0.099609375,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f2f3f2",
+          "rgb": [
+            242,
+            243,
+            242
+          ],
+          "ratio": 0.022135416666666668,
+          "bucket": "white"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:43.442Z",
+      "fileKey": "archive:arkivkopia.se-aboaka-1160",
+      "kind": "photo",
+      "photographer": "Åbo Akademis bildsamlingar",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f7fe0ff0ff0ff0ff37f17f93f33f23e03e03",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "956e1c78-24ce-4304-a906-7c6389a42d43",
+      "title": "Vintage Scene and Peasant Children Dancing (painting pair)",
+      "titleEn": "Vintage Scene and Peasant Children Dancing (painting pair)",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/956e1c78-24ce-4304-a906-7c6389a42d43.jpg",
+      "thumbUrl": "/stills/956e1c78-24ce-4304-a906-7c6389a42d43.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1958.175-vintage-scene-and-pe",
+      "author": "Le Nain (French)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#3f3628",
+          "rgb": [
+            63,
+            54,
+            40
+          ],
+          "ratio": 0.2778862847222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#28251b",
+          "rgb": [
+            40,
+            37,
+            27
+          ],
+          "ratio": 0.2749565972222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#635540",
+          "rgb": [
+            99,
+            85,
+            64
+          ],
+          "ratio": 0.2642144097222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#857962",
+          "rgb": [
+            133,
+            121,
+            98
+          ],
+          "ratio": 0.1618923611111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#fefefb",
+          "rgb": [
+            254,
+            254,
+            251
+          ],
+          "ratio": 0.021050347222222224,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:44.549Z",
+      "fileKey": "archive:clevelandart-1958.175-vintage-scene-and-pe",
+      "kind": "photo",
+      "photographer": "Le Nain (French)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "063f71e20090011fff17f03f01f00f32ce00",
+      "category": "painting",
+      "people": "crowd",
+      "subjects": []
+    },
+    {
+      "id": "f88365cf-1c40-434d-afe6-b736283ea037",
+      "title": "Overdoor Painting",
+      "titleEn": "Overdoor Painting",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/f88365cf-1c40-434d-afe6-b736283ea037.jpg",
+      "thumbUrl": "/stills/f88365cf-1c40-434d-afe6-b736283ea037.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1944.466.1-overdoor-painting",
+      "author": "Pierre Rousseau (French, 1751–1829)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#b7ab8c",
+          "rgb": [
+            183,
+            171,
+            140
+          ],
+          "ratio": 0.2671440972222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#b78f5c",
+          "rgb": [
+            183,
+            143,
+            92
+          ],
+          "ratio": 0.2545572916666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ad9a76",
+          "rgb": [
+            173,
+            154,
+            118
+          ],
+          "ratio": 0.20128038194444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a88353",
+          "rgb": [
+            168,
+            131,
+            83
+          ],
+          "ratio": 0.1859809027777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#8c673a",
+          "rgb": [
+            140,
+            103,
+            58
+          ],
+          "ratio": 0.0910373263888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:45.855Z",
+      "fileKey": "archive:clevelandart-1944.466.1-overdoor-painting",
+      "kind": "photo",
+      "photographer": "Pierre Rousseau (French, 1751–1829)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "000e76f777f7663e6966676273676e760000",
+      "category": "painting",
+      "subjects": []
+    },
+    {
+      "id": "0bbc810a-1b3c-4b61-9e1b-460a38d5e7b7",
+      "title": "Portrait of Marie Karolina Anna, Countess Thun",
+      "titleEn": "Portrait of Marie Karolina Anna, Countess Thun",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/0bbc810a-1b3c-4b61-9e1b-460a38d5e7b7.jpg",
+      "thumbUrl": "/stills/0bbc810a-1b3c-4b61-9e1b-460a38d5e7b7.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1942.1142-portrait-of-maria-wi",
+      "author": "Heinrich Friedrich Füger (German, 1751–1818)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "yellow",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#2c2a23",
+          "rgb": [
+            44,
+            42,
+            35
+          ],
+          "ratio": 0.2985026041666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#3f3c2f",
+          "rgb": [
+            63,
+            60,
+            47
+          ],
+          "ratio": 0.2710503472222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#615a41",
+          "rgb": [
+            97,
+            90,
+            65
+          ],
+          "ratio": 0.169921875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#cac6a7",
+          "rgb": [
+            202,
+            198,
+            167
+          ],
+          "ratio": 0.13075086805555555,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#827f6c",
+          "rgb": [
+            130,
+            127,
+            108
+          ],
+          "ratio": 0.12977430555555555,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:47.017Z",
+      "fileKey": "archive:clevelandart-1942.1142-portrait-of-maria-wi",
+      "kind": "photo",
+      "photographer": "Heinrich Friedrich Füger (German, 1751–1818)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "20006006007c0fc0f81f81f81fc0780f0030",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "eaf60c50-09ff-40e0-975f-d27121c66ae4",
+      "title": "Rocky, Wooded Landscape with a Dell and Weir",
+      "titleEn": "Rocky, Wooded Landscape with a Dell and Weir",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/eaf60c50-09ff-40e0-975f-d27121c66ae4.jpg",
+      "thumbUrl": "/stills/eaf60c50-09ff-40e0-975f-d27121c66ae4.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1984.59-rocky-wooded-landsca",
+      "author": "Thomas Gainsborough (British, 1727–1788)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "gray",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#3a3428",
+          "rgb": [
+            58,
+            52,
+            40
+          ],
+          "ratio": 0.3637152777777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#58513c",
+          "rgb": [
+            88,
+            81,
+            60
+          ],
+          "ratio": 0.1904296875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#999988",
+          "rgb": [
+            153,
+            153,
+            136
+          ],
+          "ratio": 0.1789279513888889,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b5b09b",
+          "rgb": [
+            181,
+            176,
+            155
+          ],
+          "ratio": 0.1552734375,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#79735a",
+          "rgb": [
+            121,
+            115,
+            90
+          ],
+          "ratio": 0.11165364583333333,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:48.984Z",
+      "fileKey": "archive:clevelandart-1984.59-rocky-wooded-landsca",
+      "kind": "photo",
+      "photographer": "Thomas Gainsborough (British, 1727–1788)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffffff3ff1ff1fe0fc008000200101000000",
+      "category": "photo",
+      "people": "none",
+      "subjects": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "cbe680d3-1155-4f09-8364-a9fafe5cde6b",
+      "title": "Portrait of Louis-Philippe, Duke of Orléans, later King of the French",
+      "titleEn": "Portrait of Louis-Philippe, Duke of Orléans, later King of the French",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/cbe680d3-1155-4f09-8364-a9fafe5cde6b.jpg",
+      "thumbUrl": "/stills/cbe680d3-1155-4f09-8364-a9fafe5cde6b.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1953.322-portrait-of-louis-ph",
+      "author": "Richard Cosway (British, 1742–1821)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "white",
+        "brown",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#dfdddd",
+          "rgb": [
+            223,
+            221,
+            221
+          ],
+          "ratio": 0.4262152777777778,
+          "bucket": "white"
+        },
+        {
+          "hex": "#1e1c18",
+          "rgb": [
+            30,
+            28,
+            24
+          ],
+          "ratio": 0.3325737847222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bbb4ad",
+          "rgb": [
+            187,
+            180,
+            173
+          ],
+          "ratio": 0.11328125,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#7a7974",
+          "rgb": [
+            122,
+            121,
+            116
+          ],
+          "ratio": 0.0693359375,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#464038",
+          "rgb": [
+            70,
+            64,
+            56
+          ],
+          "ratio": 0.05859375,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:50.515Z",
+      "fileKey": "archive:clevelandart-1953.322-portrait-of-louis-ph",
+      "kind": "photo",
+      "photographer": "Richard Cosway (British, 1742–1821)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffffff9f12e0f40f80f80d80d00c401e1fff",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "6bc0af9c-f101-44f9-b47c-1cfe995579f1",
+      "title": "Portrait of a Man",
+      "titleEn": "Portrait of a Man",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/6bc0af9c-f101-44f9-b47c-1cfe995579f1.jpg",
+      "thumbUrl": "/stills/6bc0af9c-f101-44f9-b47c-1cfe995579f1.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-2012.57.1-portrait-of-a-man",
+      "author": "Thomas Hazlehurst (British, c. 1740-c. 1821)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "black"
+      ],
+      "palette": [
+        {
+          "hex": "#b7b5b7",
+          "rgb": [
+            183,
+            181,
+            183
+          ],
+          "ratio": 0.2468532986111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#161418",
+          "rgb": [
+            22,
+            20,
+            24
+          ],
+          "ratio": 0.2269965277777778,
+          "bucket": "black"
+        },
+        {
+          "hex": "#8f968b",
+          "rgb": [
+            143,
+            150,
+            139
+          ],
+          "ratio": 0.2082248263888889,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#403c36",
+          "rgb": [
+            64,
+            60,
+            54
+          ],
+          "ratio": 0.17176649305555555,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#69726a",
+          "rgb": [
+            105,
+            114,
+            106
+          ],
+          "ratio": 0.14615885416666666,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:51.562Z",
+      "fileKey": "archive:clevelandart-2012.57.1-portrait-of-a-man",
+      "kind": "photo",
+      "photographer": "Thomas Hazlehurst (British, c. 1740-c. 1821)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fcffe3ffdffdbfeb7e82e83e816800c00e00",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "people"
+      ]
+    },
+    {
+      "id": "dc7111c1-8c0d-4c81-b16b-5abc18c6b7ce",
+      "title": "General Jean-Baptiste Kléber and Egyptian Family (Sketches for \"The Battle of the Pyramids\")",
+      "titleEn": "General Jean-Baptiste Kléber and Egyptian Family (Sketches for \"The Battle of the Pyramids\")",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/dc7111c1-8c0d-4c81-b16b-5abc18c6b7ce.jpg",
+      "thumbUrl": "/stills/dc7111c1-8c0d-4c81-b16b-5abc18c6b7ce.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1972.17-general-jean-baptist",
+      "author": "Antoine-Jean Gros (French, 1771–1835)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#774f27",
+          "rgb": [
+            119,
+            79,
+            39
+          ],
+          "ratio": 0.2612847222222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#4f432c",
+          "rgb": [
+            79,
+            67,
+            44
+          ],
+          "ratio": 0.2433810763888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8d6737",
+          "rgb": [
+            141,
+            103,
+            55
+          ],
+          "ratio": 0.23567708333333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6d5a3a",
+          "rgb": [
+            109,
+            90,
+            58
+          ],
+          "ratio": 0.1904296875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a78a53",
+          "rgb": [
+            167,
+            138,
+            83
+          ],
+          "ratio": 0.06922743055555555,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:54.025Z",
+      "fileKey": "archive:clevelandart-1972.17-general-jean-baptist",
+      "kind": "photo",
+      "photographer": "Antoine-Jean Gros (French, 1771–1835)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0406e0ff0fb2e00c819c29d39f31fb3ecff8",
+      "category": "photo",
+      "people": "crowd",
+      "subjects": []
+    },
+    {
+      "id": "84eccf43-90ad-4301-9419-0dc55c63bea1",
+      "title": "Sketch of Anatomical Sculpture (recto) Sketch of Madame Cézanne (verso)",
+      "titleEn": "Sketch of Anatomical Sculpture (recto) Sketch of Madame Cézanne (verso)",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/84eccf43-90ad-4301-9419-0dc55c63bea1.jpg",
+      "thumbUrl": "/stills/84eccf43-90ad-4301-9419-0dc55c63bea1.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1958.14-sketch-of-anatomical",
+      "author": "Paul Cezanne (French, 1839–1906)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#e3dbc8",
+          "rgb": [
+            227,
+            219,
+            200
+          ],
+          "ratio": 0.4994574652777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d4cab5",
+          "rgb": [
+            212,
+            202,
+            181
+          ],
+          "ratio": 0.2290581597222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#beb49e",
+          "rgb": [
+            190,
+            180,
+            158
+          ],
+          "ratio": 0.15169270833333334,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a59980",
+          "rgb": [
+            165,
+            153,
+            128
+          ],
+          "ratio": 0.07562934027777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#f9f6ed",
+          "rgb": [
+            249,
+            246,
+            237
+          ],
+          "ratio": 0.04416232638888889,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-11-29T04:23:55.038Z",
+      "fileKey": "archive:clevelandart-1958.14-sketch-of-anatomical",
+      "kind": "photo",
+      "photographer": "Paul Cézanne",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "02007807f07f07f87b0ff07f67fc7f93ba7f"
     }
   ],
-  "lastIngestDate": "2026-11-28",
+  "lastIngestDate": "2026-11-29",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -415280,7 +416165,22 @@
     "archive:mma_frets_from_chippendale_drawings_vol_ii_390675",
     "archive:clevelandart-2011.47-portrait-of-a-woman",
     "archive:clevelandart-2012.30-self-portrait-with-f",
-    "File:Undulating landscape NE of Greetham, aerial 2020 - geograph.org.uk - 6611948.jpg"
+    "File:Undulating landscape NE of Greetham, aerial 2020 - geograph.org.uk - 6611948.jpg",
+    "archive:mma_dress_83182",
+    "openverse:abe47d49-9586-4e81-97fe-87abb1289a73",
+    "archive:arkivkopia.se-aboaka-1160",
+    "archive:clevelandart-1958.175-vintage-scene-and-pe",
+    "archive:clevelandart-1944.466.1-overdoor-painting",
+    "archive:clevelandart-1942.1142-portrait-of-maria-wi",
+    "archive:clevelandart-1942.1152-portrait-of-a-woman",
+    "archive:clevelandart-1984.59-rocky-wooded-landsca",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1935-11-10",
+    "archive:clevelandart-1953.322-portrait-of-louis-ph",
+    "archive:clevelandart-2012.57.1-portrait-of-a-man",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1935-10-12",
+    "archive:dr_composite-text-reynolds-outline-of-science-and-art-outlines-of-geology-0848015",
+    "archive:clevelandart-1972.17-general-jean-baptist",
+    "archive:clevelandart-1958.14-sketch-of-anatomical"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -420130,6 +421030,17 @@
     "77e70e60e70e70e70e70e70e60e706706406",
     "7fe7fe7fe7fe7ff7f97b0700600400c00f00",
     "0fc1fe13f37f3ff3df70f4034022060041e4",
-    "fe8ffcfbdf89fc0fc1fc0fc0f80f80100000"
+    "fe8ffcfbdf89fc0fc1fc0fc0f80f80100000",
+    "bb9bb9bb9bb9bb9bb9b99b98b98b98b98b98",
+    "7f27fe39e30f70f78c7de7de49e33c63c438",
+    "f7fe0ff0ff0ff0ff37f17f93f33f23e03e03",
+    "063f71e20090011fff17f03f01f00f32ce00",
+    "000e76f777f7663e6966676273676e760000",
+    "20006006007c0fc0f81f81f81fc0780f0030",
+    "ffffff3ff1ff1fe0fc008000200101000000",
+    "ffffff9f12e0f40f80f80d80d00c401e1fff",
+    "fcffe3ffdffdbfeb7e82e83e816800c00e00",
+    "0406e0ff0fb2e00c819c29d39f31fb3ecff8",
+    "02007807f07f07f87b0ff07f67fc7f93ba7f"
   ]
 }
