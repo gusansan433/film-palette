@@ -408218,10 +408218,334 @@
       "kind": "photo",
       "photographer": "Paul Cézanne",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "02007807f07f07f87b0ff07f67fc7f93ba7f"
+      "contentHash": "02007807f07f07f87b0ff07f67fc7f93ba7f",
+      "category": "painting",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "c5ed1ee1-1445-4600-b478-57be0c520a1a",
+      "title": "Wedding dress",
+      "titleEn": "Wedding dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c5ed1ee1-1445-4600-b478-57be0c520a1a.jpg",
+      "thumbUrl": "/stills/c5ed1ee1-1445-4600-b478-57be0c520a1a.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_109231",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_109231",
+      "buckets": [
+        "yellow",
+        "green",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#c8c2aa",
+          "rgb": [
+            200,
+            194,
+            170
+          ],
+          "ratio": 0.2916666666666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d2d2c3",
+          "rgb": [
+            210,
+            210,
+            195
+          ],
+          "ratio": 0.2723524305555556,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#bdaa74",
+          "rgb": [
+            189,
+            170,
+            116
+          ],
+          "ratio": 0.17100694444444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e5e8e1",
+          "rgb": [
+            229,
+            232,
+            225
+          ],
+          "ratio": 0.14908854166666666,
+          "bucket": "green"
+        },
+        {
+          "hex": "#9d7f44",
+          "rgb": [
+            157,
+            127,
+            68
+          ],
+          "ratio": 0.11588541666666667,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-11-30T04:57:49.412Z",
+      "fileKey": "archive:mma_wedding_dress_109231",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ff7ff3fe3f83f87f80f00f00fa1fc1fc1b01",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "cff306ec-c66e-44bc-aaf9-4d945a617a35",
+      "title": "Sideboard",
+      "titleEn": "Sideboard",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/cff306ec-c66e-44bc-aaf9-4d945a617a35.jpg",
+      "thumbUrl": "/stills/cff306ec-c66e-44bc-aaf9-4d945a617a35.jpg",
+      "pageUrl": "https://archive.org/details/mma_sideboard_13475",
+      "author": "Alexander Roux",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_sideboard_13475",
+      "buckets": [
+        "red",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#f5f2f0",
+          "rgb": [
+            245,
+            242,
+            240
+          ],
+          "ratio": 0.3076171875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#5a312d",
+          "rgb": [
+            90,
+            49,
+            45
+          ],
+          "ratio": 0.2776692708333333,
+          "bucket": "red"
+        },
+        {
+          "hex": "#894537",
+          "rgb": [
+            137,
+            69,
+            55
+          ],
+          "ratio": 0.2693142361111111,
+          "bucket": "red"
+        },
+        {
+          "hex": "#2b1614",
+          "rgb": [
+            43,
+            22,
+            20
+          ],
+          "ratio": 0.0730251736111111,
+          "bucket": "red"
+        },
+        {
+          "hex": "#a58579",
+          "rgb": [
+            165,
+            133,
+            121
+          ],
+          "ratio": 0.07237413194444445,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-11-30T04:57:51.183Z",
+      "fileKey": "archive:mma_sideboard_13475",
+      "kind": "photo",
+      "photographer": "Alexander Roux",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f9fe07e07e07e07c03803801801801801801",
+      "category": "photo",
+      "subjects": [
+        "design"
+      ]
+    },
+    {
+      "id": "c0eacbc0-668c-4dcb-826d-b144a6469018",
+      "title": "Chest of Drawers, from Chippendale Drawings, Vol. II",
+      "titleEn": "Chest of Drawers, from Chippendale Drawings, Vol. II",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c0eacbc0-668c-4dcb-826d-b144a6469018.jpg",
+      "thumbUrl": "/stills/c0eacbc0-668c-4dcb-826d-b144a6469018.jpg",
+      "pageUrl": "https://archive.org/details/mma_chest_of_drawers_from_chippendale_drawings_vol_ii_390651",
+      "author": "Thomas Chippendale",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_chest_of_drawers_from_chippendale_drawings_vol_ii_390651",
+      "buckets": [
+        "yellow",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#dad3bc",
+          "rgb": [
+            218,
+            211,
+            188
+          ],
+          "ratio": 0.3218315972222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e2dbc5",
+          "rgb": [
+            226,
+            219,
+            197
+          ],
+          "ratio": 0.3190104166666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c6c2ac",
+          "rgb": [
+            198,
+            194,
+            172
+          ],
+          "ratio": 0.22276475694444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a2a091",
+          "rgb": [
+            162,
+            160,
+            145
+          ],
+          "ratio": 0.08919270833333333,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#314363",
+          "rgb": [
+            49,
+            67,
+            99
+          ],
+          "ratio": 0.047200520833333336,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-11-30T04:57:52.110Z",
+      "fileKey": "archive:mma_chest_of_drawers_from_chippendale_drawings_vol_ii_390651",
+      "kind": "photo",
+      "photographer": "Thomas Chippendale",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "000fe0fe0fe1fe1fe0fe0fe0fe0fc3fcffcf",
+      "category": "photo",
+      "subjects": [
+        "design"
+      ]
+    },
+    {
+      "id": "8db9fc35-7b8d-4758-ac37-68a18dd16f95",
+      "title": "Le café de nuit (The",
+      "titleEn": "Le café de nuit (The",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/8db9fc35-7b8d-4758-ac37-68a18dd16f95.jpg",
+      "thumbUrl": "/stills/8db9fc35-7b8d-4758-ac37-68a18dd16f95.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/537428/free-illustration-image-van-gogh-cafe",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "brown",
+        "red",
+        "green"
+      ],
+      "palette": [
+        {
+          "hex": "#8a6e24",
+          "rgb": [
+            138,
+            110,
+            36
+          ],
+          "ratio": 0.2912326388888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bf9c2a",
+          "rgb": [
+            191,
+            156,
+            42
+          ],
+          "ratio": 0.2253689236111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#782b19",
+          "rgb": [
+            120,
+            43,
+            25
+          ],
+          "ratio": 0.1801215277777778,
+          "bucket": "red"
+        },
+        {
+          "hex": "#c9bc60",
+          "rgb": [
+            201,
+            188,
+            96
+          ],
+          "ratio": 0.154296875,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#214339",
+          "rgb": [
+            33,
+            67,
+            57
+          ],
+          "ratio": 0.1489800347222222,
+          "bucket": "green"
+        }
+      ],
+      "addedAt": "2026-11-30T04:58:20.267Z",
+      "fileKey": "openverse:9a4c38e9-cb72-45f0-b7ce-a164f60abaef",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "000021c212803c83d873070ef07fcfffffff"
     }
   ],
-  "lastIngestDate": "2026-11-29",
+  "lastIngestDate": "2026-11-30",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -416180,7 +416504,12 @@
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1935-10-12",
     "archive:dr_composite-text-reynolds-outline-of-science-and-art-outlines-of-geology-0848015",
     "archive:clevelandart-1972.17-general-jean-baptist",
-    "archive:clevelandart-1958.14-sketch-of-anatomical"
+    "archive:clevelandart-1958.14-sketch-of-anatomical",
+    "archive:mma_wedding_dress_109231",
+    "archive:mma_two_french_chairs_in_chippendale_drawings_vol_i_390492",
+    "archive:mma_sideboard_13475",
+    "archive:mma_chest_of_drawers_from_chippendale_drawings_vol_ii_390651",
+    "openverse:9a4c38e9-cb72-45f0-b7ce-a164f60abaef"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -421041,6 +421370,10 @@
     "ffffff9f12e0f40f80f80d80d00c401e1fff",
     "fcffe3ffdffdbfeb7e82e83e816800c00e00",
     "0406e0ff0fb2e00c819c29d39f31fb3ecff8",
-    "02007807f07f07f87b0ff07f67fc7f93ba7f"
+    "02007807f07f07f87b0ff07f67fc7f93ba7f",
+    "ff7ff3fe3f83f87f80f00f00fa1fc1fc1b01",
+    "f9fe07e07e07e07c03803801801801801801",
+    "000fe0fe0fe1fe1fe0fe0fe0fe0fc3fcffcf",
+    "000021c212803c83d873070ef07fcfffffff"
   ]
 }
