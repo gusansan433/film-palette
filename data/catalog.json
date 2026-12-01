@@ -408542,10 +408542,735 @@
       "kind": "photo",
       "photographer": "rawpixel",
       "sourceLabel": "Rawpixel",
-      "contentHash": "000021c212803c83d873070ef07fcfffffff"
+      "contentHash": "000021c212803c83d873070ef07fcfffffff",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "b0f8f10c-5c32-49cc-b1b6-235bead0fd52",
+      "title": "[Japanese Woman in Traditional Dress]",
+      "titleEn": "[Japanese Woman in Traditional Dress]",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/b0f8f10c-5c32-49cc-b1b6-235bead0fd52.jpg",
+      "thumbUrl": "/stills/b0f8f10c-5c32-49cc-b1b6-235bead0fd52.jpg",
+      "pageUrl": "https://archive.org/details/mma_japanese_woman_in_traditional_dress_288507",
+      "author": "Shinichi Suzuki",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_japanese_woman_in_traditional_dress_288507",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#3f2821",
+          "rgb": [
+            63,
+            40,
+            33
+          ],
+          "ratio": 0.2862413194444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#60473c",
+          "rgb": [
+            96,
+            71,
+            60
+          ],
+          "ratio": 0.21712239583333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#82685a",
+          "rgb": [
+            130,
+            104,
+            90
+          ],
+          "ratio": 0.18565538194444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#ddc3a7",
+          "rgb": [
+            221,
+            195,
+            167
+          ],
+          "ratio": 0.1838107638888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a68e7a",
+          "rgb": [
+            166,
+            142,
+            122
+          ],
+          "ratio": 0.1271701388888889,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:06.709Z",
+      "fileKey": "archive:mma_japanese_woman_in_traditional_dress_288507",
+      "kind": "photo",
+      "photographer": "Shinichi Suzuki",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0670ff1ff7ff2ff06703f037000000000000",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "b378ae92-5107-4458-89a9-225d058b52f2",
+      "title": "Wedding dress",
+      "titleEn": "Wedding dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/b378ae92-5107-4458-89a9-225d058b52f2.jpg",
+      "thumbUrl": "/stills/b378ae92-5107-4458-89a9-225d058b52f2.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_109264",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_109264",
+      "buckets": [
+        "yellow",
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#e4e1d4",
+          "rgb": [
+            228,
+            225,
+            212
+          ],
+          "ratio": 0.2965494791666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#ae8d52",
+          "rgb": [
+            174,
+            141,
+            82
+          ],
+          "ratio": 0.2509765625,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#f2f2ec",
+          "rgb": [
+            242,
+            242,
+            236
+          ],
+          "ratio": 0.2273220486111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d1c4a3",
+          "rgb": [
+            209,
+            196,
+            163
+          ],
+          "ratio": 0.11675347222222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#5c401b",
+          "rgb": [
+            92,
+            64,
+            27
+          ],
+          "ratio": 0.1083984375,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:08.412Z",
+      "fileKey": "archive:mma_wedding_dress_109264",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ff1ff0ff0ff0ff1fe0fe0fe1fe1f00800801",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "e1d64d09-c673-45bc-9b2f-325ebb942e81",
+      "title": "Morning dress",
+      "titleEn": "Morning dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/e1d64d09-c673-45bc-9b2f-325ebb942e81.jpg",
+      "thumbUrl": "/stills/e1d64d09-c673-45bc-9b2f-325ebb942e81.jpg",
+      "pageUrl": "https://archive.org/details/mma_morning_dress_109234",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_morning_dress_109234",
+      "buckets": [
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#b5ae9b",
+          "rgb": [
+            181,
+            174,
+            155
+          ],
+          "ratio": 0.2586805555555556,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c1bcaa",
+          "rgb": [
+            193,
+            188,
+            170
+          ],
+          "ratio": 0.2414279513888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#9f977e",
+          "rgb": [
+            159,
+            151,
+            126
+          ],
+          "ratio": 0.189453125,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#847a5e",
+          "rgb": [
+            132,
+            122,
+            94
+          ],
+          "ratio": 0.1650390625,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#d1ccba",
+          "rgb": [
+            209,
+            204,
+            186
+          ],
+          "ratio": 0.14539930555555555,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:10.609Z",
+      "fileKey": "archive:mma_morning_dress_109234",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fc7fc7fa3fa1e13e07e03e03e03c03c03c03",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "fcb2996e-e859-40ea-bf1b-51c53ad3aa44",
+      "title": "[Portrait in a White Dress]",
+      "titleEn": "[Portrait in a White Dress]",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/fcb2996e-e859-40ea-bf1b-51c53ad3aa44.jpg",
+      "thumbUrl": "/stills/fcb2996e-e859-40ea-bf1b-51c53ad3aa44.jpg",
+      "pageUrl": "https://archive.org/details/mma_portrait_in_a_white_dress_285607",
+      "author": "Pierre-Louis Pierson",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_portrait_in_a_white_dress_285607",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#e4d8c4",
+          "rgb": [
+            228,
+            216,
+            196
+          ],
+          "ratio": 0.2744140625,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#dfd3bf",
+          "rgb": [
+            223,
+            211,
+            191
+          ],
+          "ratio": 0.2484809027777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e8dcc9",
+          "rgb": [
+            232,
+            220,
+            201
+          ],
+          "ratio": 0.24609375,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d8cdb9",
+          "rgb": [
+            216,
+            205,
+            185
+          ],
+          "ratio": 0.20963541666666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c2bcb1",
+          "rgb": [
+            194,
+            188,
+            177
+          ],
+          "ratio": 0.021375868055555556,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:14.089Z",
+      "fileKey": "archive:mma_portrait_in_a_white_dress_285607",
+      "kind": "photo",
+      "photographer": "Pierre-Louis Pierson",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "1fc0f80fc1fc0fc0f81f81fc1fc1fc1fc1fc",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "17701e7e-487a-43aa-a5ef-b139811e63db",
+      "title": "Quilt, Crazy pattern",
+      "titleEn": "Quilt, Crazy pattern",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/17701e7e-487a-43aa-a5ef-b139811e63db.jpg",
+      "thumbUrl": "/stills/17701e7e-487a-43aa-a5ef-b139811e63db.jpg",
+      "pageUrl": "https://archive.org/details/mma_quilt_crazy_pattern_13883",
+      "author": "Aletta Whitehouse Davis",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_quilt_crazy_pattern_13883",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#936239",
+          "rgb": [
+            147,
+            98,
+            57
+          ],
+          "ratio": 0.3473307291666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#4f3120",
+          "rgb": [
+            79,
+            49,
+            32
+          ],
+          "ratio": 0.1943359375,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#d2c1b9",
+          "rgb": [
+            210,
+            193,
+            185
+          ],
+          "ratio": 0.1872829861111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#b3865c",
+          "rgb": [
+            179,
+            134,
+            92
+          ],
+          "ratio": 0.1596137152777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bfa28f",
+          "rgb": [
+            191,
+            162,
+            143
+          ],
+          "ratio": 0.11143663194444445,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:40.987Z",
+      "fileKey": "archive:mma_quilt_crazy_pattern_13883",
+      "kind": "photo",
+      "photographer": "Aletta Whitehouse Davis",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "800a00a08869b699b98db97db798308c0fff",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "6a0f6c7b-f05c-42c8-8afd-ea05e7f7c6b3",
+      "title": "Design for Export Furniture",
+      "titleEn": "Design for Export Furniture",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/6a0f6c7b-f05c-42c8-8afd-ea05e7f7c6b3.jpg",
+      "thumbUrl": "/stills/6a0f6c7b-f05c-42c8-8afd-ea05e7f7c6b3.jpg",
+      "pageUrl": "https://archive.org/details/mma_design_for_export_furniture_387076",
+      "author": "Anonymous, Chinese, 19th century",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_design_for_export_furniture_387076",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#f3e6d5",
+          "rgb": [
+            243,
+            230,
+            213
+          ],
+          "ratio": 0.5708550347222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#eadccb",
+          "rgb": [
+            234,
+            220,
+            203
+          ],
+          "ratio": 0.17784288194444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#725750",
+          "rgb": [
+            114,
+            87,
+            80
+          ],
+          "ratio": 0.1169704861111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#faeedf",
+          "rgb": [
+            250,
+            238,
+            223
+          ],
+          "ratio": 0.08355034722222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a79288",
+          "rgb": [
+            167,
+            146,
+            136
+          ],
+          "ratio": 0.05078125,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:41.835Z",
+      "fileKey": "archive:mma_design_for_export_furniture_387076",
+      "kind": "photo",
+      "photographer": "Anonymous, Chinese, 19th century",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffffffffffff801801cfb4f21f83fc3fffff",
+      "category": "photo",
+      "subjects": [
+        "design"
+      ]
+    },
+    {
+      "id": "93359d45-4065-4b32-b977-954ab794fd8f",
+      "title": "Summer Kimono with Carp, Water Lilies, and Morning Glories",
+      "titleEn": "Summer Kimono with Carp, Water Lilies, and Morning Glories",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/93359d45-4065-4b32-b977-954ab794fd8f.jpg",
+      "thumbUrl": "/stills/93359d45-4065-4b32-b977-954ab794fd8f.jpg",
+      "pageUrl": "https://archive.org/details/mma_summer_kimono_with_carp_water_lilies_and_morning_glories_73146",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_summer_kimono_with_carp_water_lilies_and_morning_glories_73146",
+      "buckets": [
+        "gray",
+        "blue",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#a7a6a2",
+          "rgb": [
+            167,
+            166,
+            162
+          ],
+          "ratio": 0.22374131944444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#828383",
+          "rgb": [
+            130,
+            131,
+            131
+          ],
+          "ratio": 0.22200520833333334,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#537294",
+          "rgb": [
+            83,
+            114,
+            148
+          ],
+          "ratio": 0.21614583333333334,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#979692",
+          "rgb": [
+            151,
+            150,
+            146
+          ],
+          "ratio": 0.20182291666666666,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#ac9e8b",
+          "rgb": [
+            172,
+            158,
+            139
+          ],
+          "ratio": 0.1362847222222222,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:43.367Z",
+      "fileKey": "archive:mma_summer_kimono_with_carp_water_lilies_and_morning_glories_73146",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "00000000060270670ff3ff3ffffffffeffff",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "2b05d481-380c-46ef-b319-add866b4e54f",
+      "title": "Sideboard Table, from Chippendale Drawings, Vol. II",
+      "titleEn": "Sideboard Table, from Chippendale Drawings, Vol. II",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2b05d481-380c-46ef-b319-add866b4e54f.jpg",
+      "thumbUrl": "/stills/2b05d481-380c-46ef-b319-add866b4e54f.jpg",
+      "pageUrl": "https://archive.org/details/mma_sideboard_table_from_chippendale_drawings_vol_ii_390611",
+      "author": "Thomas Chippendale",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_sideboard_table_from_chippendale_drawings_vol_ii_390611",
+      "buckets": [
+        "yellow",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#e4dfcd",
+          "rgb": [
+            228,
+            223,
+            205
+          ],
+          "ratio": 0.5101996527777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#dcd6c3",
+          "rgb": [
+            220,
+            214,
+            195
+          ],
+          "ratio": 0.2277560763888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#beb8a9",
+          "rgb": [
+            190,
+            184,
+            169
+          ],
+          "ratio": 0.1169704861111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#8b867d",
+          "rgb": [
+            139,
+            134,
+            125
+          ],
+          "ratio": 0.09754774305555555,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#3c4b66",
+          "rgb": [
+            60,
+            75,
+            102
+          ],
+          "ratio": 0.047526041666666664,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:44.207Z",
+      "fileKey": "archive:mma_sideboard_table_from_chippendale_drawings_vol_ii_390611",
+      "kind": "photo",
+      "photographer": "Thomas Chippendale",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "000fffc01c00c00c41cf9e7fe7ffffffffdf",
+      "category": "photo",
+      "subjects": [
+        "design"
+      ]
+    },
+    {
+      "id": "2d5f82d0-3ae3-4cf8-b786-e4e06c5570e1",
+      "title": "New and elegant drawing of a card box for two packs, with spaces for counters - the cards to lift out with ribbons",
+      "titleEn": "New and elegant drawing of a card box for two packs, with spaces for counters - the cards to lift out with ribbons",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2d5f82d0-3ae3-4cf8-b786-e4e06c5570e1.jpg",
+      "thumbUrl": "/stills/2d5f82d0-3ae3-4cf8-b786-e4e06c5570e1.jpg",
+      "pageUrl": "https://archive.org/details/LMG00001",
+      "author": "Lady's Magazine",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "buckets": [
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#fbf6cd",
+          "rgb": [
+            251,
+            246,
+            205
+          ],
+          "ratio": 0.3748914930555556,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#fdfad6",
+          "rgb": [
+            253,
+            250,
+            214
+          ],
+          "ratio": 0.2300347222222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#f4edc6",
+          "rgb": [
+            244,
+            237,
+            198
+          ],
+          "ratio": 0.2048611111111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e5debc",
+          "rgb": [
+            229,
+            222,
+            188
+          ],
+          "ratio": 0.1388888888888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c8c2a5",
+          "rgb": [
+            200,
+            194,
+            165
+          ],
+          "ratio": 0.051323784722222224,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-01T12:45:45.064Z",
+      "fileKey": "archive:LMG00001",
+      "kind": "photo",
+      "photographer": "Lady's Magazine",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "406402632001b27ff7ffffffffffdf3df048"
     }
   ],
-  "lastIngestDate": "2026-11-30",
+  "lastIngestDate": "2026-12-01",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -416509,7 +417234,25 @@
     "archive:mma_two_french_chairs_in_chippendale_drawings_vol_i_390492",
     "archive:mma_sideboard_13475",
     "archive:mma_chest_of_drawers_from_chippendale_drawings_vol_ii_390651",
-    "openverse:9a4c38e9-cb72-45f0-b7ce-a164f60abaef"
+    "openverse:9a4c38e9-cb72-45f0-b7ce-a164f60abaef",
+    "archive:mma_japanese_woman_in_traditional_dress_288507",
+    "archive:mma_textile_173363",
+    "archive:mma_wedding_dress_109264",
+    "archive:mma_christening_dress_104921",
+    "archive:mma_textile_sample_book_229176",
+    "archive:mma_morning_dress_109234",
+    "archive:mma_textile_sample_book_68443",
+    "archive:mma_follett_family_album_of_children_costumed_for_a_fancy_dress_ball_288086",
+    "archive:mma_textile_173435",
+    "archive:mma_morning_dress_159428",
+    "archive:mma_portrait_in_a_white_dress_285607",
+    "archive:mma_sideboard_table_7505",
+    "archive:mma_quilt_crazy_pattern_13883",
+    "archive:mma_design_for_export_furniture_387076",
+    "archive:mma_furniture_hardware_287",
+    "archive:mma_summer_kimono_with_carp_water_lilies_and_morning_glories_73146",
+    "archive:mma_sideboard_table_from_chippendale_drawings_vol_ii_390611",
+    "archive:LMG00001"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -421374,6 +422117,15 @@
     "ff7ff3fe3f83f87f80f00f00fa1fc1fc1b01",
     "f9fe07e07e07e07c03803801801801801801",
     "000fe0fe0fe1fe1fe0fe0fe0fe0fc3fcffcf",
-    "000021c212803c83d873070ef07fcfffffff"
+    "000021c212803c83d873070ef07fcfffffff",
+    "0670ff1ff7ff2ff06703f037000000000000",
+    "ff1ff0ff0ff0ff1fe0fe0fe1fe1f00800801",
+    "fc7fc7fa3fa1e13e07e03e03e03c03c03c03",
+    "1fc0f80fc1fc0fc0f81f81fc1fc1fc1fc1fc",
+    "800a00a08869b699b98db97db798308c0fff",
+    "ffffffffffff801801cfb4f21f83fc3fffff",
+    "00000000060270670ff3ff3ffffffffeffff",
+    "000fffc01c00c00c41cf9e7fe7ffffffffdf",
+    "406402632001b27ff7ffffffffffdf3df048"
   ]
 }
