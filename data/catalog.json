@@ -409267,10 +409267,1304 @@
       "kind": "photo",
       "photographer": "Lady's Magazine",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "406402632001b27ff7ffffffffffdf3df048"
+      "contentHash": "406402632001b27ff7ffffffffffdf3df048",
+      "category": "photo",
+      "people": "two",
+      "subjects": []
+    },
+    {
+      "id": "ecfdb901-c73c-4d64-9c19-f3960252264f",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/ecfdb901-c73c-4d64-9c19-f3960252264f.jpg",
+      "thumbUrl": "/stills/ecfdb901-c73c-4d64-9c19-f3960252264f.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_108182",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_108182",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#91715b",
+          "rgb": [
+            145,
+            113,
+            91
+          ],
+          "ratio": 0.3174913194444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a18467",
+          "rgb": [
+            161,
+            132,
+            103
+          ],
+          "ratio": 0.2582465277777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bda683",
+          "rgb": [
+            189,
+            166,
+            131
+          ],
+          "ratio": 0.22081163194444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#7c5b4b",
+          "rgb": [
+            124,
+            91,
+            75
+          ],
+          "ratio": 0.15711805555555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5f3838",
+          "rgb": [
+            95,
+            56,
+            56
+          ],
+          "ratio": 0.046332465277777776,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:45.278Z",
+      "fileKey": "archive:mma_dress_108182",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0030020070099ffffffff9f91ea0413e8001",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "59511b73-8d45-4375-97e3-a7f836cb5c63",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/59511b73-8d45-4375-97e3-a7f836cb5c63.jpg",
+      "thumbUrl": "/stills/59511b73-8d45-4375-97e3-a7f836cb5c63.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_106997",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_106997",
+      "buckets": [
+        "yellow",
+        "red",
+        "brown",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#e1dfda",
+          "rgb": [
+            225,
+            223,
+            218
+          ],
+          "ratio": 0.2938368055555556,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#231310",
+          "rgb": [
+            35,
+            19,
+            16
+          ],
+          "ratio": 0.2562934027777778,
+          "bucket": "red"
+        },
+        {
+          "hex": "#d3d0cb",
+          "rgb": [
+            211,
+            208,
+            203
+          ],
+          "ratio": 0.21875,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#624330",
+          "rgb": [
+            98,
+            67,
+            48
+          ],
+          "ratio": 0.1711154513888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#906e53",
+          "rgb": [
+            144,
+            110,
+            83
+          ],
+          "ratio": 0.060004340277777776,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:46.421Z",
+      "fileKey": "archive:mma_dress_106997",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e07e07e57e07e07e07e07e07e07c07c07c07",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "2c79d4f7-b909-42ac-8160-7663c4208ac4",
+      "title": "Evening dress",
+      "titleEn": "Evening dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2c79d4f7-b909-42ac-8160-7663c4208ac4.jpg",
+      "thumbUrl": "/stills/2c79d4f7-b909-42ac-8160-7663c4208ac4.jpg",
+      "pageUrl": "https://archive.org/details/mma_evening_dress_108085",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_evening_dress_108085",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#d2ad72",
+          "rgb": [
+            210,
+            173,
+            114
+          ],
+          "ratio": 0.357421875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#dfc390",
+          "rgb": [
+            223,
+            195,
+            144
+          ],
+          "ratio": 0.2884114583333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e8d4b0",
+          "rgb": [
+            232,
+            212,
+            176
+          ],
+          "ratio": 0.17469618055555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#b47c40",
+          "rgb": [
+            180,
+            124,
+            64
+          ],
+          "ratio": 0.11827256944444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#341d0b",
+          "rgb": [
+            52,
+            29,
+            11
+          ],
+          "ratio": 0.061197916666666664,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:49.259Z",
+      "fileKey": "archive:mma_evening_dress_108085",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "7ac60e60e60e64660760766f7ff7ff7ff7ff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "d2ab0e6c-9b84-4ee3-aa88-581480360ab3",
+      "title": "Evening dress",
+      "titleEn": "Evening dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/d2ab0e6c-9b84-4ee3-aa88-581480360ab3.jpg",
+      "thumbUrl": "/stills/d2ab0e6c-9b84-4ee3-aa88-581480360ab3.jpg",
+      "pageUrl": "https://archive.org/details/mma_evening_dress_159454",
+      "author": "M.E. Curran & M.E. Clancy",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_evening_dress_159454",
+      "buckets": [
+        "gray",
+        "black",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#807d7d",
+          "rgb": [
+            128,
+            125,
+            125
+          ],
+          "ratio": 0.3758680555555556,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#5f5b5a",
+          "rgb": [
+            95,
+            91,
+            90
+          ],
+          "ratio": 0.3624131944444444,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#090504",
+          "rgb": [
+            9,
+            5,
+            4
+          ],
+          "ratio": 0.13682725694444445,
+          "bucket": "black"
+        },
+        {
+          "hex": "#c2aa8a",
+          "rgb": [
+            194,
+            170,
+            138
+          ],
+          "ratio": 0.08637152777777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e2cfb7",
+          "rgb": [
+            226,
+            207,
+            183
+          ],
+          "ratio": 0.038519965277777776,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:51.502Z",
+      "fileKey": "archive:mma_evening_dress_159454",
+      "kind": "photo",
+      "photographer": "M.E. Curran & M.E. Clancy",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "100380b80fa0efecffc3fc3fc1fc1fe23fff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "3c48d02a-d6a2-47f3-a4b3-9a25d635839f",
+      "title": "Evening dress",
+      "titleEn": "Evening dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3c48d02a-d6a2-47f3-a4b3-9a25d635839f.jpg",
+      "thumbUrl": "/stills/3c48d02a-d6a2-47f3-a4b3-9a25d635839f.jpg",
+      "pageUrl": "https://archive.org/details/mma_evening_dress_107954",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_evening_dress_107954",
+      "buckets": [
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#ebeae6",
+          "rgb": [
+            235,
+            234,
+            230
+          ],
+          "ratio": 0.2819010416666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#9d8f68",
+          "rgb": [
+            157,
+            143,
+            104
+          ],
+          "ratio": 0.2192925347222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#dbdacf",
+          "rgb": [
+            219,
+            218,
+            207
+          ],
+          "ratio": 0.19921875,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c7bb96",
+          "rgb": [
+            199,
+            187,
+            150
+          ],
+          "ratio": 0.16200086805555555,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#645433",
+          "rgb": [
+            100,
+            84,
+            51
+          ],
+          "ratio": 0.13758680555555555,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:52.441Z",
+      "fileKey": "archive:mma_evening_dress_107954",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "c27e07f0ff0fe0fe0fe0fc0fc0fc0f807807",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "3b031be6-9bf1-46a8-bb68-5cbac706e07b",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3b031be6-9bf1-46a8-bb68-5cbac706e07b.jpg",
+      "thumbUrl": "/stills/3b031be6-9bf1-46a8-bb68-5cbac706e07b.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_106891",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_106891",
+      "buckets": [
+        "gray",
+        "blue"
+      ],
+      "palette": [
+        {
+          "hex": "#99999a",
+          "rgb": [
+            153,
+            153,
+            154
+          ],
+          "ratio": 0.3024088541666667,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b2b2b3",
+          "rgb": [
+            178,
+            178,
+            179
+          ],
+          "ratio": 0.24620225694444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#0c1d2a",
+          "rgb": [
+            12,
+            29,
+            42
+          ],
+          "ratio": 0.1906467013888889,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#253c58",
+          "rgb": [
+            37,
+            60,
+            88
+          ],
+          "ratio": 0.15321180555555555,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#657283",
+          "rgb": [
+            101,
+            114,
+            131
+          ],
+          "ratio": 0.10753038194444445,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:53.332Z",
+      "fileKey": "archive:mma_dress_106891",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "faff1ff9fe1fe0fc0fc0fc0fc0fc0fc07c07",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "4bacece0-97a2-46a8-a3bf-be1e31e93c67",
+      "title": "Costume Design for \"Touchstone\" [a]; Descriptive Sheet of Costume and Accessories [b]",
+      "titleEn": "Costume Design for \"Touchstone\" [a]; Descriptive Sheet of Costume and Accessories [b]",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/4bacece0-97a2-46a8-a3bf-be1e31e93c67.jpg",
+      "thumbUrl": "/stills/4bacece0-97a2-46a8-a3bf-be1e31e93c67.jpg",
+      "pageUrl": "https://archive.org/details/mma_costume_design_for_touchstone_a_descriptive_sheet_of_costume_and_access_341310",
+      "author": "Charles Bianchini",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_costume_design_for_touchstone_a_descriptive_sheet_of_costume_and_access_341310",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#efd7b4",
+          "rgb": [
+            239,
+            215,
+            180
+          ],
+          "ratio": 0.3830295138888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#f4dcba",
+          "rgb": [
+            244,
+            220,
+            186
+          ],
+          "ratio": 0.3473307291666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e7cfad",
+          "rgb": [
+            231,
+            207,
+            173
+          ],
+          "ratio": 0.19422743055555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#cfb999",
+          "rgb": [
+            207,
+            185,
+            153
+          ],
+          "ratio": 0.056640625,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#faeedb",
+          "rgb": [
+            250,
+            238,
+            219
+          ],
+          "ratio": 0.018771701388888888,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:54.244Z",
+      "fileKey": "archive:mma_costume_design_for_touchstone_a_descriptive_sheet_of_costume_and_access_341310",
+      "kind": "photo",
+      "photographer": "Charles Bianchini",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "1fe01a0fe3fe3fe3fe3fe3fe3fe1fe1fe1fe",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "2fb6b911-5d25-40f6-985f-7263e094a288",
+      "title": "Evening dress",
+      "titleEn": "Evening dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2fb6b911-5d25-40f6-985f-7263e094a288.jpg",
+      "thumbUrl": "/stills/2fb6b911-5d25-40f6-985f-7263e094a288.jpg",
+      "pageUrl": "https://archive.org/details/mma_evening_dress_157539",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_evening_dress_157539",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#c9b79a",
+          "rgb": [
+            201,
+            183,
+            154
+          ],
+          "ratio": 0.3097873263888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e0d2ba",
+          "rgb": [
+            224,
+            210,
+            186
+          ],
+          "ratio": 0.2404513888888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d4c4a8",
+          "rgb": [
+            212,
+            196,
+            168
+          ],
+          "ratio": 0.22493489583333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bfac8c",
+          "rgb": [
+            191,
+            172,
+            140
+          ],
+          "ratio": 0.14442274305555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ebdecb",
+          "rgb": [
+            235,
+            222,
+            203
+          ],
+          "ratio": 0.08040364583333333,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:55.156Z",
+      "fileKey": "archive:mma_evening_dress_157539",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "83f83f83e83e03e03e03e03f03f03f01f01f",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "6cac5b17-efcf-4df0-bf8d-a73fc85dde64",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/6cac5b17-efcf-4df0-bf8d-a73fc85dde64.jpg",
+      "thumbUrl": "/stills/6cac5b17-efcf-4df0-bf8d-a73fc85dde64.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_106972",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_106972",
+      "buckets": [
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#edece2",
+          "rgb": [
+            237,
+            236,
+            226
+          ],
+          "ratio": 0.2985026041666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#8d825f",
+          "rgb": [
+            141,
+            130,
+            95
+          ],
+          "ratio": 0.22135416666666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bab69f",
+          "rgb": [
+            186,
+            182,
+            159
+          ],
+          "ratio": 0.20930989583333334,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d2d1c3",
+          "rgb": [
+            210,
+            209,
+            195
+          ],
+          "ratio": 0.14561631944444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#554b31",
+          "rgb": [
+            85,
+            75,
+            49
+          ],
+          "ratio": 0.1252170138888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:56.054Z",
+      "fileKey": "archive:mma_dress_106972",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e1ff1ff1fe0fe0fe0fe07e07e07e07e07e04",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "a94e3cfa-8333-4af9-b7d4-292ac3f25b44",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/a94e3cfa-8333-4af9-b7d4-292ac3f25b44.jpg",
+      "thumbUrl": "/stills/a94e3cfa-8333-4af9-b7d4-292ac3f25b44.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_103002",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_103002",
+      "buckets": [
+        "yellow",
+        "black",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#252225",
+          "rgb": [
+            37,
+            34,
+            37
+          ],
+          "ratio": 0.3869357638888889,
+          "bucket": "black"
+        },
+        {
+          "hex": "#efe6cd",
+          "rgb": [
+            239,
+            230,
+            205
+          ],
+          "ratio": 0.2250434027777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e2d5b7",
+          "rgb": [
+            226,
+            213,
+            183
+          ],
+          "ratio": 0.2101779513888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d0be9b",
+          "rgb": [
+            208,
+            190,
+            155
+          ],
+          "ratio": 0.1586371527777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#826d5d",
+          "rgb": [
+            130,
+            109,
+            93
+          ],
+          "ratio": 0.019205729166666668,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:56.959Z",
+      "fileKey": "archive:mma_dress_103002",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "10c1fc1fc1f81f81f83fc7fc7fe7fe7fe000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "ebd19f39-529e-4d18-9db7-223ed2cc74cd",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/ebd19f39-529e-4d18-9db7-223ed2cc74cd.jpg",
+      "thumbUrl": "/stills/ebd19f39-529e-4d18-9db7-223ed2cc74cd.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_107631",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_107631",
+      "buckets": [
+        "orange",
+        "black",
+        "brown",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#110f0b",
+          "rgb": [
+            17,
+            15,
+            11
+          ],
+          "ratio": 0.3084852430555556,
+          "bucket": "black"
+        },
+        {
+          "hex": "#cfb07c",
+          "rgb": [
+            207,
+            176,
+            124
+          ],
+          "ratio": 0.3000217013888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#8f8573",
+          "rgb": [
+            143,
+            133,
+            115
+          ],
+          "ratio": 0.17176649305555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#584f3f",
+          "rgb": [
+            88,
+            79,
+            63
+          ],
+          "ratio": 0.1201171875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c8c0b0",
+          "rgb": [
+            200,
+            192,
+            176
+          ],
+          "ratio": 0.099609375,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:57.886Z",
+      "fileKey": "archive:mma_dress_107631",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e0fc478671f91f91f90fc9fc870c23e07fff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "0898e43e-bda0-4bd9-89eb-b3dc701686cc",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/0898e43e-bda0-4bd9-89eb-b3dc701686cc.jpg",
+      "thumbUrl": "/stills/0898e43e-bda0-4bd9-89eb-b3dc701686cc.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_108197",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_108197",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#927350",
+          "rgb": [
+            146,
+            115,
+            80
+          ],
+          "ratio": 0.287109375,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#af916e",
+          "rgb": [
+            175,
+            145,
+            110
+          ],
+          "ratio": 0.2082248263888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bbb0a3",
+          "rgb": [
+            187,
+            176,
+            163
+          ],
+          "ratio": 0.2033420138888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d9cfc7",
+          "rgb": [
+            217,
+            207,
+            199
+          ],
+          "ratio": 0.16417100694444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#66472b",
+          "rgb": [
+            102,
+            71,
+            43
+          ],
+          "ratio": 0.1371527777777778,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-02T19:00:58.844Z",
+      "fileKey": "archive:mma_dress_108197",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f1ff1ff0fe07e07c03c03801801800800a00",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "87c5cc1d-06b8-4566-b280-9b50b8d0a553",
+      "title": "Kantha (Ceremonial Quilt)",
+      "titleEn": "Kantha (Ceremonial Quilt)",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/87c5cc1d-06b8-4566-b280-9b50b8d0a553.jpg",
+      "thumbUrl": "/stills/87c5cc1d-06b8-4566-b280-9b50b8d0a553.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1960.274-kantha-ceremonial-qu",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#bca58e",
+          "rgb": [
+            188,
+            165,
+            142
+          ],
+          "ratio": 0.2954644097222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a8907a",
+          "rgb": [
+            168,
+            144,
+            122
+          ],
+          "ratio": 0.2757161458333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#937a66",
+          "rgb": [
+            147,
+            122,
+            102
+          ],
+          "ratio": 0.18641493055555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d1bfaa",
+          "rgb": [
+            209,
+            191,
+            170
+          ],
+          "ratio": 0.15885416666666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#775e4e",
+          "rgb": [
+            119,
+            94,
+            78
+          ],
+          "ratio": 0.08355034722222222,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-02T19:01:00.293Z",
+      "fileKey": "archive:clevelandart-1960.274-kantha-ceremonial-qu",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "018f88fedbfe8e6c83f83f03df1dcf9de000",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "5434e709-1d51-4632-ac6b-e2eb4b17f8ca",
+      "title": "Why Not?...Once Is Not Habit",
+      "titleEn": "Why Not?...Once Is Not Habit",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/5434e709-1d51-4632-ac6b-e2eb4b17f8ca.jpg",
+      "thumbUrl": "/stills/5434e709-1d51-4632-ac6b-e2eb4b17f8ca.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/10051610/image-face-person-art",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#f1dfbe",
+          "rgb": [
+            241,
+            223,
+            190
+          ],
+          "ratio": 0.275390625,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#eedcb9",
+          "rgb": [
+            238,
+            220,
+            185
+          ],
+          "ratio": 0.2711588541666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#f2e1c1",
+          "rgb": [
+            242,
+            225,
+            193
+          ],
+          "ratio": 0.24717881944444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e9d7b0",
+          "rgb": [
+            233,
+            215,
+            176
+          ],
+          "ratio": 0.17003038194444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d7c597",
+          "rgb": [
+            215,
+            197,
+            151
+          ],
+          "ratio": 0.03624131944444445,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-02T19:01:01.625Z",
+      "fileKey": "openverse:e54a480c-005d-42bf-9f7f-ae8364706596",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "f01c018018018018d9cf9ff9ffbfffffffff",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "6a1ea81c-9d21-4907-8ff2-2b8bd7488db7",
+      "title": "Bust Mademoiselle Marcelle Lender (Mademoiselle",
+      "titleEn": "Bust Mademoiselle Marcelle Lender (Mademoiselle",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/6a1ea81c-9d21-4907-8ff2-2b8bd7488db7.jpg",
+      "thumbUrl": "/stills/6a1ea81c-9d21-4907-8ff2-2b8bd7488db7.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/10052130/image-face-person-art",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#ecdbb9",
+          "rgb": [
+            236,
+            219,
+            185
+          ],
+          "ratio": 0.4326171875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e8d6b1",
+          "rgb": [
+            232,
+            214,
+            177
+          ],
+          "ratio": 0.20149739583333334,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#eedebc",
+          "rgb": [
+            238,
+            222,
+            188
+          ],
+          "ratio": 0.1898871527777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#ddc9a0",
+          "rgb": [
+            221,
+            201,
+            160
+          ],
+          "ratio": 0.12467447916666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c0ab7c",
+          "rgb": [
+            192,
+            171,
+            124
+          ],
+          "ratio": 0.051323784722222224,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-02T19:01:03.819Z",
+      "fileKey": "openverse:f033a379-9af4-48bb-8b30-796d28d7d363",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "71e7326b26a20f25fa79a7de7ce7fe09e03e",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "e1cb17ff-1e52-4c0a-8f93-90182e2e13e6",
+      "title": "The Deer",
+      "titleEn": "The Deer",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/e1cb17ff-1e52-4c0a-8f93-90182e2e13e6.jpg",
+      "thumbUrl": "/stills/e1cb17ff-1e52-4c0a-8f93-90182e2e13e6.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/436011",
+      "author": "Gustave Courbet",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#3b2a19",
+          "rgb": [
+            59,
+            42,
+            25
+          ],
+          "ratio": 0.3552517361111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#231b12",
+          "rgb": [
+            35,
+            27,
+            18
+          ],
+          "ratio": 0.3377821180555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#59503a",
+          "rgb": [
+            89,
+            80,
+            58
+          ],
+          "ratio": 0.15071614583333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#7d7c5f",
+          "rgb": [
+            125,
+            124,
+            95
+          ],
+          "ratio": 0.13541666666666666,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#000000",
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 0.020833333333333332,
+          "bucket": "black"
+        }
+      ],
+      "addedAt": "2026-12-02T19:01:16.065Z",
+      "fileKey": "openverse:fca15529-6d74-4342-95d2-907a7830ad9c",
+      "kind": "photo",
+      "photographer": "Gustave Courbet",
+      "sourceLabel": "Met Museum",
+      "contentHash": "00000701c0700e0060800203c07ffcffffff"
     }
   ],
-  "lastIngestDate": "2026-12-01",
+  "lastIngestDate": "2026-12-02",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -417252,7 +418546,29 @@
     "archive:mma_furniture_hardware_287",
     "archive:mma_summer_kimono_with_carp_water_lilies_and_morning_glories_73146",
     "archive:mma_sideboard_table_from_chippendale_drawings_vol_ii_390611",
-    "archive:LMG00001"
+    "archive:LMG00001",
+    "archive:mma_dress_108182",
+    "archive:mma_dress_106997",
+    "archive:mma_evening_dress_108085",
+    "archive:mma_evening_dress_159443",
+    "archive:mma_dress_108194",
+    "archive:mma_evening_dress_159454",
+    "archive:mma_evening_dress_107954",
+    "archive:mma_dress_106891",
+    "archive:mma_costume_design_for_touchstone_a_descriptive_sheet_of_costume_and_access_341310",
+    "archive:mma_evening_dress_157539",
+    "archive:mma_dress_106972",
+    "archive:mma_dress_103002",
+    "archive:mma_dress_107631",
+    "archive:mma_dress_108197",
+    "archive:mma_evening_dress_158227",
+    "archive:clevelandart-1960.274-kantha-ceremonial-qu",
+    "openverse:e54a480c-005d-42bf-9f7f-ae8364706596",
+    "openverse:f033a379-9af4-48bb-8b30-796d28d7d363",
+    "openverse:50086081-4bf5-4d66-a3e5-114d60b1e9a4",
+    "archive:20230916-161730",
+    "archive:clevelandart-2019.78.1-rank-badge-with-sing",
+    "openverse:fca15529-6d74-4342-95d2-907a7830ad9c"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -422126,6 +423442,22 @@
     "ffffffffffff801801cfb4f21f83fc3fffff",
     "00000000060270670ff3ff3ffffffffeffff",
     "000fffc01c00c00c41cf9e7fe7ffffffffdf",
-    "406402632001b27ff7ffffffffffdf3df048"
+    "406402632001b27ff7ffffffffffdf3df048",
+    "0030020070099ffffffff9f91ea0413e8001",
+    "e07e07e57e07e07e07e07e07e07c07c07c07",
+    "7ac60e60e60e64660760766f7ff7ff7ff7ff",
+    "100380b80fa0efecffc3fc3fc1fc1fe23fff",
+    "c27e07f0ff0fe0fe0fe0fc0fc0fc0f807807",
+    "faff1ff9fe1fe0fc0fc0fc0fc0fc0fc07c07",
+    "1fe01a0fe3fe3fe3fe3fe3fe3fe1fe1fe1fe",
+    "83f83f83e83e03e03e03e03f03f03f01f01f",
+    "e1ff1ff1fe0fe0fe0fe07e07e07e07e07e04",
+    "10c1fc1fc1f81f81f83fc7fc7fe7fe7fe000",
+    "e0fc478671f91f91f90fc9fc870c23e07fff",
+    "f1ff1ff0fe07e07c03c03801801800800a00",
+    "018f88fedbfe8e6c83f83f03df1dcf9de000",
+    "f01c018018018018d9cf9ff9ffbfffffffff",
+    "71e7326b26a20f25fa79a7de7ce7fe09e03e",
+    "00000701c0700e0060800203c07ffcffffff"
   ]
 }
