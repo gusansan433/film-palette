@@ -411286,10 +411286,496 @@
       "kind": "film",
       "photographer": "Danilo Lauria",
       "sourceLabel": "维基共享资源",
-      "contentHash": "08808000300f20f1df1f83f03fc3fc2c43fc"
+      "contentHash": "08808000300f20f1df1f83f03fc3fc2c43fc",
+      "category": "film",
+      "subjects": [
+        "people"
+      ]
+    },
+    {
+      "id": "8e9972f2-4bef-42c2-b608-015b3ab430d9",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/8e9972f2-4bef-42c2-b608-015b3ab430d9.jpg",
+      "thumbUrl": "/stills/8e9972f2-4bef-42c2-b608-015b3ab430d9.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_95920",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_95920",
+      "buckets": [
+        "brown",
+        "white"
+      ],
+      "palette": [
+        {
+          "hex": "#f2f2f0",
+          "rgb": [
+            242,
+            242,
+            240
+          ],
+          "ratio": 0.4028862847222222,
+          "bucket": "white"
+        },
+        {
+          "hex": "#634d2d",
+          "rgb": [
+            99,
+            77,
+            45
+          ],
+          "ratio": 0.2911241319444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#544022",
+          "rgb": [
+            84,
+            64,
+            34
+          ],
+          "ratio": 0.2466362847222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#392914",
+          "rgb": [
+            57,
+            41,
+            20
+          ],
+          "ratio": 0.03439670138888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a8a191",
+          "rgb": [
+            168,
+            161,
+            145
+          ],
+          "ratio": 0.024956597222222224,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-04T11:55:56.079Z",
+      "fileKey": "archive:mma_dress_95920",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fffe0fc0780300120960cc06c07c07803c1f",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "51a4ddd4-fb92-4ae3-8aab-0c8cdc200ead",
+      "title": "New pattern for the front of a dress",
+      "titleEn": "New pattern for the front of a dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/51a4ddd4-fb92-4ae3-8aab-0c8cdc200ead.jpg",
+      "thumbUrl": "/stills/51a4ddd4-fb92-4ae3-8aab-0c8cdc200ead.jpg",
+      "pageUrl": "https://archive.org/details/LMG00022",
+      "author": "Lady's Magazine",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "buckets": [
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#efe7cc",
+          "rgb": [
+            239,
+            231,
+            204
+          ],
+          "ratio": 0.3615451388888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e0d9bf",
+          "rgb": [
+            224,
+            217,
+            191
+          ],
+          "ratio": 0.2578125,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c0bba7",
+          "rgb": [
+            192,
+            187,
+            167
+          ],
+          "ratio": 0.16178385416666666,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a5a08d",
+          "rgb": [
+            165,
+            160,
+            141
+          ],
+          "ratio": 0.1506076388888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#888373",
+          "rgb": [
+            136,
+            131,
+            115
+          ],
+          "ratio": 0.06825086805555555,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-04T11:55:58.978Z",
+      "fileKey": "archive:LMG00022",
+      "kind": "photo",
+      "photographer": "Lady's Magazine",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffffff000ad6800801000000f9ff95ffffff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design",
+        "pattern"
+      ]
+    },
+    {
+      "id": "cff13505-bf77-4196-867b-8c9ae522b14e",
+      "title": "Dräkt, fransk. En stående kvinna i helfigur. Fransk Costume 1815.",
+      "titleEn": "Dräkt, fransk. En stående kvinna i helfigur. Fransk Costume 1815.",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/cff13505-bf77-4196-867b-8c9ae522b14e.jpg",
+      "thumbUrl": "/stills/cff13505-bf77-4196-867b-8c9ae522b14e.jpg",
+      "pageUrl": "https://archive.org/details/arkivkopia.se-aboaka-1161",
+      "author": "Åbo Akademis bildsamlingar",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/arkivkopia.se-aboaka-1161",
+      "buckets": [
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#e7d9be",
+          "rgb": [
+            231,
+            217,
+            190
+          ],
+          "ratio": 0.6898871527777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#cebf9d",
+          "rgb": [
+            206,
+            191,
+            157
+          ],
+          "ratio": 0.12120225694444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a79978",
+          "rgb": [
+            167,
+            153,
+            120
+          ],
+          "ratio": 0.091796875,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#726443",
+          "rgb": [
+            114,
+            100,
+            67
+          ],
+          "ratio": 0.0744357638888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f0f0ef",
+          "rgb": [
+            240,
+            240,
+            239
+          ],
+          "ratio": 0.022677951388888888,
+          "bucket": "white"
+        }
+      ],
+      "addedAt": "2026-12-04T11:56:00.900Z",
+      "fileKey": "archive:arkivkopia.se-aboaka-1161",
+      "kind": "photo",
+      "photographer": "Åbo Akademis bildsamlingar",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f9ff9ff9ff9fe5fe3fc27c23c23e03e1ffff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "14721d6b-4b2c-4c24-8bb8-ae284912a0a3",
+      "title": "Wedding Dress",
+      "titleEn": "Wedding Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/14721d6b-4b2c-4c24-8bb8-ae284912a0a3.jpg",
+      "thumbUrl": "/stills/14721d6b-4b2c-4c24-8bb8-ae284912a0a3.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_173515",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_173515",
+      "buckets": [
+        "yellow",
+        "pink",
+        "black",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#e2ded6",
+          "rgb": [
+            226,
+            222,
+            214
+          ],
+          "ratio": 0.3608940972222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#0e0709",
+          "rgb": [
+            14,
+            7,
+            9
+          ],
+          "ratio": 0.1784939236111111,
+          "bucket": "black"
+        },
+        {
+          "hex": "#472a32",
+          "rgb": [
+            71,
+            42,
+            50
+          ],
+          "ratio": 0.16276041666666666,
+          "bucket": "pink"
+        },
+        {
+          "hex": "#684651",
+          "rgb": [
+            104,
+            70,
+            81
+          ],
+          "ratio": 0.14973958333333334,
+          "bucket": "pink"
+        },
+        {
+          "hex": "#27161a",
+          "rgb": [
+            39,
+            22,
+            26
+          ],
+          "ratio": 0.14811197916666666,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-04T11:56:02.528Z",
+      "fileKey": "archive:mma_wedding_dress_173515",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "d8bd0bd0bc03e07c03c03c03c03c03c03803",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "e7df0941-2617-4a65-ab6b-e96198d77a8f",
+      "title": "Textile Fragment",
+      "titleEn": "Textile Fragment",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/e7df0941-2617-4a65-ab6b-e96198d77a8f.jpg",
+      "thumbUrl": "/stills/e7df0941-2617-4a65-ab6b-e96198d77a8f.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1920.1558-textile-fragment",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "orange",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#887d6d",
+          "rgb": [
+            136,
+            125,
+            109
+          ],
+          "ratio": 0.3352864583333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#776f60",
+          "rgb": [
+            119,
+            111,
+            96
+          ],
+          "ratio": 0.21256510416666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#635e4e",
+          "rgb": [
+            99,
+            94,
+            78
+          ],
+          "ratio": 0.17762586805555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#504d3d",
+          "rgb": [
+            80,
+            77,
+            61
+          ],
+          "ratio": 0.13899739583333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#969181",
+          "rgb": [
+            150,
+            145,
+            129
+          ],
+          "ratio": 0.1355251736111111,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-04T11:56:03.667Z",
+      "fileKey": "archive:clevelandart-1920.1558-textile-fragment",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "000f7d7feffffff7fe7fe10092c905000e08",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "3a908907-8d32-44b6-8c93-25dabc01194e",
+      "title": "Statue of a Male Nude with Hand on Hip",
+      "titleEn": "Statue of a Male Nude with Hand on Hip",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3a908907-8d32-44b6-8c93-25dabc01194e.jpg",
+      "thumbUrl": "/stills/3a908907-8d32-44b6-8c93-25dabc01194e.jpg",
+      "pageUrl": "https://archive.org/details/StatueofaMaleNudewithHandonHip-NGA",
+      "author": "Hubert Robert",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/StatueofaMaleNudewithHandonHip-NGA",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#e7d6c2",
+          "rgb": [
+            231,
+            214,
+            194
+          ],
+          "ratio": 0.4146050347222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#eadac7",
+          "rgb": [
+            234,
+            218,
+            199
+          ],
+          "ratio": 0.30078125,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d7c8b6",
+          "rgb": [
+            215,
+            200,
+            182
+          ],
+          "ratio": 0.146484375,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bfb2a2",
+          "rgb": [
+            191,
+            178,
+            162
+          ],
+          "ratio": 0.06987847222222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#f3ddc4",
+          "rgb": [
+            243,
+            221,
+            196
+          ],
+          "ratio": 0.06825086805555555,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-04T11:56:04.765Z",
+      "fileKey": "archive:StatueofaMaleNudewithHandonHip-NGA",
+      "kind": "photo",
+      "photographer": "Hubert Robert",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f00e11e33c93d8f3cf743f57f47f07f07f8f"
     }
   ],
-  "lastIngestDate": "2026-12-03",
+  "lastIngestDate": "2026-12-04",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -419324,7 +419810,19 @@
     "File:Sailor Jerry (Honolulu Star-Advertiser, 1940).jpg",
     "File:Aerial landscape (AM 82405-1).jpg",
     "File:William morris (dis.), tessuto da tappezzeria strawberry thief, con uccelli e fiori di fragola, in tela di cotone stampata a blocchi, londra 1883.jpg",
-    "File:Kim Kardashian Met Gala 2017.jpg"
+    "File:Kim Kardashian Met Gala 2017.jpg",
+    "archive:mma_textile_175595",
+    "archive:mma_dress_95920",
+    "archive:LMG00006",
+    "archive:mma_dress_159512",
+    "archive:mma_wedding_dress_158247",
+    "archive:LMG00022",
+    "archive:mma_textile_173384",
+    "archive:arkivkopia.se-aboaka-1161",
+    "archive:L9597CN01",
+    "archive:mma_wedding_dress_173515",
+    "archive:clevelandart-1920.1558-textile-fragment",
+    "archive:StatueofaMaleNudewithHandonHip-NGA"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -424223,6 +424721,12 @@
     "010200e03fc87fc3ff1ff19fdcfecf7c21ff",
     "ff8f40e00e00e00cd08901d739200600c3f0",
     "000800000e1c618131c8f807e8fffe3f173b",
-    "08808000300f20f1df1f83f03fc3fc2c43fc"
+    "08808000300f20f1df1f83f03fc3fc2c43fc",
+    "fffe0fc0780300120960cc06c07c07803c1f",
+    "ffffff000ad6800801000000f9ff95ffffff",
+    "f9ff9ff9ff9fe5fe3fc27c23c23e03e1ffff",
+    "d8bd0bd0bc03e07c03c03c03c03c03c03803",
+    "000f7d7feffffff7fe7fe10092c905000e08",
+    "f00e11e33c93d8f3cf743f57f47f07f07f8f"
   ]
 }
