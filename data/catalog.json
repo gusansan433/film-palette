@@ -411772,10 +411772,578 @@
       "kind": "photo",
       "photographer": "Hubert Robert",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "f00e11e33c93d8f3cf743f57f47f07f07f8f"
+      "contentHash": "f00e11e33c93d8f3cf743f57f47f07f07f8f",
+      "category": "photo",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "eb730a96-749e-41be-aadc-97ec553c9442",
+      "title": "Wedding Dress",
+      "titleEn": "Wedding Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/eb730a96-749e-41be-aadc-97ec553c9442.jpg",
+      "thumbUrl": "/stills/eb730a96-749e-41be-aadc-97ec553c9442.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_173525",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_173525",
+      "buckets": [
+        "orange",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#dccebd",
+          "rgb": [
+            220,
+            206,
+            189
+          ],
+          "ratio": 0.3063151041666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#b3a99c",
+          "rgb": [
+            179,
+            169,
+            156
+          ],
+          "ratio": 0.2913411458333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#9e978f",
+          "rgb": [
+            158,
+            151,
+            143
+          ],
+          "ratio": 0.2530381944444444,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#8d857a",
+          "rgb": [
+            141,
+            133,
+            122
+          ],
+          "ratio": 0.11783854166666667,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#816d4c",
+          "rgb": [
+            129,
+            109,
+            76
+          ],
+          "ratio": 0.03146701388888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:03.360Z",
+      "fileKey": "archive:mma_wedding_dress_173525",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "3fe7fe7fe3fe3fc3fc198008000000000000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "0436aed1-a987-4dc3-93d2-d72ba5c81c52",
+      "title": "Two Japanese Men in Western Dress",
+      "titleEn": "Two Japanese Men in Western Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/0436aed1-a987-4dc3-93d2-d72ba5c81c52.jpg",
+      "thumbUrl": "/stills/0436aed1-a987-4dc3-93d2-d72ba5c81c52.jpg",
+      "pageUrl": "https://archive.org/details/mma_two_japanese_men_in_western_dress_55173",
+      "author": "Shunko",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_two_japanese_men_in_western_dress_55173",
+      "buckets": [
+        "orange",
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#f3d9b2",
+          "rgb": [
+            243,
+            217,
+            178
+          ],
+          "ratio": 0.2803819444444444,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#9f9481",
+          "rgb": [
+            159,
+            148,
+            129
+          ],
+          "ratio": 0.20985243055555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#fbeac9",
+          "rgb": [
+            251,
+            234,
+            201
+          ],
+          "ratio": 0.2082248263888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c4b698",
+          "rgb": [
+            196,
+            182,
+            152
+          ],
+          "ratio": 0.171875,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#837366",
+          "rgb": [
+            131,
+            115,
+            102
+          ],
+          "ratio": 0.1296657986111111,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:04.282Z",
+      "fileKey": "archive:mma_two_japanese_men_in_western_dress_55173",
+      "kind": "photo",
+      "photographer": "Shunko",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f80f98fb8fb8ff8fe0fa0f00f80d00c03e89",
+      "category": "photo",
+      "people": "two",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "ee0f4b26-24ac-4499-9d1c-a2e14e8358f8",
+      "title": "[Young Woman in Dotted Dress]",
+      "titleEn": "[Young Woman in Dotted Dress]",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/ee0f4b26-24ac-4499-9d1c-a2e14e8358f8.jpg",
+      "thumbUrl": "/stills/ee0f4b26-24ac-4499-9d1c-a2e14e8358f8.jpg",
+      "pageUrl": "https://archive.org/details/mma_young_woman_in_dotted_dress_269226",
+      "author": "Franz Antoine",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_young_woman_in_dotted_dress_269226",
+      "buckets": [
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#c9ba9b",
+          "rgb": [
+            201,
+            186,
+            155
+          ],
+          "ratio": 0.3082682291666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#b7a98d",
+          "rgb": [
+            183,
+            169,
+            141
+          ],
+          "ratio": 0.24913194444444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a49480",
+          "rgb": [
+            164,
+            148,
+            128
+          ],
+          "ratio": 0.24479166666666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e5d9c2",
+          "rgb": [
+            229,
+            217,
+            194
+          ],
+          "ratio": 0.14518229166666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#857565",
+          "rgb": [
+            133,
+            117,
+            101
+          ],
+          "ratio": 0.05262586805555555,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:05.652Z",
+      "fileKey": "archive:mma_young_woman_in_dotted_dress_269226",
+      "kind": "photo",
+      "photographer": "Franz Antoine",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "cc3f91f3df1ff0fe0fe07a1f861a05c03c03",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "a8c88544-efab-431f-92b9-30b112b384b8",
+      "title": "Alexander Cutting the Gordian Knot, Study for a Fresco in the Castel Sant'Angelo, Rome",
+      "titleEn": "Alexander Cutting the Gordian Knot, Study for a Fresco in the Castel Sant'Angelo, Rome",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/a8c88544-efab-431f-92b9-30b112b384b8.jpg",
+      "thumbUrl": "/stills/a8c88544-efab-431f-92b9-30b112b384b8.jpg",
+      "pageUrl": "https://archive.org/details/mma_alexander_cutting_the_gordian_knot_study_for_a_fresco_in_the_castel_santan_340465",
+      "author": "Perino del Vaga (Pietro Buonaccorsi)",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_alexander_cutting_the_gordian_knot_study_for_a_fresco_in_the_castel_santan_340465",
+      "buckets": [
+        "gray",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#756c62",
+          "rgb": [
+            117,
+            108,
+            98
+          ],
+          "ratio": 0.3246527777777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#595149",
+          "rgb": [
+            89,
+            81,
+            73
+          ],
+          "ratio": 0.2807074652777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#95897b",
+          "rgb": [
+            149,
+            137,
+            123
+          ],
+          "ratio": 0.19108072916666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#baab99",
+          "rgb": [
+            186,
+            171,
+            153
+          ],
+          "ratio": 0.12141927083333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e6dbc8",
+          "rgb": [
+            230,
+            219,
+            200
+          ],
+          "ratio": 0.08213975694444445,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:07.107Z",
+      "fileKey": "archive:mma_alexander_cutting_the_gordian_knot_study_for_a_fresco_in_the_castel_santan_340465",
+      "kind": "photo",
+      "photographer": "Perino del Vaga (Pietro Buonaccorsi)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "80ff0ff8f807c1fa0fe07807807805801807",
+      "category": "painting",
+      "subjects": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "52745a84-57b6-4390-85ae-26bd9e9ddd76",
+      "title": "Set of furniture",
+      "titleEn": "Set of furniture",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/52745a84-57b6-4390-85ae-26bd9e9ddd76.jpg",
+      "thumbUrl": "/stills/52745a84-57b6-4390-85ae-26bd9e9ddd76.jpg",
+      "pageUrl": "https://archive.org/details/mma_set_of_furniture_236095",
+      "author": "Louis Delanois",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_set_of_furniture_236095",
+      "buckets": [
+        "brown",
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#322419",
+          "rgb": [
+            50,
+            36,
+            25
+          ],
+          "ratio": 0.2494574652777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8d7454",
+          "rgb": [
+            141,
+            116,
+            84
+          ],
+          "ratio": 0.22645399305555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6f4d2f",
+          "rgb": [
+            111,
+            77,
+            47
+          ],
+          "ratio": 0.21082899305555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a5977f",
+          "rgb": [
+            165,
+            151,
+            127
+          ],
+          "ratio": 0.1867404513888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#cac5b5",
+          "rgb": [
+            202,
+            197,
+            181
+          ],
+          "ratio": 0.1265190972222222,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:12.004Z",
+      "fileKey": "archive:mma_set_of_furniture_236095",
+      "kind": "photo",
+      "photographer": "Louis Delanois",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffcffc3f8bf4ef09608607fc3fc0f8000000",
+      "category": "photo",
+      "subjects": [
+        "design"
+      ]
+    },
+    {
+      "id": "036728d1-acbc-4671-979b-fe834478efc0",
+      "title": "Wayfarers Looking at the Statue of Jizo Bosatsu in a Pine Grove at Hashiba",
+      "titleEn": "Wayfarers Looking at the Statue of Jizo Bosatsu in a Pine Grove at Hashiba",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/036728d1-acbc-4671-979b-fe834478efc0.jpg",
+      "thumbUrl": "/stills/036728d1-acbc-4671-979b-fe834478efc0.jpg",
+      "pageUrl": "https://archive.org/details/mma_wayfarers_looking_at_the_statue_of_jizo_bosatsu_in_a_pine_grove_at_hashiba_37194",
+      "author": "Utagawa Kuniyoshi",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wayfarers_looking_at_the_statue_of_jizo_bosatsu_in_a_pine_grove_at_hashiba_37194",
+      "buckets": [
+        "gray",
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#5e5950",
+          "rgb": [
+            94,
+            89,
+            80
+          ],
+          "ratio": 0.3427734375,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#727869",
+          "rgb": [
+            114,
+            120,
+            105
+          ],
+          "ratio": 0.2846137152777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#af9372",
+          "rgb": [
+            175,
+            147,
+            114
+          ],
+          "ratio": 0.22059461805555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#83705a",
+          "rgb": [
+            131,
+            112,
+            90
+          ],
+          "ratio": 0.12727864583333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f7edd4",
+          "rgb": [
+            247,
+            237,
+            212
+          ],
+          "ratio": 0.024739583333333332,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:13.263Z",
+      "fileKey": "archive:mma_wayfarers_looking_at_the_statue_of_jizo_bosatsu_in_a_pine_grove_at_hashiba_37194",
+      "kind": "photo",
+      "photographer": "Utagawa Kuniyoshi",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "82c0641e41600e0c608768769e61715f2fdf",
+      "category": "photo",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "4d0bdc97-521e-4a96-a2e0-0d476dd1866e",
+      "title": "Self-Portrait",
+      "titleEn": "Self-Portrait",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/4d0bdc97-521e-4a96-a2e0-0d476dd1866e.jpg",
+      "thumbUrl": "/stills/4d0bdc97-521e-4a96-a2e0-0d476dd1866e.jpg",
+      "pageUrl": "https://archive.org/details/mma_selfportrait_437504",
+      "author": "George Romney",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_selfportrait_437504",
+      "buckets": [
+        "brown",
+        "black"
+      ],
+      "palette": [
+        {
+          "hex": "#2e251e",
+          "rgb": [
+            46,
+            37,
+            30
+          ],
+          "ratio": 0.306640625,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#26201b",
+          "rgb": [
+            38,
+            32,
+            27
+          ],
+          "ratio": 0.2917751736111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#1f1e1b",
+          "rgb": [
+            31,
+            30,
+            27
+          ],
+          "ratio": 0.2856987847222222,
+          "bucket": "black"
+        },
+        {
+          "hex": "#906f58",
+          "rgb": [
+            144,
+            111,
+            88
+          ],
+          "ratio": 0.06304253472222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5a4336",
+          "rgb": [
+            90,
+            67,
+            54
+          ],
+          "ratio": 0.05284288194444445,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-05T05:05:14.584Z",
+      "fileKey": "archive:mma_selfportrait_437504",
+      "kind": "photo",
+      "photographer": "George Romney",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0700f8078070070060060000000000000000"
     }
   ],
-  "lastIngestDate": "2026-12-04",
+  "lastIngestDate": "2026-12-05",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -419822,7 +420390,25 @@
     "archive:L9597CN01",
     "archive:mma_wedding_dress_173515",
     "archive:clevelandart-1920.1558-textile-fragment",
-    "archive:StatueofaMaleNudewithHandonHip-NGA"
+    "archive:StatueofaMaleNudewithHandonHip-NGA",
+    "archive:mma_wedding_dress_173525",
+    "archive:mma_two_japanese_men_in_western_dress_55173",
+    "archive:mma_wedding_dress_174703",
+    "archive:mma_young_woman_in_dotted_dress_269226",
+    "archive:mma_dress_82122",
+    "archive:mma_alexander_cutting_the_gordian_knot_study_for_a_fresco_in_the_castel_santan_340465",
+    "archive:mma_mourning_dress_103099",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-07-22",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1942-10-09",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1942-04-13",
+    "archive:mma_table_chairs_in_chippendale_drawings_vol_i_390501",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1943-06-13",
+    "archive:mma_quilt_cover_70764",
+    "archive:mma_set_of_furniture_236095",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1944-03-23",
+    "archive:mma_wayfarers_looking_at_the_statue_of_jizo_bosatsu_in_a_pine_grove_at_hashiba_37194",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1942-12-10",
+    "archive:mma_selfportrait_437504"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -424727,6 +425313,13 @@
     "f9ff9ff9ff9fe5fe3fc27c23c23e03e1ffff",
     "d8bd0bd0bc03e07c03c03c03c03c03c03803",
     "000f7d7feffffff7fe7fe10092c905000e08",
-    "f00e11e33c93d8f3cf743f57f47f07f07f8f"
+    "f00e11e33c93d8f3cf743f57f47f07f07f8f",
+    "3fe7fe7fe3fe3fc3fc198008000000000000",
+    "f80f98fb8fb8ff8fe0fa0f00f80d00c03e89",
+    "cc3f91f3df1ff0fe0fe07a1f861a05c03c03",
+    "80ff0ff8f807c1fa0fe07807807805801807",
+    "ffcffc3f8bf4ef09608607fc3fc0f8000000",
+    "82c0641e41600e0c608768769e61715f2fdf",
+    "0700f8078070070060060000000000000000"
   ]
 }
