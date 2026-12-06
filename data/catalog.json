@@ -412340,10 +412340,656 @@
       "kind": "photo",
       "photographer": "George Romney",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "0700f8078070070060060000000000000000"
+      "contentHash": "0700f8078070070060060000000000000000",
+      "category": "painting",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "1e2cc934-a21f-4588-bf60-0d891e8d4785",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/1e2cc934-a21f-4588-bf60-0d891e8d4785.jpg",
+      "thumbUrl": "/stills/1e2cc934-a21f-4588-bf60-0d891e8d4785.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_103035",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_103035",
+      "buckets": [
+        "red",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#faf8f7",
+          "rgb": [
+            250,
+            248,
+            247
+          ],
+          "ratio": 0.3269314236111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#8c1913",
+          "rgb": [
+            140,
+            25,
+            19
+          ],
+          "ratio": 0.2607421875,
+          "bucket": "red"
+        },
+        {
+          "hex": "#65140f",
+          "rgb": [
+            101,
+            20,
+            15
+          ],
+          "ratio": 0.18760850694444445,
+          "bucket": "red"
+        },
+        {
+          "hex": "#a92c24",
+          "rgb": [
+            169,
+            44,
+            36
+          ],
+          "ratio": 0.11534288194444445,
+          "bucket": "red"
+        },
+        {
+          "hex": "#38100b",
+          "rgb": [
+            56,
+            16,
+            11
+          ],
+          "ratio": 0.109375,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:29.488Z",
+      "fileKey": "archive:mma_dress_103035",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e07e03c03c0bc03c07e07e03c03c03801801",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "7e3c7365-d566-42a0-be1f-3f4d4279b83f",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/7e3c7365-d566-42a0-be1f-3f4d4279b83f.jpg",
+      "thumbUrl": "/stills/7e3c7365-d566-42a0-be1f-3f4d4279b83f.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_102348",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_102348",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#957e55",
+          "rgb": [
+            149,
+            126,
+            85
+          ],
+          "ratio": 0.2965494791666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#ac9366",
+          "rgb": [
+            172,
+            147,
+            102
+          ],
+          "ratio": 0.22374131944444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#241b0f",
+          "rgb": [
+            36,
+            27,
+            15
+          ],
+          "ratio": 0.20703125,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6d5938",
+          "rgb": [
+            109,
+            89,
+            56
+          ],
+          "ratio": 0.18326822916666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bea577",
+          "rgb": [
+            190,
+            165,
+            119
+          ],
+          "ratio": 0.08940972222222222,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:30.651Z",
+      "fileKey": "archive:mma_dress_102348",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fffff0fffdff7f4212003ff7a00001e71000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "2107cfb8-c30f-41dd-a2fe-6ed8798412e0",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2107cfb8-c30f-41dd-a2fe-6ed8798412e0.jpg",
+      "thumbUrl": "/stills/2107cfb8-c30f-41dd-a2fe-6ed8798412e0.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_107887",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_107887",
+      "buckets": [
+        "blue",
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#e0e3e7",
+          "rgb": [
+            224,
+            227,
+            231
+          ],
+          "ratio": 0.4823133680555556,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#a18971",
+          "rgb": [
+            161,
+            137,
+            113
+          ],
+          "ratio": 0.1742621527777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c6b49c",
+          "rgb": [
+            198,
+            180,
+            156
+          ],
+          "ratio": 0.14366319444444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#755b46",
+          "rgb": [
+            117,
+            91,
+            70
+          ],
+          "ratio": 0.1259765625,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#402d20",
+          "rgb": [
+            64,
+            45,
+            32
+          ],
+          "ratio": 0.07378472222222222,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:31.662Z",
+      "fileKey": "archive:mma_dress_107887",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f0ff0ff0ff0fe0fe07e07e07e03c03801800",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "3f65b747-921e-4073-9c06-9168374e79b0",
+      "title": "Edwardian Fashion Plates",
+      "titleEn": "Edwardian Fashion Plates",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3f65b747-921e-4073-9c06-9168374e79b0.jpg",
+      "thumbUrl": "/stills/3f65b747-921e-4073-9c06-9168374e79b0.jpg",
+      "pageUrl": "https://archive.org/details/barbier-poirets-1912",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/barbier-poirets-1912",
+      "buckets": [
+        "blue",
+        "cyan",
+        "gray",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#1a2833",
+          "rgb": [
+            26,
+            40,
+            51
+          ],
+          "ratio": 0.3342013888888889,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#374449",
+          "rgb": [
+            55,
+            68,
+            73
+          ],
+          "ratio": 0.2761501736111111,
+          "bucket": "cyan"
+        },
+        {
+          "hex": "#586462",
+          "rgb": [
+            88,
+            100,
+            98
+          ],
+          "ratio": 0.2038845486111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#8e874f",
+          "rgb": [
+            142,
+            135,
+            79
+          ],
+          "ratio": 0.14876302083333334,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c9c6aa",
+          "rgb": [
+            201,
+            198,
+            170
+          ],
+          "ratio": 0.03700086805555555,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:32.710Z",
+      "fileKey": "archive:barbier-poirets-1912",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "34711b0d00f00f01f03f00f00f00ff1fe1f3",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "7e57dcdd-83ca-478e-aa39-188a5976b38d",
+      "title": "Textile",
+      "titleEn": "Textile",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/7e57dcdd-83ca-478e-aa39-188a5976b38d.jpg",
+      "thumbUrl": "/stills/7e57dcdd-83ca-478e-aa39-188a5976b38d.jpg",
+      "pageUrl": "https://archive.org/details/mma_textile_158406",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_textile_158406",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#e0ceb3",
+          "rgb": [
+            224,
+            206,
+            179
+          ],
+          "ratio": 0.3553602430555556,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c3b399",
+          "rgb": [
+            195,
+            179,
+            153
+          ],
+          "ratio": 0.24934895833333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a2937a",
+          "rgb": [
+            162,
+            147,
+            122
+          ],
+          "ratio": 0.20301649305555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e6ac88",
+          "rgb": [
+            230,
+            172,
+            136
+          ],
+          "ratio": 0.1391059027777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#7a6b55",
+          "rgb": [
+            122,
+            107,
+            85
+          ],
+          "ratio": 0.053168402777777776,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:33.784Z",
+      "fileKey": "archive:mma_textile_158406",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "bb75e30cd91d9bea14d73bff204fd7fff000",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "510ada24-17cd-44c4-9875-1cff8fca1ab8",
+      "title": "Kvinna och man med käpp. Akvarell av C.W. Swedman.\" Jfr Costume of Sweden Pl. 19 & 20.\"",
+      "titleEn": "Kvinna och man med käpp. Akvarell av C.W. Swedman.\" Jfr Costume of Sweden Pl. 19 & 20.\"",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/510ada24-17cd-44c4-9875-1cff8fca1ab8.jpg",
+      "thumbUrl": "/stills/510ada24-17cd-44c4-9875-1cff8fca1ab8.jpg",
+      "pageUrl": "https://archive.org/details/arkivkopia.se-digmus-nm-NMA.0070036",
+      "author": "Nordiska museet",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/arkivkopia.se-digmus-nm-NMA.0070036",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#ddd4c8",
+          "rgb": [
+            221,
+            212,
+            200
+          ],
+          "ratio": 0.3373480902777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d7cdc0",
+          "rgb": [
+            215,
+            205,
+            192
+          ],
+          "ratio": 0.2914496527777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c4b6a6",
+          "rgb": [
+            196,
+            182,
+            166
+          ],
+          "ratio": 0.1513671875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a9988a",
+          "rgb": [
+            169,
+            152,
+            138
+          ],
+          "ratio": 0.1361762152777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#74685e",
+          "rgb": [
+            116,
+            104,
+            94
+          ],
+          "ratio": 0.08365885416666667,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:35.610Z",
+      "fileKey": "archive:arkivkopia.se-digmus-nm-NMA.0070036",
+      "kind": "photo",
+      "photographer": "Nordiska museet",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "cfbef9fffff9e7be0de21e21ce1de1de1c61",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "de92cf75-62e2-4b4f-b1bb-25021d5eecaf",
+      "title": "Richard Menzel Posing in Eighteenth-Century Costume",
+      "titleEn": "Richard Menzel Posing in Eighteenth-Century Costume",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/de92cf75-62e2-4b4f-b1bb-25021d5eecaf.jpg",
+      "thumbUrl": "/stills/de92cf75-62e2-4b4f-b1bb-25021d5eecaf.jpg",
+      "pageUrl": "https://archive.org/details/RichardMenzelPosinginEighteenthCenturyCostume-NGA",
+      "author": "Adolph Menzel",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/RichardMenzelPosinginEighteenthCenturyCostume-NGA",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#906f4a",
+          "rgb": [
+            144,
+            111,
+            74
+          ],
+          "ratio": 0.5795355902777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#7d6344",
+          "rgb": [
+            125,
+            99,
+            68
+          ],
+          "ratio": 0.14973958333333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#644f37",
+          "rgb": [
+            100,
+            79,
+            55
+          ],
+          "ratio": 0.12760416666666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#453828",
+          "rgb": [
+            69,
+            56,
+            40
+          ],
+          "ratio": 0.12174479166666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#baa37f",
+          "rgb": [
+            186,
+            163,
+            127
+          ],
+          "ratio": 0.021375868055555556,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:36.609Z",
+      "fileKey": "archive:RichardMenzelPosinginEighteenthCenturyCostume-NGA",
+      "kind": "photo",
+      "photographer": "Adolph Menzel",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f87f07e03e07f83f83c03d87f05f33fb3f13",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "ecf37b47-e6f0-4843-b888-2d1b4b962187",
+      "title": "chest (?) fragment from a statue",
+      "titleEn": "chest (?) fragment from a statue",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/ecf37b47-e6f0-4843-b888-2d1b4b962187.jpg",
+      "thumbUrl": "/stills/ecf37b47-e6f0-4843-b888-2d1b4b962187.jpg",
+      "pageUrl": "https://archive.org/details/mma_chest__fragment_from_a_statue_561677",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_chest__fragment_from_a_statue_561677",
+      "buckets": [
+        "brown",
+        "purple"
+      ],
+      "palette": [
+        {
+          "hex": "#795746",
+          "rgb": [
+            121,
+            87,
+            70
+          ],
+          "ratio": 0.3211805555555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8e6d5b",
+          "rgb": [
+            142,
+            109,
+            91
+          ],
+          "ratio": 0.2710503472222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#fcfbfd",
+          "rgb": [
+            252,
+            251,
+            253
+          ],
+          "ratio": 0.21668836805555555,
+          "bucket": "purple"
+        },
+        {
+          "hex": "#5e4435",
+          "rgb": [
+            94,
+            68,
+            53
+          ],
+          "ratio": 0.11197916666666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#aa8f7e",
+          "rgb": [
+            170,
+            143,
+            126
+          ],
+          "ratio": 0.0791015625,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-06T04:41:38.279Z",
+      "fileKey": "archive:mma_chest__fragment_from_a_statue_561677",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "c8f807907c03803801801801801801c01c01"
     }
   ],
-  "lastIngestDate": "2026-12-05",
+  "lastIngestDate": "2026-12-06",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -420408,7 +421054,17 @@
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1944-03-23",
     "archive:mma_wayfarers_looking_at_the_statue_of_jizo_bosatsu_in_a_pine_grove_at_hashiba_37194",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1942-12-10",
-    "archive:mma_selfportrait_437504"
+    "archive:mma_selfportrait_437504",
+    "archive:mma_dress_103035",
+    "archive:mma_dress_102348",
+    "archive:mma_dress_107887",
+    "archive:barbier-poirets-1912",
+    "archive:mma_textile_158406",
+    "archive:mma_textile_175604",
+    "archive:arkivkopia.se-digmus-nm-NMA.0070036",
+    "archive:RichardMenzelPosinginEighteenthCenturyCostume-NGA",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-09-06",
+    "archive:mma_chest__fragment_from_a_statue_561677"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -425320,6 +425976,14 @@
     "80ff0ff8f807c1fa0fe07807807805801807",
     "ffcffc3f8bf4ef09608607fc3fc0f8000000",
     "82c0641e41600e0c608768769e61715f2fdf",
-    "0700f8078070070060060000000000000000"
+    "0700f8078070070060060000000000000000",
+    "e07e03c03c0bc03c07e07e03c03c03801801",
+    "fffff0fffdff7f4212003ff7a00001e71000",
+    "f0ff0ff0ff0fe0fe07e07e07e03c03801800",
+    "34711b0d00f00f01f03f00f00f00ff1fe1f3",
+    "bb75e30cd91d9bea14d73bff204fd7fff000",
+    "cfbef9fffff9e7be0de21e21ce1de1de1c61",
+    "f87f07e03e07f83f83c03d87f05f33fb3f13",
+    "c8f807907c03803801801801801801c01c01"
   ]
 }
