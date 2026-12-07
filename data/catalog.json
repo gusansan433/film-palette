@@ -412986,10 +412986,1796 @@
       "kind": "photo",
       "photographer": "Internet Archive",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "c8f807907c03803801801801801801c01c01"
+      "contentHash": "c8f807907c03803801801801801801c01c01",
+      "category": "photo",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "7acc0406-4883-4e45-8424-bfea9549c405",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/7acc0406-4883-4e45-8424-bfea9549c405.jpg",
+      "thumbUrl": "/stills/7acc0406-4883-4e45-8424-bfea9549c405.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_157729",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_157729",
+      "buckets": [
+        "white",
+        "blue"
+      ],
+      "palette": [
+        {
+          "hex": "#e3e4e6",
+          "rgb": [
+            227,
+            228,
+            230
+          ],
+          "ratio": 0.3108723958333333,
+          "bucket": "white"
+        },
+        {
+          "hex": "#dedfdf",
+          "rgb": [
+            222,
+            223,
+            223
+          ],
+          "ratio": 0.2978515625,
+          "bucket": "white"
+        },
+        {
+          "hex": "#142f3d",
+          "rgb": [
+            20,
+            47,
+            61
+          ],
+          "ratio": 0.2322048611111111,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#2e5365",
+          "rgb": [
+            46,
+            83,
+            101
+          ],
+          "ratio": 0.1361762152777778,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#688292",
+          "rgb": [
+            104,
+            130,
+            146
+          ],
+          "ratio": 0.022894965277777776,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:15.685Z",
+      "fileKey": "archive:mma_dress_157729",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f8ff8ff8ff8ff0fe07f07e07e07e07c07c07",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "e3864eac-73cc-42bb-920f-954a07a0d81b",
+      "title": "Wedding dress",
+      "titleEn": "Wedding dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/e3864eac-73cc-42bb-920f-954a07a0d81b.jpg",
+      "thumbUrl": "/stills/e3864eac-73cc-42bb-920f-954a07a0d81b.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_108117",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_108117",
+      "buckets": [
+        "gray",
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#bbb6af",
+          "rgb": [
+            187,
+            182,
+            175
+          ],
+          "ratio": 0.3133680555555556,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#a7a39d",
+          "rgb": [
+            167,
+            163,
+            157
+          ],
+          "ratio": 0.23111979166666666,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b4a075",
+          "rgb": [
+            180,
+            160,
+            117
+          ],
+          "ratio": 0.22547743055555555,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#917441",
+          "rgb": [
+            145,
+            116,
+            65
+          ],
+          "ratio": 0.11534288194444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#ddd0af",
+          "rgb": [
+            221,
+            208,
+            175
+          ],
+          "ratio": 0.11469184027777778,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:17.878Z",
+      "fileKey": "archive:mma_wedding_dress_108117",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0381bc3fe7ff7ff7bf63f63f00e403c03c03",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "7a08d3c1-85b0-4db4-a79b-f28e9dc22fb0",
+      "title": "Wedding dress",
+      "titleEn": "Wedding dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/7a08d3c1-85b0-4db4-a79b-f28e9dc22fb0.jpg",
+      "thumbUrl": "/stills/7a08d3c1-85b0-4db4-a79b-f28e9dc22fb0.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_159435",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_159435",
+      "buckets": [
+        "gray",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#555150",
+          "rgb": [
+            85,
+            81,
+            80
+          ],
+          "ratio": 0.4147135416666667,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#ecb97d",
+          "rgb": [
+            236,
+            185,
+            125
+          ],
+          "ratio": 0.1847873263888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c7874c",
+          "rgb": [
+            199,
+            135,
+            76
+          ],
+          "ratio": 0.17838541666666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#423a38",
+          "rgb": [
+            66,
+            58,
+            56
+          ],
+          "ratio": 0.14854600694444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#8a8280",
+          "rgb": [
+            138,
+            130,
+            128
+          ],
+          "ratio": 0.07356770833333333,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:18.795Z",
+      "fileKey": "archive:mma_wedding_dress_159435",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "00800800801c03c07c07e0fe1fffffffff7b",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "755d4328-2b5e-4d7d-9a2b-ec0aae296162",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/755d4328-2b5e-4d7d-9a2b-ec0aae296162.jpg",
+      "thumbUrl": "/stills/755d4328-2b5e-4d7d-9a2b-ec0aae296162.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_90867",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_90867",
+      "buckets": [
+        "brown",
+        "gray",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#d3d1cb",
+          "rgb": [
+            211,
+            209,
+            203
+          ],
+          "ratio": 0.4154730902777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#69593c",
+          "rgb": [
+            105,
+            89,
+            60
+          ],
+          "ratio": 0.1808810763888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8e8164",
+          "rgb": [
+            142,
+            129,
+            100
+          ],
+          "ratio": 0.1558159722222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#b4ab92",
+          "rgb": [
+            180,
+            171,
+            146
+          ],
+          "ratio": 0.1328125,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#40321c",
+          "rgb": [
+            64,
+            50,
+            28
+          ],
+          "ratio": 0.1150173611111111,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:19.815Z",
+      "fileKey": "archive:mma_dress_90867",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f7ffbff8ff07e07e07c23c03c01801801801",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "b7afbae8-024f-4a29-a3e2-19d4cec4d505",
+      "title": "Morning dress",
+      "titleEn": "Morning dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/b7afbae8-024f-4a29-a3e2-19d4cec4d505.jpg",
+      "thumbUrl": "/stills/b7afbae8-024f-4a29-a3e2-19d4cec4d505.jpg",
+      "pageUrl": "https://archive.org/details/mma_morning_dress_82115",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_morning_dress_82115",
+      "buckets": [
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#ddd3be",
+          "rgb": [
+            221,
+            211,
+            190
+          ],
+          "ratio": 0.37109375,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e8e1cf",
+          "rgb": [
+            232,
+            225,
+            207
+          ],
+          "ratio": 0.279296875,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#f0ebdd",
+          "rgb": [
+            240,
+            235,
+            221
+          ],
+          "ratio": 0.1603732638888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#cbbe9d",
+          "rgb": [
+            203,
+            190,
+            157
+          ],
+          "ratio": 0.1586371527777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#b55f3d",
+          "rgb": [
+            181,
+            95,
+            61
+          ],
+          "ratio": 0.030598958333333332,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:20.707Z",
+      "fileKey": "archive:mma_morning_dress_82115",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e00e02e026824b6effefecfeffecfaefab5a",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "c8b2f159-8c44-4e60-9d9c-b2b07ce5dfb8",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c8b2f159-8c44-4e60-9d9c-b2b07ce5dfb8.jpg",
+      "thumbUrl": "/stills/c8b2f159-8c44-4e60-9d9c-b2b07ce5dfb8.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_108201",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_108201",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#443728",
+          "rgb": [
+            68,
+            55,
+            40
+          ],
+          "ratio": 0.4041883680555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#382e21",
+          "rgb": [
+            56,
+            46,
+            33
+          ],
+          "ratio": 0.2465277777777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#4f4131",
+          "rgb": [
+            79,
+            65,
+            49
+          ],
+          "ratio": 0.2212456597222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#252119",
+          "rgb": [
+            37,
+            33,
+            25
+          ],
+          "ratio": 0.10221354166666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a49e8f",
+          "rgb": [
+            164,
+            158,
+            143
+          ],
+          "ratio": 0.025824652777777776,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:22.971Z",
+      "fileKey": "archive:mma_dress_108201",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0000b83807927c77c77ee3ef3db3c81e0000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "988bf4df-383b-430b-bd69-7b4a130fcb4d",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/988bf4df-383b-430b-bd69-7b4a130fcb4d.jpg",
+      "thumbUrl": "/stills/988bf4df-383b-430b-bd69-7b4a130fcb4d.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_103136",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_103136",
+      "buckets": [
+        "brown",
+        "white"
+      ],
+      "palette": [
+        {
+          "hex": "#1b1815",
+          "rgb": [
+            27,
+            24,
+            21
+          ],
+          "ratio": 0.4440104166666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f8f7f6",
+          "rgb": [
+            248,
+            247,
+            246
+          ],
+          "ratio": 0.3135850694444444,
+          "bucket": "white"
+        },
+        {
+          "hex": "#332e29",
+          "rgb": [
+            51,
+            46,
+            41
+          ],
+          "ratio": 0.17881944444444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6c655b",
+          "rgb": [
+            108,
+            101,
+            91
+          ],
+          "ratio": 0.03624131944444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b5afa7",
+          "rgb": [
+            181,
+            175,
+            167
+          ],
+          "ratio": 0.02734375,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:23.931Z",
+      "fileKey": "archive:mma_dress_103136",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f0fe07c03801801801e03e03e03c03c03c03",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "719a0d34-5f4d-4691-a2c8-f0cbdcf70b58",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/719a0d34-5f4d-4691-a2c8-f0cbdcf70b58.jpg",
+      "thumbUrl": "/stills/719a0d34-5f4d-4691-a2c8-f0cbdcf70b58.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_98069",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_98069",
+      "buckets": [
+        "yellow",
+        "black",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#f2eee4",
+          "rgb": [
+            242,
+            238,
+            228
+          ],
+          "ratio": 0.4561631944444444,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#1f1a1a",
+          "rgb": [
+            31,
+            26,
+            26
+          ],
+          "ratio": 0.3375651041666667,
+          "bucket": "black"
+        },
+        {
+          "hex": "#332d2b",
+          "rgb": [
+            51,
+            45,
+            43
+          ],
+          "ratio": 0.1616753472222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#e1dcd4",
+          "rgb": [
+            225,
+            220,
+            212
+          ],
+          "ratio": 0.029079861111111112,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#928a7d",
+          "rgb": [
+            146,
+            138,
+            125
+          ],
+          "ratio": 0.015516493055555556,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:26.553Z",
+      "fileKey": "archive:mma_dress_98069",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f0ff0ff0ff07e07e07e07e03c03c03c03c03",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "5cc79d39-5e43-4752-9518-ab448495b4f1",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/5cc79d39-5e43-4752-9518-ab448495b4f1.jpg",
+      "thumbUrl": "/stills/5cc79d39-5e43-4752-9518-ab448495b4f1.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_107843",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_107843",
+      "buckets": [
+        "red",
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#211819",
+          "rgb": [
+            33,
+            24,
+            25
+          ],
+          "ratio": 0.2470703125,
+          "bucket": "red"
+        },
+        {
+          "hex": "#b0a390",
+          "rgb": [
+            176,
+            163,
+            144
+          ],
+          "ratio": 0.24131944444444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#86695c",
+          "rgb": [
+            134,
+            105,
+            92
+          ],
+          "ratio": 0.1808810763888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#65312a",
+          "rgb": [
+            101,
+            49,
+            42
+          ],
+          "ratio": 0.1726345486111111,
+          "bucket": "red"
+        },
+        {
+          "hex": "#382321",
+          "rgb": [
+            56,
+            35,
+            33
+          ],
+          "ratio": 0.15809461805555555,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:28.952Z",
+      "fileKey": "archive:mma_dress_107843",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "052c52c73852e52e53c73a72a52e73e73c72",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "aa34b499-1a39-46e1-a9f3-a401648627c8",
+      "title": "Wedding Dress",
+      "titleEn": "Wedding Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/aa34b499-1a39-46e1-a9f3-a401648627c8.jpg",
+      "thumbUrl": "/stills/aa34b499-1a39-46e1-a9f3-a401648627c8.jpg",
+      "pageUrl": "https://archive.org/details/mma_wedding_dress_173523",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_wedding_dress_173523",
+      "buckets": [
+        "gray",
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#a9947b",
+          "rgb": [
+            169,
+            148,
+            123
+          ],
+          "ratio": 0.2670355902777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#aaa9a5",
+          "rgb": [
+            170,
+            169,
+            165
+          ],
+          "ratio": 0.2367621527777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#907a62",
+          "rgb": [
+            144,
+            122,
+            98
+          ],
+          "ratio": 0.2333984375,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#91918f",
+          "rgb": [
+            145,
+            145,
+            143
+          ],
+          "ratio": 0.19010416666666666,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#69553b",
+          "rgb": [
+            105,
+            85,
+            59
+          ],
+          "ratio": 0.07269965277777778,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:30.428Z",
+      "fileKey": "archive:mma_wedding_dress_173523",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e07e17e07c07e07e67677677677057047007",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "b01bfc74-91b6-4563-9d5e-fa3c1fe130dc",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/b01bfc74-91b6-4563-9d5e-fa3c1fe130dc.jpg",
+      "thumbUrl": "/stills/b01bfc74-91b6-4563-9d5e-fa3c1fe130dc.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_107841",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_107841",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#38342d",
+          "rgb": [
+            56,
+            52,
+            45
+          ],
+          "ratio": 0.5174696180555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#2f2c25",
+          "rgb": [
+            47,
+            44,
+            37
+          ],
+          "ratio": 0.23621961805555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#423e35",
+          "rgb": [
+            66,
+            62,
+            53
+          ],
+          "ratio": 0.16981336805555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#211f18",
+          "rgb": [
+            33,
+            31,
+            24
+          ],
+          "ratio": 0.047417534722222224,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f6f6f2",
+          "rgb": [
+            246,
+            246,
+            242
+          ],
+          "ratio": 0.029079861111111112,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:31.408Z",
+      "fileKey": "archive:mma_dress_107841",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "000000000000000000000000c088b8000fff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "257dce7b-edee-4a35-99a3-9dad066f5a49",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/257dce7b-edee-4a35-99a3-9dad066f5a49.jpg",
+      "thumbUrl": "/stills/257dce7b-edee-4a35-99a3-9dad066f5a49.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_79927",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_79927",
+      "buckets": [
+        "brown",
+        "gray",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#938d7b",
+          "rgb": [
+            147,
+            141,
+            123
+          ],
+          "ratio": 0.3630642361111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#807965",
+          "rgb": [
+            128,
+            121,
+            101
+          ],
+          "ratio": 0.2854817708333333,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#615239",
+          "rgb": [
+            97,
+            82,
+            57
+          ],
+          "ratio": 0.1261935763888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bbaa85",
+          "rgb": [
+            187,
+            170,
+            133
+          ],
+          "ratio": 0.12261284722222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#dbcaa3",
+          "rgb": [
+            219,
+            202,
+            163
+          ],
+          "ratio": 0.10264756944444445,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:32.367Z",
+      "fileKey": "archive:mma_dress_79927",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "c66e0ef9ef0ef8efaef2e72e30c20c2200c0",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "a47eb031-8e22-462c-b6bb-c27ae4a3ecbd",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/a47eb031-8e22-462c-b6bb-c27ae4a3ecbd.jpg",
+      "thumbUrl": "/stills/a47eb031-8e22-462c-b6bb-c27ae4a3ecbd.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_174646",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_174646",
+      "buckets": [
+        "gray",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#b8b4ac",
+          "rgb": [
+            184,
+            180,
+            172
+          ],
+          "ratio": 0.2856987847222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#c1a87f",
+          "rgb": [
+            193,
+            168,
+            127
+          ],
+          "ratio": 0.22688802083333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a8a79e",
+          "rgb": [
+            168,
+            167,
+            158
+          ],
+          "ratio": 0.2234157986111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#d1b995",
+          "rgb": [
+            209,
+            185,
+            149
+          ],
+          "ratio": 0.21495225694444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a58a61",
+          "rgb": [
+            165,
+            138,
+            97
+          ],
+          "ratio": 0.04904513888888889,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:33.331Z",
+      "fileKey": "archive:mma_dress_174646",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "7fe7f25f25fa7ee3ec3ec76c76e704204000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "95328261-2d98-4344-a31b-d87dd826c3c5",
+      "title": "Ball gown",
+      "titleEn": "Ball gown",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/95328261-2d98-4344-a31b-d87dd826c3c5.jpg",
+      "thumbUrl": "/stills/95328261-2d98-4344-a31b-d87dd826c3c5.jpg",
+      "pageUrl": "https://archive.org/details/mma_ball_gown_107893",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_ball_gown_107893",
+      "buckets": [
+        "orange",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#ded7d6",
+          "rgb": [
+            222,
+            215,
+            214
+          ],
+          "ratio": 0.279296875,
+          "bucket": "red"
+        },
+        {
+          "hex": "#dea591",
+          "rgb": [
+            222,
+            165,
+            145
+          ],
+          "ratio": 0.23795572916666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c0b7b2",
+          "rgb": [
+            192,
+            183,
+            178
+          ],
+          "ratio": 0.208984375,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c1836d",
+          "rgb": [
+            193,
+            131,
+            109
+          ],
+          "ratio": 0.19791666666666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a05745",
+          "rgb": [
+            160,
+            87,
+            69
+          ],
+          "ratio": 0.07584635416666667,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:34.211Z",
+      "fileKey": "archive:mma_ball_gown_107893",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "10f39f79f70ff07e07e17e0f40f00f007807",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "b9a8eaff-1e73-4e06-ba24-925e781f376c",
+      "title": "1903 06 Lowell Textile School",
+      "titleEn": "1903 06 Lowell Textile School",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/b9a8eaff-1e73-4e06-ba24-925e781f376c.jpg",
+      "thumbUrl": "/stills/b9a8eaff-1e73-4e06-ba24-925e781f376c.jpg",
+      "pageUrl": "https://archive.org/details/1903-06-lowell-textile-school-1892",
+      "author": "Sanborn-Perris Map Company Limited",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "buckets": [
+        "yellow",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#efe7bc",
+          "rgb": [
+            239,
+            231,
+            188
+          ],
+          "ratio": 0.3324652777777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e4ddb5",
+          "rgb": [
+            228,
+            221,
+            181
+          ],
+          "ratio": 0.3090277777777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d1c8a3",
+          "rgb": [
+            209,
+            200,
+            163
+          ],
+          "ratio": 0.15147569444444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c38d88",
+          "rgb": [
+            195,
+            141,
+            136
+          ],
+          "ratio": 0.146484375,
+          "bucket": "red"
+        },
+        {
+          "hex": "#807052",
+          "rgb": [
+            128,
+            112,
+            82
+          ],
+          "ratio": 0.060546875,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:35.080Z",
+      "fileKey": "archive:1903-06-lowell-textile-school-1892",
+      "kind": "photo",
+      "photographer": "Sanborn-Perris Map Company Limited",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "1fc7feffeffebfefcea00a00e58e78e7effe",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "067bb447-cf0b-4ec6-ab09-bf8b29f88440",
+      "title": "Birds and Flowers Textile",
+      "titleEn": "Birds and Flowers Textile",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/067bb447-cf0b-4ec6-ab09-bf8b29f88440.jpg",
+      "thumbUrl": "/stills/067bb447-cf0b-4ec6-ab09-bf8b29f88440.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1926.561-birds-and-flowers-te",
+      "author": "Charles Francis Annesley Voysey (British, 1857–1941)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "brown",
+        "green"
+      ],
+      "palette": [
+        {
+          "hex": "#95875a",
+          "rgb": [
+            149,
+            135,
+            90
+          ],
+          "ratio": 0.2621527777777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5e6441",
+          "rgb": [
+            94,
+            100,
+            65
+          ],
+          "ratio": 0.2458767361111111,
+          "bucket": "green"
+        },
+        {
+          "hex": "#a7a685",
+          "rgb": [
+            167,
+            166,
+            133
+          ],
+          "ratio": 0.20703125,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d0c599",
+          "rgb": [
+            208,
+            197,
+            153
+          ],
+          "ratio": 0.14756944444444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c1b081",
+          "rgb": [
+            193,
+            176,
+            129
+          ],
+          "ratio": 0.13736979166666666,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:36.042Z",
+      "fileKey": "archive:clevelandart-1926.561-birds-and-flowers-te",
+      "kind": "photo",
+      "photographer": "Charles Francis Annesley Voysey (British, 1857–1941)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fc78c6a0aa0ee3fc73fc080090e9dffcfbcf",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "332b42ac-64e1-44f3-8ec6-0efd0e2da025",
+      "title": "Textile Fragment",
+      "titleEn": "Textile Fragment",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/332b42ac-64e1-44f3-8ec6-0efd0e2da025.jpg",
+      "thumbUrl": "/stills/332b42ac-64e1-44f3-8ec6-0efd0e2da025.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1920.1526-textile-fragment",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#7f7247",
+          "rgb": [
+            127,
+            114,
+            71
+          ],
+          "ratio": 0.3433159722222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8e7e52",
+          "rgb": [
+            142,
+            126,
+            82
+          ],
+          "ratio": 0.2922092013888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6d623d",
+          "rgb": [
+            109,
+            98,
+            61
+          ],
+          "ratio": 0.2056206597222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f6efe6",
+          "rgb": [
+            246,
+            239,
+            230
+          ],
+          "ratio": 0.0974392361111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a18c62",
+          "rgb": [
+            161,
+            140,
+            98
+          ],
+          "ratio": 0.06141493055555555,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:36.943Z",
+      "fileKey": "archive:clevelandart-1920.1526-textile-fragment",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "8008018618218018c58c5ac5801801801801",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "1a96e131-dac6-415d-a25b-cc9508d44354",
+      "title": "[Japanese Woman in Traditional Dress Posing with Cat and Instrument]",
+      "titleEn": "[Japanese Woman in Traditional Dress Posing with Cat and Instrument]",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/1a96e131-dac6-415d-a25b-cc9508d44354.jpg",
+      "thumbUrl": "/stills/1a96e131-dac6-415d-a25b-cc9508d44354.jpg",
+      "pageUrl": "https://archive.org/details/mma_japanese_woman_in_traditional_dress_posing_with_cat_and_instrument_288526",
+      "author": "Shinichi Suzuki",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_japanese_woman_in_traditional_dress_posing_with_cat_and_instrument_288526",
+      "buckets": [
+        "brown",
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#beb191",
+          "rgb": [
+            190,
+            177,
+            145
+          ],
+          "ratio": 0.2961154513888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a08f77",
+          "rgb": [
+            160,
+            143,
+            119
+          ],
+          "ratio": 0.24674479166666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#7a6556",
+          "rgb": [
+            122,
+            101,
+            86
+          ],
+          "ratio": 0.19889322916666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#534038",
+          "rgb": [
+            83,
+            64,
+            56
+          ],
+          "ratio": 0.19227430555555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#e0c9aa",
+          "rgb": [
+            224,
+            201,
+            170
+          ],
+          "ratio": 0.06597222222222222,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:37.806Z",
+      "fileKey": "archive:mma_japanese_woman_in_traditional_dress_posing_with_cat_and_instrument_288526",
+      "kind": "photo",
+      "photographer": "Shinichi Suzuki",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fe7fe7fc7847047007007007307f87fc3ff0",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "5930acad-5440-434b-b67b-9005cbb60fbf",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/5930acad-5440-434b-b67b-9005cbb60fbf.jpg",
+      "thumbUrl": "/stills/5930acad-5440-434b-b67b-9005cbb60fbf.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_98216",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_98216",
+      "buckets": [
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#c1b18c",
+          "rgb": [
+            193,
+            177,
+            140
+          ],
+          "ratio": 0.3038194444444444,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c9b997",
+          "rgb": [
+            201,
+            185,
+            151
+          ],
+          "ratio": 0.2688802083333333,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#b8a67f",
+          "rgb": [
+            184,
+            166,
+            127
+          ],
+          "ratio": 0.1799045138888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d0c2a2",
+          "rgb": [
+            208,
+            194,
+            162
+          ],
+          "ratio": 0.1781684027777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a08c68",
+          "rgb": [
+            160,
+            140,
+            104
+          ],
+          "ratio": 0.06922743055555555,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:38.715Z",
+      "fileKey": "archive:mma_dress_98216",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ff8ff9ff8ff9ff9ff8ff0f80f808001e0000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "c8675846-0ab9-4da6-8f54-5c48b223943f",
+      "title": "Textile Fragment",
+      "titleEn": "Textile Fragment",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c8675846-0ab9-4da6-8f54-5c48b223943f.jpg",
+      "thumbUrl": "/stills/c8675846-0ab9-4da6-8f54-5c48b223943f.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1920.1910-textile-fragment",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "green",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#84865e",
+          "rgb": [
+            132,
+            134,
+            94
+          ],
+          "ratio": 0.28125,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#516647",
+          "rgb": [
+            81,
+            102,
+            71
+          ],
+          "ratio": 0.2417534722222222,
+          "bucket": "green"
+        },
+        {
+          "hex": "#a09e73",
+          "rgb": [
+            160,
+            158,
+            115
+          ],
+          "ratio": 0.20030381944444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#647351",
+          "rgb": [
+            100,
+            115,
+            81
+          ],
+          "ratio": 0.1833767361111111,
+          "bucket": "green"
+        },
+        {
+          "hex": "#f6f9f5",
+          "rgb": [
+            246,
+            249,
+            245
+          ],
+          "ratio": 0.09331597222222222,
+          "bucket": "green"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:39.656Z",
+      "fileKey": "archive:clevelandart-1920.1910-textile-fragment",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fff718e07e07c87c23bb0380018004000000",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "10de6e4b-41e6-48c5-a143-2fb0d2ca6306",
+      "title": "Portrait of a Man, Possibly Sir Soulden Lawrence",
+      "titleEn": "Portrait of a Man, Possibly Sir Soulden Lawrence",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/10de6e4b-41e6-48c5-a143-2fb0d2ca6306.jpg",
+      "thumbUrl": "/stills/10de6e4b-41e6-48c5-a143-2fb0d2ca6306.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1940.1219-portrait-of-a-man-po",
+      "author": "John I Smart (British, 1741–1811)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "white",
+        "orange",
+        "blue"
+      ],
+      "palette": [
+        {
+          "hex": "#f9f9f8",
+          "rgb": [
+            249,
+            249,
+            248
+          ],
+          "ratio": 0.3416883680555556,
+          "bucket": "white"
+        },
+        {
+          "hex": "#6c5b46",
+          "rgb": [
+            108,
+            91,
+            70
+          ],
+          "ratio": 0.21571180555555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#3a3228",
+          "rgb": [
+            58,
+            50,
+            40
+          ],
+          "ratio": 0.18370225694444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c2ac96",
+          "rgb": [
+            194,
+            172,
+            150
+          ],
+          "ratio": 0.1515842013888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#627685",
+          "rgb": [
+            98,
+            118,
+            133
+          ],
+          "ratio": 0.10731336805555555,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:41.164Z",
+      "fileKey": "archive:clevelandart-1940.1219-portrait-of-a-man-po",
+      "kind": "photo",
+      "photographer": "John I Smart (British, 1741–1811)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f0fe47c63871861801841861871c73e23f0f",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "people"
+      ]
+    },
+    {
+      "id": "e2ad55bd-ca91-4c78-b5d6-1f0646d1fa98",
+      "title": "Incline on the Morris and Essex Canal, Newark, New Jersey",
+      "titleEn": "Incline on the Morris and Essex Canal, Newark, New Jersey",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/e2ad55bd-ca91-4c78-b5d6-1f0646d1fa98.jpg",
+      "thumbUrl": "/stills/e2ad55bd-ca91-4c78-b5d6-1f0646d1fa98.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-2006.163-incline-on-the-morri",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#dbd3be",
+          "rgb": [
+            219,
+            211,
+            190
+          ],
+          "ratio": 0.3034939236111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#6b5c4f",
+          "rgb": [
+            107,
+            92,
+            79
+          ],
+          "ratio": 0.24110243055555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#918372",
+          "rgb": [
+            145,
+            131,
+            114
+          ],
+          "ratio": 0.20909288194444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#3e3127",
+          "rgb": [
+            62,
+            49,
+            39
+          ],
+          "ratio": 0.12858072916666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#b5aa96",
+          "rgb": [
+            181,
+            170,
+            150
+          ],
+          "ratio": 0.11773003472222222,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-07T05:03:43.458Z",
+      "fileKey": "archive:clevelandart-2006.163-incline-on-the-morri",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffffffffcff89e08200004000000801807e0"
     }
   ],
-  "lastIngestDate": "2026-12-06",
+  "lastIngestDate": "2026-12-07",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -421064,7 +422850,41 @@
     "archive:arkivkopia.se-digmus-nm-NMA.0070036",
     "archive:RichardMenzelPosinginEighteenthCenturyCostume-NGA",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-09-06",
-    "archive:mma_chest__fragment_from_a_statue_561677"
+    "archive:mma_chest__fragment_from_a_statue_561677",
+    "archive:mma_dress_157729",
+    "archive:clevelandart-1953.301-length-of-textile",
+    "archive:mma_morning_dress_108186",
+    "archive:mma_wedding_dress_108117",
+    "archive:mma_wedding_dress_159435",
+    "archive:mma_dress_90867",
+    "archive:mma_morning_dress_82115",
+    "archive:mma_dress_90866",
+    "archive:mma_dress_103491",
+    "archive:mma_dress_108201",
+    "archive:mma_dress_103136",
+    "archive:mma_dress_98220",
+    "archive:mma_morning_dress_107857",
+    "archive:mma_morning_dress_107995",
+    "archive:mma_dress_98069",
+    "archive:clevelandart-1920.1913-textile-fragment",
+    "archive:clevelandart-1952.558-lengths-of-silk-text",
+    "archive:mma_dress_107843",
+    "archive:mma_wedding_dress_173523",
+    "archive:mma_dress_107841",
+    "archive:mma_dress_79927",
+    "archive:mma_dress_174646",
+    "archive:mma_ball_gown_107893",
+    "archive:1903-06-lowell-textile-school-1892",
+    "archive:clevelandart-1926.561-birds-and-flowers-te",
+    "archive:clevelandart-1920.1526-textile-fragment",
+    "archive:mma_japanese_woman_in_traditional_dress_posing_with_cat_and_instrument_288526",
+    "archive:mma_dress_98216",
+    "archive:clevelandart-1920.1910-textile-fragment",
+    "archive:18xxc-tin-type-little-girl-3",
+    "archive:clevelandart-1940.1219-portrait-of-a-man-po",
+    "archive:mma_furniture_hardware_5234",
+    "archive:dr_map-of-puget-sound-and-surroundings-washington-territory-compiled-from-of-0256001",
+    "archive:clevelandart-2006.163-incline-on-the-morri"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -425984,6 +427804,28 @@
     "bb75e30cd91d9bea14d73bff204fd7fff000",
     "cfbef9fffff9e7be0de21e21ce1de1de1c61",
     "f87f07e03e07f83f83c03d87f05f33fb3f13",
-    "c8f807907c03803801801801801801c01c01"
+    "c8f807907c03803801801801801801c01c01",
+    "f8ff8ff8ff8ff0fe07f07e07e07e07c07c07",
+    "0381bc3fe7ff7ff7bf63f63f00e403c03c03",
+    "00800800801c03c07c07e0fe1fffffffff7b",
+    "f7ffbff8ff07e07e07c23c03c01801801801",
+    "e00e02e026824b6effefecfeffecfaefab5a",
+    "0000b83807927c77c77ee3ef3db3c81e0000",
+    "f0fe07c03801801801e03e03e03c03c03c03",
+    "f0ff0ff0ff07e07e07e07e03c03c03c03c03",
+    "052c52c73852e52e53c73a72a52e73e73c72",
+    "e07e17e07c07e07e67677677677057047007",
+    "000000000000000000000000c088b8000fff",
+    "c66e0ef9ef0ef8efaef2e72e30c20c2200c0",
+    "7fe7f25f25fa7ee3ec3ec76c76e704204000",
+    "10f39f79f70ff07e07e17e0f40f00f007807",
+    "1fc7feffeffebfefcea00a00e58e78e7effe",
+    "fc78c6a0aa0ee3fc73fc080090e9dffcfbcf",
+    "8008018618218018c58c5ac5801801801801",
+    "fe7fe7fc7847047007007007307f87fc3ff0",
+    "ff8ff9ff8ff9ff9ff8ff0f80f808001e0000",
+    "fff718e07e07c87c23bb0380018004000000",
+    "f0fe47c63871861801841861871c73e23f0f",
+    "ffffffffcff89e08200004000000801807e0"
   ]
 }
