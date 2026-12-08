@@ -414772,10 +414772,409 @@
       "kind": "photo",
       "photographer": "Internet Archive",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "ffffffffcff89e08200004000000801807e0"
+      "contentHash": "ffffffffcff89e08200004000000801807e0",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "296d4a26-d651-48f7-bf6a-4085fb1d16e8",
+      "title": "Dressing Gown",
+      "titleEn": "Dressing Gown",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/296d4a26-d651-48f7-bf6a-4085fb1d16e8.jpg",
+      "thumbUrl": "/stills/296d4a26-d651-48f7-bf6a-4085fb1d16e8.jpg",
+      "pageUrl": "https://archive.org/details/mma_dressing_gown_174729",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dressing_gown_174729",
+      "buckets": [
+        "orange",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#e2bea2",
+          "rgb": [
+            226,
+            190,
+            162
+          ],
+          "ratio": 0.2505425347222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#938f8c",
+          "rgb": [
+            147,
+            143,
+            140
+          ],
+          "ratio": 0.23046875,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#be9779",
+          "rgb": [
+            190,
+            151,
+            121
+          ],
+          "ratio": 0.22645399305555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a29e9b",
+          "rgb": [
+            162,
+            158,
+            155
+          ],
+          "ratio": 0.21299913194444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#804e32",
+          "rgb": [
+            128,
+            78,
+            50
+          ],
+          "ratio": 0.07953559027777778,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-08T08:58:10.605Z",
+      "fileKey": "archive:mma_dressing_gown_174729",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "3fe3fe3fe6d66f7160104104104324124000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "a0b57b83-c6e3-4960-bf26-ec0f6fa5832e",
+      "title": "Osiride statue of Senwosret I",
+      "titleEn": "Osiride statue of Senwosret I",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/a0b57b83-c6e3-4960-bf26-ec0f6fa5832e.jpg",
+      "thumbUrl": "/stills/a0b57b83-c6e3-4960-bf26-ec0f6fa5832e.jpg",
+      "pageUrl": "https://archive.org/details/mma_osiride_statue_of_senwosret_i_544189",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_osiride_statue_of_senwosret_i_544189",
+      "buckets": [
+        "brown",
+        "black"
+      ],
+      "palette": [
+        {
+          "hex": "#766b3c",
+          "rgb": [
+            118,
+            107,
+            60
+          ],
+          "ratio": 0.4027777777777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5b502a",
+          "rgb": [
+            91,
+            80,
+            42
+          ],
+          "ratio": 0.3096788194444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#16120a",
+          "rgb": [
+            22,
+            18,
+            10
+          ],
+          "ratio": 0.14420572916666666,
+          "bucket": "black"
+        },
+        {
+          "hex": "#988d55",
+          "rgb": [
+            152,
+            141,
+            85
+          ],
+          "ratio": 0.10503472222222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c8bc7b",
+          "rgb": [
+            200,
+            188,
+            123
+          ],
+          "ratio": 0.03830295138888889,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-08T08:58:12.518Z",
+      "fileKey": "archive:mma_osiride_statue_of_senwosret_i_544189",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "7ff2ff37f33f3b73f03f03fe37c3d83c01c0",
+      "category": "photo",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "639db7d0-a260-4411-864d-ae8e52049019",
+      "title": "Terracotta plank-shaped figurine",
+      "titleEn": "Terracotta plank-shaped figurine",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/639db7d0-a260-4411-864d-ae8e52049019.jpg",
+      "thumbUrl": "/stills/639db7d0-a260-4411-864d-ae8e52049019.jpg",
+      "pageUrl": "https://archive.org/details/mma_terracotta_plankshaped_figurine_241090",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_terracotta_plankshaped_figurine_241090",
+      "buckets": [
+        "black",
+        "orange",
+        "gray",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#2c2927",
+          "rgb": [
+            44,
+            41,
+            39
+          ],
+          "ratio": 0.5036892361111112,
+          "bucket": "black"
+        },
+        {
+          "hex": "#af7b66",
+          "rgb": [
+            175,
+            123,
+            102
+          ],
+          "ratio": 0.22667100694444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#3e3b39",
+          "rgb": [
+            62,
+            59,
+            57
+          ],
+          "ratio": 0.12022569444444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#6e5c55",
+          "rgb": [
+            110,
+            92,
+            85
+          ],
+          "ratio": 0.0818142361111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#d4cdc9",
+          "rgb": [
+            212,
+            205,
+            201
+          ],
+          "ratio": 0.0675998263888889,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-08T08:58:13.543Z",
+      "fileKey": "archive:mma_terracotta_plankshaped_figurine_241090",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0600e00600600f00f00f00f00f00f0ffefff",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "4d349354-d750-4cca-b0f1-e92541fb3277",
+      "title": "Self-portrait",
+      "titleEn": "Self-portrait",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/4d349354-d750-4cca-b0f1-e92541fb3277.jpg",
+      "thumbUrl": "/stills/4d349354-d750-4cca-b0f1-e92541fb3277.jpg",
+      "pageUrl": "https://archive.org/details/mma_selfportrait_238889",
+      "author": "Daniel Jean-Baptiste Dupuis",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_selfportrait_238889",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#a18e7e",
+          "rgb": [
+            161,
+            142,
+            126
+          ],
+          "ratio": 0.4212239583333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ad9989",
+          "rgb": [
+            173,
+            153,
+            137
+          ],
+          "ratio": 0.2824435763888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#93806f",
+          "rgb": [
+            147,
+            128,
+            111
+          ],
+          "ratio": 0.21875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c5afa1",
+          "rgb": [
+            197,
+            175,
+            161
+          ],
+          "ratio": 0.04893663194444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#4d3a2b",
+          "rgb": [
+            77,
+            58,
+            43
+          ],
+          "ratio": 0.028645833333333332,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-08T08:58:14.512Z",
+      "fileKey": "archive:mma_selfportrait_238889",
+      "kind": "photo",
+      "photographer": "Daniel Jean-Baptiste Dupuis",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "cfffef7bf77f7ff3ff27f03f087005000041",
+      "category": "painting",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "d5c572ef-47fc-4d07-a8b0-6ad8b6c57ea5",
+      "title": "Head of a male statue",
+      "titleEn": "Head of a male statue",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/d5c572ef-47fc-4d07-a8b0-6ad8b6c57ea5.jpg",
+      "thumbUrl": "/stills/d5c572ef-47fc-4d07-a8b0-6ad8b6c57ea5.jpg",
+      "pageUrl": "https://archive.org/details/mma_head_of_a_male_statue_546655",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_head_of_a_male_statue_546655",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#635239",
+          "rgb": [
+            99,
+            82,
+            57
+          ],
+          "ratio": 0.3388671875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#7e6c4f",
+          "rgb": [
+            126,
+            108,
+            79
+          ],
+          "ratio": 0.2143012152777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#252019",
+          "rgb": [
+            37,
+            32,
+            25
+          ],
+          "ratio": 0.2113715277777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bba378",
+          "rgb": [
+            187,
+            163,
+            120
+          ],
+          "ratio": 0.12293836805555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#433a2c",
+          "rgb": [
+            67,
+            58,
+            44
+          ],
+          "ratio": 0.1125217013888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-08T08:58:16.806Z",
+      "fileKey": "archive:mma_head_of_a_male_statue_546655",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0000403f83f83fc1fc3fc1fc1f80f8fbffff"
     }
   ],
-  "lastIngestDate": "2026-12-07",
+  "lastIngestDate": "2026-12-08",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -422884,7 +423283,15 @@
     "archive:clevelandart-1940.1219-portrait-of-a-man-po",
     "archive:mma_furniture_hardware_5234",
     "archive:dr_map-of-puget-sound-and-surroundings-washington-territory-compiled-from-of-0256001",
-    "archive:clevelandart-2006.163-incline-on-the-morri"
+    "archive:clevelandart-2006.163-incline-on-the-morri",
+    "archive:mma_dressing_gown_174729",
+    "archive:clevelandart-2013.11-design-for-a-fresco",
+    "archive:mma_osiride_statue_of_senwosret_i_544189",
+    "archive:mma_terracotta_plankshaped_figurine_241090",
+    "archive:mma_selfportrait_238889",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-08-08",
+    "archive:mma_sconce_in_chippendale_drawings_vol_i_390533",
+    "archive:mma_head_of_a_male_statue_546655"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -427826,6 +428233,11 @@
     "ff8ff9ff8ff9ff9ff8ff0f80f808001e0000",
     "fff718e07e07c87c23bb0380018004000000",
     "f0fe47c63871861801841861871c73e23f0f",
-    "ffffffffcff89e08200004000000801807e0"
+    "ffffffffcff89e08200004000000801807e0",
+    "3fe3fe3fe6d66f7160104104104324124000",
+    "7ff2ff37f33f3b73f03f03fe37c3d83c01c0",
+    "0600e00600600f00f00f00f00f00f0ffefff",
+    "cfffef7bf77f7ff3ff27f03f087005000041",
+    "0000403f83f83fc1fc3fc1fc1f80f8fbffff"
   ]
 }
