@@ -415171,10 +415171,171 @@
       "kind": "photo",
       "photographer": "Internet Archive",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "0000403f83f83fc1fc3fc1fc1f80f8fbffff"
+      "contentHash": "0000403f83f83fc1fc3fc1fc1f80f8fbffff",
+      "category": "photo",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "1d5e30da-27ab-40b8-ae1a-392a51ea1d44",
+      "title": "Thonet-exhibition 53",
+      "titleEn": "Thonet exhibition 53",
+      "titleZh": "未注明",
+      "director": "未注明",
+      "source": "commons",
+      "imageUrl": "/stills/1d5e30da-27ab-40b8-ae1a-392a51ea1d44.jpg",
+      "thumbUrl": "/stills/1d5e30da-27ab-40b8-ae1a-392a51ea1d44.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Thonet-exhibition_53.JPG",
+      "author": "Dominik Matus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "buckets": [
+        "gray",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#949590",
+          "rgb": [
+            148,
+            149,
+            144
+          ],
+          "ratio": 0.4660373263888889,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#adaba6",
+          "rgb": [
+            173,
+            171,
+            166
+          ],
+          "ratio": 0.17664930555555555,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#3a2d1f",
+          "rgb": [
+            58,
+            45,
+            31
+          ],
+          "ratio": 0.1537543402777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8e704a",
+          "rgb": [
+            142,
+            112,
+            74
+          ],
+          "ratio": 0.14344618055555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c0c1c2",
+          "rgb": [
+            192,
+            193,
+            194
+          ],
+          "ratio": 0.060112847222222224,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-09T08:24:02.083Z",
+      "fileKey": "File:Thonet-exhibition 53.JPG",
+      "kind": "photo",
+      "photographer": "Dominik Matus",
+      "sourceLabel": "维基共享资源",
+      "contentHash": "d03ee7e8fe0ce6df05e00e00c03e03e33eff",
+      "category": "photo",
+      "subjects": [
+        "design"
+      ]
+    },
+    {
+      "id": "4e563ce3-9448-43e3-9c42-43237ee711bc",
+      "title": "Ancient Greece Marble Stele of Daisios, Euthias and Euthykritos, from Brauron, mid-4th Cent. BC",
+      "titleEn": "Ancient Greece Marble Stele of Daisios, Euthias and Euthykritos, from Brauron, mid 4th Cent. BC",
+      "titleZh": "未注明",
+      "director": "未注明",
+      "source": "commons",
+      "imageUrl": "/stills/4e563ce3-9448-43e3-9c42-43237ee711bc.jpg",
+      "thumbUrl": "/stills/4e563ce3-9448-43e3-9c42-43237ee711bc.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Marble_Stele_of_Daisios,_Euthias_and_Euthykritos,_from_Brauron,_mid-4th_Cent._BC.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "buckets": [
+        "gray",
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#979285",
+          "rgb": [
+            151,
+            146,
+            133
+          ],
+          "ratio": 0.3994140625,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#957a58",
+          "rgb": [
+            149,
+            122,
+            88
+          ],
+          "ratio": 0.1628689236111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a89679",
+          "rgb": [
+            168,
+            150,
+            121
+          ],
+          "ratio": 0.1576605902777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#8a8171",
+          "rgb": [
+            138,
+            129,
+            113
+          ],
+          "ratio": 0.1566840277777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#796247",
+          "rgb": [
+            121,
+            98,
+            71
+          ],
+          "ratio": 0.12337239583333333,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-09T08:24:39.080Z",
+      "fileKey": "File:Ancient Greece Marble Stele of Daisios, Euthias and Euthykritos, from Brauron, mid-4th Cent. BC.jpg",
+      "kind": "film",
+      "photographer": "Gary Todd from Xinzheng, China",
+      "sourceLabel": "维基共享资源",
+      "contentHash": "f86f27f87f87ffffb7fa7f87783103003003"
     }
   ],
-  "lastIngestDate": "2026-12-08",
+  "lastIngestDate": "2026-12-09",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -423291,7 +423452,36 @@
     "archive:mma_selfportrait_238889",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-08-08",
     "archive:mma_sconce_in_chippendale_drawings_vol_i_390533",
-    "archive:mma_head_of_a_male_statue_546655"
+    "archive:mma_head_of_a_male_statue_546655",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1925-10-15",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1925-07-06",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1931-01-06",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2010-02-23",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1921-09-02",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1985-11-14",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1962-02-05",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1951-10-10",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1937-04-03",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2002-03-09",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2010-07-02",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2014-10-26",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1990-09-30",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1979-02-17",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-11-06",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2014-01-18",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1953-07-15",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1978-03-29",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1969-02-02",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1963-08-12",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1957-02-04",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1923-09-01",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2002-09-07",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1929-02-23",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2002-08-17",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1946-05-14",
+    "File:Thonet-exhibition 53.JPG",
+    "File:EB1911 Furniture Fig. 9.—Carved Mahogany Arm-chair, in the style of Chippendale, with ribbon pattern.jpg",
+    "File:Ancient Greece Marble Stele of Daisios, Euthias and Euthykritos, from Brauron, mid-4th Cent. BC.jpg"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -428238,6 +428428,8 @@
     "7ff2ff37f33f3b73f03f03fe37c3d83c01c0",
     "0600e00600600f00f00f00f00f00f0ffefff",
     "cfffef7bf77f7ff3ff27f03f087005000041",
-    "0000403f83f83fc1fc3fc1fc1f80f8fbffff"
+    "0000403f83f83fc1fc3fc1fc1f80f8fbffff",
+    "d03ee7e8fe0ce6df05e00e00c03e03e33eff",
+    "f86f27f87f87ffffb7fa7f87783103003003"
   ]
 }
