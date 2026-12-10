@@ -415332,10 +415332,1957 @@
       "kind": "film",
       "photographer": "Gary Todd from Xinzheng, China",
       "sourceLabel": "维基共享资源",
-      "contentHash": "f86f27f87f87ffffb7fa7f87783103003003"
+      "contentHash": "f86f27f87f87ffffb7fa7f87783103003003",
+      "category": "film",
+      "subjects": [
+        "people"
+      ]
+    },
+    {
+      "id": "3b1fd6b4-1dac-412b-a235-40d428e213b3",
+      "title": "Length of Textile",
+      "titleEn": "Length of Textile",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3b1fd6b4-1dac-412b-a235-40d428e213b3.jpg",
+      "thumbUrl": "/stills/3b1fd6b4-1dac-412b-a235-40d428e213b3.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1953.319-length-of-textile",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "gray",
+        "pink",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#a59891",
+          "rgb": [
+            165,
+            152,
+            145
+          ],
+          "ratio": 0.3160807291666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#8c7b78",
+          "rgb": [
+            140,
+            123,
+            120
+          ],
+          "ratio": 0.298828125,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#51283c",
+          "rgb": [
+            81,
+            40,
+            60
+          ],
+          "ratio": 0.16276041666666666,
+          "bucket": "pink"
+        },
+        {
+          "hex": "#6e545a",
+          "rgb": [
+            110,
+            84,
+            90
+          ],
+          "ratio": 0.15104166666666666,
+          "bucket": "red"
+        },
+        {
+          "hex": "#e1e0da",
+          "rgb": [
+            225,
+            224,
+            218
+          ],
+          "ratio": 0.0712890625,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:05.623Z",
+      "fileKey": "archive:clevelandart-1953.319-length-of-textile",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "8c3de7f18a11e319cf8868c3da5b18a10a29",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "5af23df0-d65d-4de8-b00f-c0b47039d049",
+      "title": "Length of Textile",
+      "titleEn": "Length of Textile",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/5af23df0-d65d-4de8-b00f-c0b47039d049.jpg",
+      "thumbUrl": "/stills/5af23df0-d65d-4de8-b00f-c0b47039d049.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1953.310-length-of-textile",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#cda28c",
+          "rgb": [
+            205,
+            162,
+            140
+          ],
+          "ratio": 0.3721788194444444,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d9b39e",
+          "rgb": [
+            217,
+            179,
+            158
+          ],
+          "ratio": 0.23426649305555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a07e6d",
+          "rgb": [
+            160,
+            126,
+            109
+          ],
+          "ratio": 0.17176649305555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#dcd7cc",
+          "rgb": [
+            220,
+            215,
+            204
+          ],
+          "ratio": 0.14344618055555555,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#6e5242",
+          "rgb": [
+            110,
+            82,
+            66
+          ],
+          "ratio": 0.0783420138888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:06.718Z",
+      "fileKey": "archive:clevelandart-1953.310-length-of-textile",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffdc61f29d289a59c7de7861905849e39e39",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "992a2e50-029b-4b3f-abf6-109d26711f7b",
+      "title": "Afternoon dress",
+      "titleEn": "Afternoon dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/992a2e50-029b-4b3f-abf6-109d26711f7b.jpg",
+      "thumbUrl": "/stills/992a2e50-029b-4b3f-abf6-109d26711f7b.jpg",
+      "pageUrl": "https://archive.org/details/mma_afternoon_dress_85417",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_afternoon_dress_85417",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#c9a878",
+          "rgb": [
+            201,
+            168,
+            120
+          ],
+          "ratio": 0.3473307291666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c29b65",
+          "rgb": [
+            194,
+            155,
+            101
+          ],
+          "ratio": 0.23958333333333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#b4884e",
+          "rgb": [
+            180,
+            136,
+            78
+          ],
+          "ratio": 0.1755642361111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d8b685",
+          "rgb": [
+            216,
+            182,
+            133
+          ],
+          "ratio": 0.1374782986111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a36f2f",
+          "rgb": [
+            163,
+            111,
+            47
+          ],
+          "ratio": 0.10004340277777778,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:07.582Z",
+      "fileKey": "archive:mma_afternoon_dress_85417",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffe7b8f98fff600400ffb0000a70670ff000",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "a1c1492f-d971-4049-90a1-7a305a232885",
+      "title": "Colorful mural in the Wynwood neighborhood of Miami, Florida, which Wikipedia calls \"one of the city's most happening districts\"",
+      "titleEn": "Colorful mural in the Wynwood neighborhood of Miami, Florida, which Wikipedia calls \"one of the city's most happening districts\"",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/a1c1492f-d971-4049-90a1-7a305a232885.jpg",
+      "thumbUrl": "/stills/a1c1492f-d971-4049-90a1-7a305a232885.jpg",
+      "pageUrl": "https://www.loc.gov/item/2020720699/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2020720699/",
+      "buckets": [
+        "gray",
+        "green",
+        "yellow",
+        "cyan"
+      ],
+      "palette": [
+        {
+          "hex": "#83826d",
+          "rgb": [
+            131,
+            130,
+            109
+          ],
+          "ratio": 0.3009982638888889,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#2a4033",
+          "rgb": [
+            42,
+            64,
+            51
+          ],
+          "ratio": 0.21495225694444445,
+          "bucket": "green"
+        },
+        {
+          "hex": "#b1b6b0",
+          "rgb": [
+            177,
+            182,
+            176
+          ],
+          "ratio": 0.21299913194444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b1a16f",
+          "rgb": [
+            177,
+            161,
+            111
+          ],
+          "ratio": 0.1877170138888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#447c87",
+          "rgb": [
+            68,
+            124,
+            135
+          ],
+          "ratio": 0.08333333333333333,
+          "bucket": "cyan"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:09.160Z",
+      "fileKey": "loc:http://www.loc.gov/item/2020720699/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "000000ffff0ffffdf9df8bf1c3f03b3ff000",
+      "category": "painting",
+      "subjects": [
+        "city"
+      ]
+    },
+    {
+      "id": "615a2e40-0456-48f3-9028-9382b292fcad",
+      "title": "One of several displays in what the City of Pocatello, Idaho, calls its Urban Outdoor Art Gallery, a series of painted murals, graffiti, and public art in an alleyway off Main Street in the city's Old Town neighborhood",
+      "titleEn": "One of several displays in what the City of Pocatello, Idaho, calls its Urban Outdoor Art Gallery, a series of painted murals, graffiti, and public art in an alleyway off Main Street in the city's Old Town neighborhood",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/615a2e40-0456-48f3-9028-9382b292fcad.jpg",
+      "thumbUrl": "/stills/615a2e40-0456-48f3-9028-9382b292fcad.jpg",
+      "pageUrl": "https://www.loc.gov/item/2023697554/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2023697554/",
+      "buckets": [
+        "blue",
+        "red",
+        "gray",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#322426",
+          "rgb": [
+            50,
+            36,
+            38
+          ],
+          "ratio": 0.2785373263888889,
+          "bucket": "red"
+        },
+        {
+          "hex": "#3f5867",
+          "rgb": [
+            63,
+            88,
+            103
+          ],
+          "ratio": 0.22081163194444445,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#979899",
+          "rgb": [
+            151,
+            152,
+            153
+          ],
+          "ratio": 0.20442708333333334,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#78aac5",
+          "rgb": [
+            120,
+            170,
+            197
+          ],
+          "ratio": 0.15299479166666666,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#956052",
+          "rgb": [
+            149,
+            96,
+            82
+          ],
+          "ratio": 0.14322916666666666,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:10.043Z",
+      "fileKey": "loc:http://www.loc.gov/item/2023697554/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "ff0ff4fafc310f0bf81fc3dc108019208000",
+      "category": "photo",
+      "subjects": [
+        "city",
+        "interior",
+        "graffiti"
+      ]
+    },
+    {
+      "id": "f3ab1f95-a20d-4308-a452-843db8c904a7",
+      "title": "Embroidery Picture",
+      "titleEn": "Embroidery Picture",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/f3ab1f95-a20d-4308-a452-843db8c904a7.jpg",
+      "thumbUrl": "/stills/f3ab1f95-a20d-4308-a452-843db8c904a7.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1926.237-embroidery-picture",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "yellow",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#655a4d",
+          "rgb": [
+            101,
+            90,
+            77
+          ],
+          "ratio": 0.3003472222222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8a836b",
+          "rgb": [
+            138,
+            131,
+            107
+          ],
+          "ratio": 0.2923177083333333,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#44342b",
+          "rgb": [
+            68,
+            52,
+            43
+          ],
+          "ratio": 0.2672526041666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a7967c",
+          "rgb": [
+            167,
+            150,
+            124
+          ],
+          "ratio": 0.0927734375,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e5d9cb",
+          "rgb": [
+            229,
+            217,
+            203
+          ],
+          "ratio": 0.047309027777777776,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:11.478Z",
+      "fileKey": "archive:clevelandart-1926.237-embroidery-picture",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fffffefffffefe82780f00e2000200000000",
+      "category": "photo",
+      "subjects": [
+        "design",
+        "pattern"
+      ]
+    },
+    {
+      "id": "17866454-4bfe-4380-810e-a73e96a68230",
+      "title": "Textile",
+      "titleEn": "Textile",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/17866454-4bfe-4380-810e-a73e96a68230.jpg",
+      "thumbUrl": "/stills/17866454-4bfe-4380-810e-a73e96a68230.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1940.362-textile",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "green",
+        "yellow",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#808d58",
+          "rgb": [
+            128,
+            141,
+            88
+          ],
+          "ratio": 0.3256293402777778,
+          "bucket": "green"
+        },
+        {
+          "hex": "#75814e",
+          "rgb": [
+            117,
+            129,
+            78
+          ],
+          "ratio": 0.2384982638888889,
+          "bucket": "green"
+        },
+        {
+          "hex": "#6d6e3e",
+          "rgb": [
+            109,
+            110,
+            62
+          ],
+          "ratio": 0.2240668402777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#8e9866",
+          "rgb": [
+            142,
+            152,
+            102
+          ],
+          "ratio": 0.1294487847222222,
+          "bucket": "green"
+        },
+        {
+          "hex": "#adb3b1",
+          "rgb": [
+            173,
+            179,
+            177
+          ],
+          "ratio": 0.08235677083333333,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:13.896Z",
+      "fileKey": "archive:clevelandart-1940.362-textile",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "8a384b885b8394b8878819ea8878819ab883",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "d6e870d9-6d7f-4d67-a3c5-7e0ebe5b0191",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/d6e870d9-6d7f-4d67-a3c5-7e0ebe5b0191.jpg",
+      "thumbUrl": "/stills/d6e870d9-6d7f-4d67-a3c5-7e0ebe5b0191.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_105571",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_105571",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#96755e",
+          "rgb": [
+            150,
+            117,
+            94
+          ],
+          "ratio": 0.5657552083333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#ad8d6f",
+          "rgb": [
+            173,
+            141,
+            111
+          ],
+          "ratio": 0.15657552083333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#77573f",
+          "rgb": [
+            119,
+            87,
+            63
+          ],
+          "ratio": 0.12261284722222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#e0d1bf",
+          "rgb": [
+            224,
+            209,
+            191
+          ],
+          "ratio": 0.109375,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#432b1b",
+          "rgb": [
+            67,
+            43,
+            27
+          ],
+          "ratio": 0.04568142361111111,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:14.768Z",
+      "fileKey": "archive:mma_dress_105571",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0ff1c31881b61040000000000820809fdfff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "0bc733c9-b2fb-454a-9f12-2ed3f496979b",
+      "title": "Textile Fragment",
+      "titleEn": "Textile Fragment",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/0bc733c9-b2fb-454a-9f12-2ed3f496979b.jpg",
+      "thumbUrl": "/stills/0bc733c9-b2fb-454a-9f12-2ed3f496979b.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1920.1664-textile-fragment",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#9a6827",
+          "rgb": [
+            154,
+            104,
+            39
+          ],
+          "ratio": 0.2830946180555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a47230",
+          "rgb": [
+            164,
+            114,
+            48
+          ],
+          "ratio": 0.2801649305555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#b1813f",
+          "rgb": [
+            177,
+            129,
+            63
+          ],
+          "ratio": 0.2550998263888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c19353",
+          "rgb": [
+            193,
+            147,
+            83
+          ],
+          "ratio": 0.15299479166666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ede7d7",
+          "rgb": [
+            237,
+            231,
+            215
+          ],
+          "ratio": 0.028645833333333332,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:17.111Z",
+      "fileKey": "archive:clevelandart-1920.1664-textile-fragment",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fff20f0030193183b0384630380181000ffe",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "c510b6d5-b758-4d46-b05f-4afb5507e382",
+      "title": "\"Free Speech\" mural by Icy and Sot, originally from Iran. 328 Ellery St., Brooklyn",
+      "titleEn": "\"Free Speech\" mural by Icy and Sot, originally from Iran. 328 Ellery St., Brooklyn",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/c510b6d5-b758-4d46-b05f-4afb5507e382.jpg",
+      "thumbUrl": "/stills/c510b6d5-b758-4d46-b05f-4afb5507e382.jpg",
+      "pageUrl": "https://www.loc.gov/item/2024641347/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2024641347/",
+      "buckets": [
+        "blue",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#3c4957",
+          "rgb": [
+            60,
+            73,
+            87
+          ],
+          "ratio": 0.22786458333333334,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#737a8b",
+          "rgb": [
+            115,
+            122,
+            139
+          ],
+          "ratio": 0.2231987847222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#e2eef6",
+          "rgb": [
+            226,
+            238,
+            246
+          ],
+          "ratio": 0.2116970486111111,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#9dafc0",
+          "rgb": [
+            157,
+            175,
+            192
+          ],
+          "ratio": 0.20909288194444445,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#14212d",
+          "rgb": [
+            20,
+            33,
+            45
+          ],
+          "ratio": 0.1281467013888889,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:18.266Z",
+      "fileKey": "loc:http://www.loc.gov/item/2024641347/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "fff83f33f59ff09703400000000000fccf84",
+      "category": "painting",
+      "subjects": []
+    },
+    {
+      "id": "2dd7ef31-7058-498d-a1ac-71efd2e65f33",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/2dd7ef31-7058-498d-a1ac-71efd2e65f33.jpg",
+      "thumbUrl": "/stills/2dd7ef31-7058-498d-a1ac-71efd2e65f33.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_103408",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_103408",
+      "buckets": [
+        "yellow",
+        "white"
+      ],
+      "palette": [
+        {
+          "hex": "#b4a279",
+          "rgb": [
+            180,
+            162,
+            121
+          ],
+          "ratio": 0.3474392361111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#f6f7f6",
+          "rgb": [
+            246,
+            247,
+            246
+          ],
+          "ratio": 0.3143446180555556,
+          "bucket": "white"
+        },
+        {
+          "hex": "#9f8f67",
+          "rgb": [
+            159,
+            143,
+            103
+          ],
+          "ratio": 0.22276475694444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#786f4f",
+          "rgb": [
+            120,
+            111,
+            79
+          ],
+          "ratio": 0.064453125,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c5b795",
+          "rgb": [
+            197,
+            183,
+            149
+          ],
+          "ratio": 0.05099826388888889,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:20.066Z",
+      "fileKey": "archive:mma_dress_103408",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e03c03d09909b0da05e07e03c03c03c01c01",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "3af2f403-dbc5-4e62-82ca-89fa60dae674",
+      "title": "Textile Fragment",
+      "titleEn": "Textile Fragment",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3af2f403-dbc5-4e62-82ca-89fa60dae674.jpg",
+      "thumbUrl": "/stills/3af2f403-dbc5-4e62-82ca-89fa60dae674.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1920.1519-textile-fragment",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#646455",
+          "rgb": [
+            100,
+            100,
+            85
+          ],
+          "ratio": 0.3148871527777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#4f5044",
+          "rgb": [
+            79,
+            80,
+            68
+          ],
+          "ratio": 0.2571614583333333,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#7f7663",
+          "rgb": [
+            127,
+            118,
+            99
+          ],
+          "ratio": 0.1654730902777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#725c48",
+          "rgb": [
+            114,
+            92,
+            72
+          ],
+          "ratio": 0.15245225694444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f2eee7",
+          "rgb": [
+            242,
+            238,
+            231
+          ],
+          "ratio": 0.11002604166666667,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:21.682Z",
+      "fileKey": "archive:clevelandart-1920.1519-textile-fragment",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fff000f01a00a00f22000000000000000fff",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "87cc495d-a742-4f68-b239-e674bd9afd2f",
+      "title": "MLK Jr. mural by Debbie Husband, 1993, The Original Bill Taco House, 219 E. Martin Luther King Boulevard, Los Angeles, photographed in 2013",
+      "titleEn": "MLK Jr. mural by Debbie Husband, 1993, The Original Bill Taco House, 219 E. Martin Luther King Boulevard, Los Angeles, photographed in 2013",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/87cc495d-a742-4f68-b239-e674bd9afd2f.jpg",
+      "thumbUrl": "/stills/87cc495d-a742-4f68-b239-e674bd9afd2f.jpg",
+      "pageUrl": "https://www.loc.gov/item/2018646665/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2018646665/",
+      "buckets": [
+        "blue",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#3a3036",
+          "rgb": [
+            58,
+            48,
+            54
+          ],
+          "ratio": 0.2378472222222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#c4cfe2",
+          "rgb": [
+            196,
+            207,
+            226
+          ],
+          "ratio": 0.2165798611111111,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#e4ecfb",
+          "rgb": [
+            228,
+            236,
+            251
+          ],
+          "ratio": 0.1967230902777778,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#8c777c",
+          "rgb": [
+            140,
+            119,
+            124
+          ],
+          "ratio": 0.1950954861111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#a2a5b5",
+          "rgb": [
+            162,
+            165,
+            181
+          ],
+          "ratio": 0.1537543402777778,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:23.063Z",
+      "fileKey": "loc:http://www.loc.gov/item/2018646665/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "000fffed97b9fffbc2be0ff1fe1fe1fc1000",
+      "category": "painting",
+      "subjects": []
+    },
+    {
+      "id": "8b02e46c-1c94-44e1-a583-f9ae435ef736",
+      "title": "Woman's Dress (One Panel)",
+      "titleEn": "Woman's Dress (One Panel)",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/8b02e46c-1c94-44e1-a583-f9ae435ef736.jpg",
+      "thumbUrl": "/stills/8b02e46c-1c94-44e1-a583-f9ae435ef736.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1921.947-woman-s-dress-one-pa",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "red",
+        "gray"
+      ],
+      "palette": [
+        {
+          "hex": "#6a3436",
+          "rgb": [
+            106,
+            52,
+            54
+          ],
+          "ratio": 0.2608506944444444,
+          "bucket": "red"
+        },
+        {
+          "hex": "#26201d",
+          "rgb": [
+            38,
+            32,
+            29
+          ],
+          "ratio": 0.24403211805555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#1f1c19",
+          "rgb": [
+            31,
+            28,
+            25
+          ],
+          "ratio": 0.2065972222222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c6c8c0",
+          "rgb": [
+            198,
+            200,
+            192
+          ],
+          "ratio": 0.1675347222222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#4d2629",
+          "rgb": [
+            77,
+            38,
+            41
+          ],
+          "ratio": 0.12098524305555555,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:25.493Z",
+      "fileKey": "archive:clevelandart-1921.947-woman-s-dress-one-pa",
+      "kind": "photo",
+      "photographer": "Woman",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "801c03c01801801801801801801c01c01801",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "f58ff4c0-9bdb-4aa1-a7a0-ce5110a79da9",
+      "title": "Artist Ruben Brucelyn touches up his self-portrait mural in a tunnel along Glendale Blvd. in Echo Park.  Brucelyn has been touching up his murals in the area that have been defaced by graffiti taggers",
+      "titleEn": "Artist Ruben Brucelyn touches up his self-portrait mural in a tunnel along Glendale Blvd. in Echo Park.  Brucelyn has been touching up his murals in the area that have been defaced by graffiti taggers",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/f58ff4c0-9bdb-4aa1-a7a0-ce5110a79da9.jpg",
+      "thumbUrl": "/stills/f58ff4c0-9bdb-4aa1-a7a0-ce5110a79da9.jpg",
+      "pageUrl": "https://www.loc.gov/item/2021649948/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2021649948/",
+      "buckets": [
+        "red",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#2c1b1e",
+          "rgb": [
+            44,
+            27,
+            30
+          ],
+          "ratio": 0.2741970486111111,
+          "bucket": "red"
+        },
+        {
+          "hex": "#b41f23",
+          "rgb": [
+            180,
+            31,
+            35
+          ],
+          "ratio": 0.2353515625,
+          "bucket": "red"
+        },
+        {
+          "hex": "#eadfd3",
+          "rgb": [
+            234,
+            223,
+            211
+          ],
+          "ratio": 0.1821831597222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d68a76",
+          "rgb": [
+            214,
+            138,
+            118
+          ],
+          "ratio": 0.17078993055555555,
+          "bucket": "red"
+        },
+        {
+          "hex": "#734744",
+          "rgb": [
+            115,
+            71,
+            68
+          ],
+          "ratio": 0.1374782986111111,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:26.358Z",
+      "fileKey": "loc:http://www.loc.gov/item/2021649948/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "fff8000003e07fcdfc510f00e00000000fff",
+      "category": "painting",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "nature",
+        "graffiti"
+      ]
+    },
+    {
+      "id": "55af0282-5a8c-4e64-9313-d2570b9135ac",
+      "title": "Textile with Paired Ducks in Roundels (Copy of a Medieval Silk)",
+      "titleEn": "Textile with Paired Ducks in Roundels (Copy of a Medieval Silk)",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/55af0282-5a8c-4e64-9313-d2570b9135ac.jpg",
+      "thumbUrl": "/stills/55af0282-5a8c-4e64-9313-d2570b9135ac.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1974.189-textile-with-paired",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#9a826d",
+          "rgb": [
+            154,
+            130,
+            109
+          ],
+          "ratio": 0.3560112847222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a7917c",
+          "rgb": [
+            167,
+            145,
+            124
+          ],
+          "ratio": 0.2709418402777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#837260",
+          "rgb": [
+            131,
+            114,
+            96
+          ],
+          "ratio": 0.18033854166666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#685b4c",
+          "rgb": [
+            104,
+            91,
+            76
+          ],
+          "ratio": 0.10460069444444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#e5dcd3",
+          "rgb": [
+            229,
+            220,
+            211
+          ],
+          "ratio": 0.0881076388888889,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:27.286Z",
+      "fileKey": "archive:clevelandart-1974.189-textile-with-paired",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "805801811bdf80f80f80f84f805801801b0f",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "62b55a77-2d60-41c3-bc42-4a831aafea30",
+      "title": "Afternoon dress",
+      "titleEn": "Afternoon dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/62b55a77-2d60-41c3-bc42-4a831aafea30.jpg",
+      "thumbUrl": "/stills/62b55a77-2d60-41c3-bc42-4a831aafea30.jpg",
+      "pageUrl": "https://archive.org/details/mma_afternoon_dress_174812",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_afternoon_dress_174812",
+      "buckets": [
+        "gray",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#b5b4b3",
+          "rgb": [
+            181,
+            180,
+            179
+          ],
+          "ratio": 0.5057508680555556,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b5a086",
+          "rgb": [
+            181,
+            160,
+            134
+          ],
+          "ratio": 0.16829427083333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#847972",
+          "rgb": [
+            132,
+            121,
+            114
+          ],
+          "ratio": 0.1335720486111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#e7cec0",
+          "rgb": [
+            231,
+            206,
+            192
+          ],
+          "ratio": 0.12239583333333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#453224",
+          "rgb": [
+            69,
+            50,
+            36
+          ],
+          "ratio": 0.06998697916666667,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:28.201Z",
+      "fileKey": "archive:mma_afternoon_dress_174812",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffbffff0ff07f07e03e07f07e07e07e07e07",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "1d9ce0c2-4831-4f3b-a015-d842f97274f5",
+      "title": "An expressive mural, or graffiti, depending upon one's point of view, in Spartanburg, South Carolina, a city in the foothills of the Blue Ridge Mountains roughly midway between Atlanta, Georgia, and Charlotte, North Carolina",
+      "titleEn": "An expressive mural, or graffiti, depending upon one's point of view, in Spartanburg, South Carolina, a city in the foothills of the Blue Ridge Mountains roughly midway between Atlanta, Georgia, and Charlotte, North Carolina",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/1d9ce0c2-4831-4f3b-a015-d842f97274f5.jpg",
+      "thumbUrl": "/stills/1d9ce0c2-4831-4f3b-a015-d842f97274f5.jpg",
+      "pageUrl": "https://www.loc.gov/item/2017880030/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2017880030/",
+      "buckets": [
+        "gray",
+        "yellow",
+        "blue"
+      ],
+      "palette": [
+        {
+          "hex": "#6d6b46",
+          "rgb": [
+            109,
+            107,
+            70
+          ],
+          "ratio": 0.3448350694444444,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#8c8c88",
+          "rgb": [
+            140,
+            140,
+            136
+          ],
+          "ratio": 0.2153862847222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#f5f6f9",
+          "rgb": [
+            245,
+            246,
+            249
+          ],
+          "ratio": 0.1880425347222222,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#bfbdb9",
+          "rgb": [
+            191,
+            189,
+            185
+          ],
+          "ratio": 0.14420572916666666,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#d9e2f0",
+          "rgb": [
+            217,
+            226,
+            240
+          ],
+          "ratio": 0.10753038194444445,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:32.571Z",
+      "fileKey": "loc:http://www.loc.gov/item/2017880030/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "ffffffffffe0603203000000000000010030",
+      "category": "painting",
+      "subjects": [
+        "city",
+        "graffiti"
+      ]
+    },
+    {
+      "id": "696bf6c5-b0d5-4acc-9072-23a9e61da0cf",
+      "title": "Afternoon dress",
+      "titleEn": "Afternoon dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/696bf6c5-b0d5-4acc-9072-23a9e61da0cf.jpg",
+      "thumbUrl": "/stills/696bf6c5-b0d5-4acc-9072-23a9e61da0cf.jpg",
+      "pageUrl": "https://archive.org/details/mma_afternoon_dress_107750",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_afternoon_dress_107750",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#a96e3a",
+          "rgb": [
+            169,
+            110,
+            58
+          ],
+          "ratio": 0.3156467013888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#915a2c",
+          "rgb": [
+            145,
+            90,
+            44
+          ],
+          "ratio": 0.2686631944444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bf844c",
+          "rgb": [
+            191,
+            132,
+            76
+          ],
+          "ratio": 0.2111545138888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#70401c",
+          "rgb": [
+            112,
+            64,
+            28
+          ],
+          "ratio": 0.1310763888888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#381f0a",
+          "rgb": [
+            56,
+            31,
+            10
+          ],
+          "ratio": 0.0734592013888889,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:34.197Z",
+      "fileKey": "archive:mma_afternoon_dress_107750",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "000130370bfafff5fb1f7aff1f810837cfff",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "7184bfec-269c-4d2a-9db2-c39b71c843a7",
+      "title": "Is it graffiti or art? Whatever it is, this wall drawing in San Angelo, the seat of Tom Green County, Texas, shows a patriotic flair, with a nod to the old Cactus Hotel in town",
+      "titleEn": "Is it graffiti or art? Whatever it is, this wall drawing in San Angelo, the seat of Tom Green County, Texas, shows a patriotic flair, with a nod to the old Cactus Hotel in town",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/7184bfec-269c-4d2a-9db2-c39b71c843a7.jpg",
+      "thumbUrl": "/stills/7184bfec-269c-4d2a-9db2-c39b71c843a7.jpg",
+      "pageUrl": "https://www.loc.gov/item/2014631375/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2014631375/",
+      "buckets": [
+        "gray",
+        "blue"
+      ],
+      "palette": [
+        {
+          "hex": "#989a9e",
+          "rgb": [
+            152,
+            154,
+            158
+          ],
+          "ratio": 0.23621961805555555,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#466282",
+          "rgb": [
+            70,
+            98,
+            130
+          ],
+          "ratio": 0.2199435763888889,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#6f7e8d",
+          "rgb": [
+            111,
+            126,
+            141
+          ],
+          "ratio": 0.21788194444444445,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#b9bbba",
+          "rgb": [
+            185,
+            187,
+            186
+          ],
+          "ratio": 0.1863064236111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#423e41",
+          "rgb": [
+            66,
+            62,
+            65
+          ],
+          "ratio": 0.1396484375,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:38.550Z",
+      "fileKey": "loc:http://www.loc.gov/item/2014631375/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "fffffffffffff10bc09c09c0960839830010",
+      "category": "photo",
+      "subjects": [
+        "graffiti"
+      ]
+    },
+    {
+      "id": "68478ed8-e3a2-423c-942d-e72704d15bb8",
+      "title": "Morris and Dennis Ave., looking North, Gladstone, Man. - Canada",
+      "titleEn": "Morris and Dennis Ave., looking North, Gladstone, Man. - Canada",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/68478ed8-e3a2-423c-942d-e72704d15bb8.jpg",
+      "thumbUrl": "/stills/68478ed8-e3a2-423c-942d-e72704d15bb8.jpg",
+      "pageUrl": "https://archive.org/details/PC000417",
+      "author": "Universal Postal Union Canada: Publisher",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/PC000417",
+      "buckets": [
+        "yellow",
+        "green",
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#e3dfc9",
+          "rgb": [
+            227,
+            223,
+            201
+          ],
+          "ratio": 0.4166666666666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#ccc8b4",
+          "rgb": [
+            204,
+            200,
+            180
+          ],
+          "ratio": 0.20323350694444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#fcfdfc",
+          "rgb": [
+            252,
+            253,
+            252
+          ],
+          "ratio": 0.16276041666666666,
+          "bucket": "green"
+        },
+        {
+          "hex": "#aaa190",
+          "rgb": [
+            170,
+            161,
+            144
+          ],
+          "ratio": 0.11653645833333333,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#936954",
+          "rgb": [
+            147,
+            105,
+            84
+          ],
+          "ratio": 0.1008029513888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:39.411Z",
+      "fileKey": "archive:PC000417",
+      "kind": "photo",
+      "photographer": "Universal Postal Union Canada: Publisher",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffffff81908000000000f81fefffffffffff",
+      "category": "photo",
+      "subjects": [
+        "people"
+      ]
+    },
+    {
+      "id": "2b3b8eb0-72df-423d-a490-843dec74b698",
+      "title": "Hugo Gyrl, queer feminist graffiti portraying super hero like witches. De Kalb Ave. and Broadway, Brooklyn",
+      "titleEn": "Hugo Gyrl, queer feminist graffiti portraying super hero like witches. De Kalb Ave. and Broadway, Brooklyn",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/2b3b8eb0-72df-423d-a490-843dec74b698.jpg",
+      "thumbUrl": "/stills/2b3b8eb0-72df-423d-a490-843dec74b698.jpg",
+      "pageUrl": "https://www.loc.gov/item/2022650893/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2022650893/",
+      "buckets": [
+        "gray",
+        "red",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#a7989d",
+          "rgb": [
+            167,
+            152,
+            157
+          ],
+          "ratio": 0.2789713541666667,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#dfd0cf",
+          "rgb": [
+            223,
+            208,
+            207
+          ],
+          "ratio": 0.2013888888888889,
+          "bucket": "red"
+        },
+        {
+          "hex": "#78696d",
+          "rgb": [
+            120,
+            105,
+            109
+          ],
+          "ratio": 0.19954427083333334,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#653734",
+          "rgb": [
+            101,
+            55,
+            52
+          ],
+          "ratio": 0.18055555555555555,
+          "bucket": "red"
+        },
+        {
+          "hex": "#d16b3e",
+          "rgb": [
+            209,
+            107,
+            62
+          ],
+          "ratio": 0.13953993055555555,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:49.925Z",
+      "fileKey": "loc:http://www.loc.gov/item/2022650893/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "008ffffffffe09f08fc0e00e000001000f01",
+      "category": "photo",
+      "subjects": [
+        "graffiti"
+      ]
+    },
+    {
+      "id": "91f946f2-d218-45c9-93ea-014cd24388a5",
+      "title": "Some of the eccentric, or graffiti, creations along Art Alley in Rapid City, the principal metropolis in far-western South Dakota, within that state's within that state's portion of the Black Hills range",
+      "titleEn": "Some of the eccentric, or graffiti, creations along Art Alley in Rapid City, the principal metropolis in far-western South Dakota, within that state's within that state's portion of the Black Hills range",
+      "titleZh": "",
+      "director": "",
+      "source": "loc",
+      "imageUrl": "/stills/91f946f2-d218-45c9-93ea-014cd24388a5.jpg",
+      "thumbUrl": "/stills/91f946f2-d218-45c9-93ea-014cd24388a5.jpg",
+      "pageUrl": "https://www.loc.gov/item/2021757484/",
+      "author": "Library of Congress",
+      "license": "No known restrictions / public domain",
+      "licenseUrl": "https://www.loc.gov/item/2021757484/",
+      "buckets": [
+        "gray",
+        "orange",
+        "blue",
+        "black"
+      ],
+      "palette": [
+        {
+          "hex": "#c8b796",
+          "rgb": [
+            200,
+            183,
+            150
+          ],
+          "ratio": 0.2986111111111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e6e8ed",
+          "rgb": [
+            230,
+            232,
+            237
+          ],
+          "ratio": 0.1996527777777778,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#1c1e22",
+          "rgb": [
+            28,
+            30,
+            34
+          ],
+          "ratio": 0.17643229166666666,
+          "bucket": "black"
+        },
+        {
+          "hex": "#49494a",
+          "rgb": [
+            73,
+            73,
+            74
+          ],
+          "ratio": 0.1657986111111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#88837e",
+          "rgb": [
+            136,
+            131,
+            126
+          ],
+          "ratio": 0.15950520833333334,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-10T11:58:53.715Z",
+      "fileKey": "loc:http://www.loc.gov/item/2021757484/",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "美国国会图书馆",
+      "contentHash": "fff000cff9b39e11202a0fe0fe0fc0fff27c",
+      "category": "film",
+      "subjects": [
+        "city",
+        "graffiti"
+      ]
+    },
+    {
+      "id": "d7f44389-ffbc-4b2d-9306-b001821d1b92",
+      "title": "Figural fresco in Pompeii watercolor by Luigi Bazzani",
+      "titleEn": "Pompeii watercolor by Luigi Bazzani",
+      "titleZh": "未注明",
+      "director": "未注明",
+      "source": "commons",
+      "imageUrl": "/stills/d7f44389-ffbc-4b2d-9306-b001821d1b92.jpg",
+      "thumbUrl": "/stills/d7f44389-ffbc-4b2d-9306-b001821d1b92.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Figural_fresco_in_Pompeii_watercolor_by_Luigi_Bazzani.jpg",
+      "author": "Luigi Bazzani",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Figural_fresco_in_Pompeii_watercolor_by_Luigi_Bazzani.jpg",
+      "buckets": [
+        "brown",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#342b25",
+          "rgb": [
+            52,
+            43,
+            37
+          ],
+          "ratio": 0.3995225694444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#42362b",
+          "rgb": [
+            66,
+            54,
+            43
+          ],
+          "ratio": 0.2694227430555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#b44632",
+          "rgb": [
+            180,
+            70,
+            50
+          ],
+          "ratio": 0.2099609375,
+          "bucket": "red"
+        },
+        {
+          "hex": "#d6bd9e",
+          "rgb": [
+            214,
+            189,
+            158
+          ],
+          "ratio": 0.06391059027777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#826f5a",
+          "rgb": [
+            130,
+            111,
+            90
+          ],
+          "ratio": 0.057183159722222224,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-10T12:02:04.993Z",
+      "fileKey": "File:Figural fresco in Pompeii watercolor by Luigi Bazzani.jpg",
+      "kind": "photo",
+      "photographer": "Luigi Bazzani",
+      "sourceLabel": "维基共享资源",
+      "contentHash": "ffffffffffc5000000000000100000000fff"
     }
   ],
-  "lastIngestDate": "2026-12-09",
+  "lastIngestDate": "2026-12-10",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -423481,7 +425428,70 @@
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1946-05-14",
     "File:Thonet-exhibition 53.JPG",
     "File:EB1911 Furniture Fig. 9.—Carved Mahogany Arm-chair, in the style of Chippendale, with ribbon pattern.jpg",
-    "File:Ancient Greece Marble Stele of Daisios, Euthias and Euthykritos, from Brauron, mid-4th Cent. BC.jpg"
+    "File:Ancient Greece Marble Stele of Daisios, Euthias and Euthykritos, from Brauron, mid-4th Cent. BC.jpg",
+    "archive:clevelandart-1953.319-length-of-textile",
+    "archive:clevelandart-1953.310-length-of-textile",
+    "archive:mma_afternoon_dress_85417",
+    "archive:clevelandart-1941.187-the-fantastic-dress",
+    "loc:http://www.loc.gov/item/2020720699/",
+    "loc:http://www.loc.gov/item/2023697554/",
+    "loc:http://www.loc.gov/item/2015647505/",
+    "archive:clevelandart-1926.237-embroidery-picture",
+    "archive:clevelandart-1952.558.b-length-of-silk-texti",
+    "archive:clevelandart-1954.314-silk-brocaded-textil",
+    "archive:clevelandart-1940.362-textile",
+    "archive:mma_dress_105571",
+    "archive:cvicl_002379",
+    "loc:http://www.loc.gov/item/2023697560/",
+    "archive:clevelandart-1920.1664-textile-fragment",
+    "loc:http://www.loc.gov/item/2024641347/",
+    "loc:http://www.loc.gov/item/2023697559/",
+    "archive:mma_dress_103408",
+    "loc:http://www.loc.gov/item/2023697561/",
+    "archive:clevelandart-1920.1519-textile-fragment",
+    "loc:http://www.loc.gov/item/2018646665/",
+    "loc:http://www.loc.gov/item/2023697558/",
+    "archive:mma_afternoon_dress_173975",
+    "archive:clevelandart-1921.947-woman-s-dress-one-pa",
+    "loc:http://www.loc.gov/item/2021649948/",
+    "archive:clevelandart-1974.189-textile-with-paired",
+    "archive:mma_afternoon_dress_174812",
+    "archive:mma_dress_103581",
+    "loc:http://www.loc.gov/item/2023697557/",
+    "loc:http://www.loc.gov/item/2017880030/",
+    "archive:clevelandart-1944.431-landscapes-woman-in",
+    "archive:mma_afternoon_dress_107750",
+    "loc:http://www.loc.gov/item/2023697555/",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1957-08-04",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1961-09-03",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1944-08-28",
+    "loc:http://www.loc.gov/item/2014631375/",
+    "archive:PC000417",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1955-05-10",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1944-09-11",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1956-05-01",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1945-05-06",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1956-02-03",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1946-11-02",
+    "archive:mma_ptah_statue_587598",
+    "archive:clevelandart-1947.183.5-chair",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1952-08-23",
+    "archive:PC001066",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1948-11-21",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1946-11-29",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1946-01-27",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1960-09-28",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1947-08-27",
+    "loc:http://www.loc.gov/item/2022650893/",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1945-09-17",
+    "archive:cvicl_000671",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1957-08-17",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1956-02-11",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1945-05-15",
+    "loc:http://www.loc.gov/item/2021757484/",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1961-07-28",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1948-06-30",
+    "File:Figural fresco in Pompeii watercolor by Luigi Bazzani.jpg"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -428430,6 +430440,30 @@
     "cfffef7bf77f7ff3ff27f03f087005000041",
     "0000403f83f83fc1fc3fc1fc1f80f8fbffff",
     "d03ee7e8fe0ce6df05e00e00c03e03e33eff",
-    "f86f27f87f87ffffb7fa7f87783103003003"
+    "f86f27f87f87ffffb7fa7f87783103003003",
+    "8c3de7f18a11e319cf8868c3da5b18a10a29",
+    "ffdc61f29d289a59c7de7861905849e39e39",
+    "ffe7b8f98fff600400ffb0000a70670ff000",
+    "000000ffff0ffffdf9df8bf1c3f03b3ff000",
+    "ff0ff4fafc310f0bf81fc3dc108019208000",
+    "fffffefffffefe82780f00e2000200000000",
+    "8a384b885b8394b8878819ea8878819ab883",
+    "0ff1c31881b61040000000000820809fdfff",
+    "fff20f0030193183b0384630380181000ffe",
+    "fff83f33f59ff09703400000000000fccf84",
+    "e03c03d09909b0da05e07e03c03c03c01c01",
+    "fff000f01a00a00f22000000000000000fff",
+    "000fffed97b9fffbc2be0ff1fe1fe1fc1000",
+    "801c03c01801801801801801801c01c01801",
+    "fff8000003e07fcdfc510f00e00000000fff",
+    "805801811bdf80f80f80f84f805801801b0f",
+    "ffbffff0ff07f07e03e07f07e07e07e07e07",
+    "ffffffffffe0603203000000000000010030",
+    "000130370bfafff5fb1f7aff1f810837cfff",
+    "fffffffffffff10bc09c09c0960839830010",
+    "ffffff81908000000000f81fefffffffffff",
+    "008ffffffffe09f08fc0e00e000001000f01",
+    "fff000cff9b39e11202a0fe0fe0fc0fff27c",
+    "ffffffffffc5000000000000100000000fff"
   ]
 }
