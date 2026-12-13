@@ -418415,10 +418415,255 @@
       "kind": "photo",
       "photographer": "Charles de Chatillon (French, 1777–1844)",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "3986644f2cf18f18708e04c20c0088000000"
+      "contentHash": "3986644f2cf18f18708e04c20c0088000000",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "people"
+      ]
+    },
+    {
+      "id": "c5abd3cc-c57e-4b82-bc5e-e027a065d137",
+      "title": "NASA Langley's B-757 test aircraft",
+      "titleEn": "NASA Langley's B-757 test aircraft",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c5abd3cc-c57e-4b82-bc5e-e027a065d137.jpg",
+      "thumbUrl": "/stills/c5abd3cc-c57e-4b82-bc5e-e027a065d137.jpg",
+      "pageUrl": "https://archive.org/details/2001-L-01154",
+      "author": "NASA/Langley Research Center",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/2001-L-01154",
+      "buckets": [
+        "gray",
+        "black",
+        "cyan"
+      ],
+      "palette": [
+        {
+          "hex": "#545a59",
+          "rgb": [
+            84,
+            90,
+            89
+          ],
+          "ratio": 0.2723524305555556,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#3d403d",
+          "rgb": [
+            61,
+            64,
+            61
+          ],
+          "ratio": 0.2521701388888889,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#6a767b",
+          "rgb": [
+            106,
+            118,
+            123
+          ],
+          "ratio": 0.19227430555555555,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#252725",
+          "rgb": [
+            37,
+            39,
+            37
+          ],
+          "ratio": 0.1802300347222222,
+          "bucket": "black"
+        },
+        {
+          "hex": "#93a6ad",
+          "rgb": [
+            147,
+            166,
+            173
+          ],
+          "ratio": 0.10297309027777778,
+          "bucket": "cyan"
+        }
+      ],
+      "addedAt": "2026-12-13T10:38:37.746Z",
+      "fileKey": "archive:2001-L-01154",
+      "kind": "photo",
+      "photographer": "NASA Langley",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fffffffffbfd0183c0be0e00870080000000",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "5e3a4b64-f819-454f-98b7-122e690a226d",
+      "title": "[Portrait of John Murer]",
+      "titleEn": "[Portrait of John Murer]",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/5e3a4b64-f819-454f-98b7-122e690a226d.jpg",
+      "thumbUrl": "/stills/5e3a4b64-f819-454f-98b7-122e690a226d.jpg",
+      "pageUrl": "https://archive.org/details/buf_18XX_002",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "buckets": [
+        "yellow",
+        "brown",
+        "green"
+      ],
+      "palette": [
+        {
+          "hex": "#747352",
+          "rgb": [
+            116,
+            115,
+            82
+          ],
+          "ratio": 0.3058810763888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a6a77e",
+          "rgb": [
+            166,
+            167,
+            126
+          ],
+          "ratio": 0.24869791666666666,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#312518",
+          "rgb": [
+            49,
+            37,
+            24
+          ],
+          "ratio": 0.23209635416666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#d7dcb6",
+          "rgb": [
+            215,
+            220,
+            182
+          ],
+          "ratio": 0.13248697916666666,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#e7f1d3",
+          "rgb": [
+            231,
+            241,
+            211
+          ],
+          "ratio": 0.0808376736111111,
+          "bucket": "green"
+        }
+      ],
+      "addedAt": "2026-12-13T10:38:40.758Z",
+      "fileKey": "archive:buf_18XX_002",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fc1fc1ff1ff1fb1ff1b812412012003fe000",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "3f701a55-0649-4b5a-84f4-b6bd690470fa",
+      "title": "Two Tiles title QS:P1476,en:\"Two Tiles\" label QS:Len,\"Two Tiles\"",
+      "titleEn": "Turkey; Iznik Two Tiles Google Art Project",
+      "titleZh": "未注明",
+      "director": "未注明",
+      "source": "commons",
+      "imageUrl": "/stills/3f701a55-0649-4b5a-84f4-b6bd690470fa.jpg",
+      "thumbUrl": "/stills/3f701a55-0649-4b5a-84f4-b6bd690470fa.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Turkey;_Iznik_-_Two_Tiles_-_Google_Art_Project.jpg",
+      "author": "Turkey; Iznik",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Turkey;_Iznik_-_Two_Tiles_-_Google_Art_Project.jpg",
+      "buckets": [
+        "blue",
+        "green",
+        "gray",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#dde5de",
+          "rgb": [
+            221,
+            229,
+            222
+          ],
+          "ratio": 0.3373480902777778,
+          "bucket": "green"
+        },
+        {
+          "hex": "#2b3e91",
+          "rgb": [
+            43,
+            62,
+            145
+          ],
+          "ratio": 0.3309461805555556,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#6790b3",
+          "rgb": [
+            103,
+            144,
+            179
+          ],
+          "ratio": 0.1488715277777778,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#bbbeb5",
+          "rgb": [
+            187,
+            190,
+            181
+          ],
+          "ratio": 0.09483506944444445,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#7b6d60",
+          "rgb": [
+            123,
+            109,
+            96
+          ],
+          "ratio": 0.08799913194444445,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-13T10:42:18.161Z",
+      "fileKey": "File:Turkey; Iznik - Two Tiles - Google Art Project.jpg",
+      "kind": "photo",
+      "photographer": "Turkey; Iznik",
+      "sourceLabel": "维基共享资源",
+      "contentHash": "cdf400818b3e9e7bf79b6fc684682780deef"
     }
   ],
-  "lastIngestDate": "2026-12-12",
+  "lastIngestDate": "2026-12-13",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -426647,7 +426892,21 @@
     "archive:mma_sketches_of_two_women_a_man_fighting_a_beast_two_furniture_fragments_from_16462",
     "archive:mma_frames_for_marble_slabs_in_chippendale_drawings_vol_i_390524",
     "archive:clevelandart-1940.1215-portrait-of-samuel-b",
-    "archive:clevelandart-1942.1160-portrait-of-a-man"
+    "archive:clevelandart-1942.1160-portrait-of-a-man",
+    "archive:2001-L-01154",
+    "archive:mma_in_honor_of_king_friedrich_william_of_wurtemburg_known_as_william_i_18166_191204",
+    "archive:2001-L-01155",
+    "archive:mma_johannes_gutenberg_ca_139314001486_commemorative_of_the_erection_in_ne_198665",
+    "archive:buf_18XX_002",
+    "archive:dr_john-young--sons-pioneer-undertakers-and-furniture-dealers-healdsburg-c-01104616",
+    "archive:2001-L-01119",
+    "archive:calajhs_000582",
+    "archive:2001-L-01137",
+    "File:Mogao Caves (54377844096).jpg",
+    "File:Aerial landscape (AM 87468-1).jpg",
+    "File:A description of the villa of Mr. Horace Walpole, youngest son of Sir Robert Walpole Earl of Orford, at Strawberry-Hill near Twickenham, Middlesex - with an inventory of t (IA descriptionofvil00walp 0).pdf",
+    "File:Живописное обозрение 1890, № 01-26 (1 янв. - 24 июня); № 27-52 (1 июля - 23 дек.) Page 0056.jpg",
+    "File:Turkey; Iznik - Two Tiles - Google Art Project.jpg"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -431634,6 +431893,9 @@
     "00408030026467477e77e62e71c39c1cc188",
     "000ff3070a75efd0fffff070af0bfe0fcfdc",
     "fdff9ff07c03c03831861861821801803c03",
-    "3986644f2cf18f18708e04c20c0088000000"
+    "3986644f2cf18f18708e04c20c0088000000",
+    "fffffffffbfd0183c0be0e00870080000000",
+    "fc1fc1ff1ff1fb1ff1b812412012003fe000",
+    "cdf400818b3e9e7bf79b6fc684682780deef"
   ]
 }
