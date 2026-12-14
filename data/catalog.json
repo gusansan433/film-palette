@@ -418660,10 +418660,746 @@
       "kind": "photo",
       "photographer": "Turkey; Iznik",
       "sourceLabel": "维基共享资源",
-      "contentHash": "cdf400818b3e9e7bf79b6fc684682780deef"
+      "contentHash": "cdf400818b3e9e7bf79b6fc684682780deef",
+      "category": "photo",
+      "people": "two",
+      "subjects": []
+    },
+    {
+      "id": "9e775543-f579-422d-be87-d31b373a8b25",
+      "title": "Girl in a Japanese Costume",
+      "titleEn": "Girl in a Japanese Costume",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/9e775543-f579-422d-be87-d31b373a8b25.jpg",
+      "thumbUrl": "/stills/9e775543-f579-422d-be87-d31b373a8b25.jpg",
+      "pageUrl": "https://archive.org/details/brooklynmuseum-o1811-girl-in-a-japanese-costume",
+      "author": "William Merritt Chase",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/brooklynmuseum-o1811-girl-in-a-japanese-costume",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#755323",
+          "rgb": [
+            117,
+            83,
+            35
+          ],
+          "ratio": 0.3459201388888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8a6637",
+          "rgb": [
+            138,
+            102,
+            55
+          ],
+          "ratio": 0.24793836805555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#ad9181",
+          "rgb": [
+            173,
+            145,
+            129
+          ],
+          "ratio": 0.2417534722222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e5c4a3",
+          "rgb": [
+            229,
+            196,
+            163
+          ],
+          "ratio": 0.08506944444444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#3d2714",
+          "rgb": [
+            61,
+            39,
+            20
+          ],
+          "ratio": 0.0793185763888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:03.354Z",
+      "fileKey": "archive:brooklynmuseum-o1811-girl-in-a-japanese-costume",
+      "kind": "photo",
+      "photographer": "William Merritt Chase",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0600e00e004000007007e0fe1fe1fe3fe3fe",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "19d3766a-42df-4040-bfdc-752545f332bb",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/19d3766a-42df-4040-bfdc-752545f332bb.jpg",
+      "thumbUrl": "/stills/19d3766a-42df-4040-bfdc-752545f332bb.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_97797",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_97797",
+      "buckets": [
+        "orange",
+        "brown",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#d3a956",
+          "rgb": [
+            211,
+            169,
+            86
+          ],
+          "ratio": 0.3363715277777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#cb9c4a",
+          "rgb": [
+            203,
+            156,
+            74
+          ],
+          "ratio": 0.2841796875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ba8738",
+          "rgb": [
+            186,
+            135,
+            56
+          ],
+          "ratio": 0.1943359375,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#d8b463",
+          "rgb": [
+            216,
+            180,
+            99
+          ],
+          "ratio": 0.1218532986111111,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#99621f",
+          "rgb": [
+            153,
+            98,
+            31
+          ],
+          "ratio": 0.0632595486111111,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:04.362Z",
+      "fileKey": "archive:mma_dress_97797",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "3ff0610790601fb1fb0702675ff1fd3f93f8",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "bcf68e7b-8145-4aac-8f8f-ee9ad0d54ef9",
+      "title": "Woman in Japanese Costume",
+      "titleEn": "Woman in Japanese Costume",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/bcf68e7b-8145-4aac-8f8f-ee9ad0d54ef9.jpg",
+      "thumbUrl": "/stills/bcf68e7b-8145-4aac-8f8f-ee9ad0d54ef9.jpg",
+      "pageUrl": "https://archive.org/details/brooklynmuseum-o7-woman-in-japanese-costume",
+      "author": "Robert Frederick Blum",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/brooklynmuseum-o7-woman-in-japanese-costume",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#695d3e",
+          "rgb": [
+            105,
+            93,
+            62
+          ],
+          "ratio": 0.3929036458333333,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6d6143",
+          "rgb": [
+            109,
+            97,
+            67
+          ],
+          "ratio": 0.3570963541666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#3c3524",
+          "rgb": [
+            60,
+            53,
+            36
+          ],
+          "ratio": 0.11805555555555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#52482e",
+          "rgb": [
+            82,
+            72,
+            46
+          ],
+          "ratio": 0.0810546875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#27251c",
+          "rgb": [
+            39,
+            37,
+            28
+          ],
+          "ratio": 0.05088975694444445,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:05.245Z",
+      "fileKey": "archive:brooklynmuseum-o7-woman-in-japanese-costume",
+      "kind": "photo",
+      "photographer": "Robert Frederick Blum",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f07f07f07f03f03f07faff8ff8ff9fffffff",
+      "category": "photo",
+      "subjects": [
+        "people",
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "b45e9003-859e-4408-b989-5e88a3b5a2ef",
+      "title": "Dressing Gown",
+      "titleEn": "Dressing Gown",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/b45e9003-859e-4408-b989-5e88a3b5a2ef.jpg",
+      "thumbUrl": "/stills/b45e9003-859e-4408-b989-5e88a3b5a2ef.jpg",
+      "pageUrl": "https://archive.org/details/mma_dressing_gown_175585",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dressing_gown_175585",
+      "buckets": [
+        "gray",
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#aaaaa4",
+          "rgb": [
+            170,
+            170,
+            164
+          ],
+          "ratio": 0.3786892361111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#927660",
+          "rgb": [
+            146,
+            118,
+            96
+          ],
+          "ratio": 0.2179904513888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#aa917b",
+          "rgb": [
+            170,
+            145,
+            123
+          ],
+          "ratio": 0.1646050347222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#b8b8b6",
+          "rgb": [
+            184,
+            184,
+            182
+          ],
+          "ratio": 0.1501736111111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#5f4a3a",
+          "rgb": [
+            95,
+            74,
+            58
+          ],
+          "ratio": 0.08854166666666667,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:06.228Z",
+      "fileKey": "archive:mma_dressing_gown_175585",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "c4390bb0bb0bb0fe0fe0fe0fe0fe0fe0fe07",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "797aeb62-5537-4eb6-bbaf-3740394494c9",
+      "title": "Portrait of Francesco Sforza and Frame",
+      "titleEn": "Portrait of Francesco Sforza and Frame",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/797aeb62-5537-4eb6-bbaf-3740394494c9.jpg",
+      "thumbUrl": "/stills/797aeb62-5537-4eb6-bbaf-3740394494c9.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1940.348-portrait-of-francesc",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "yellow",
+        "brown",
+        "green"
+      ],
+      "palette": [
+        {
+          "hex": "#3e3d2d",
+          "rgb": [
+            62,
+            61,
+            45
+          ],
+          "ratio": 0.2271050347222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#68624a",
+          "rgb": [
+            104,
+            98,
+            74
+          ],
+          "ratio": 0.2074652777777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#191b14",
+          "rgb": [
+            25,
+            27,
+            20
+          ],
+          "ratio": 0.19737413194444445,
+          "bucket": "green"
+        },
+        {
+          "hex": "#d5bda2",
+          "rgb": [
+            213,
+            189,
+            162
+          ],
+          "ratio": 0.1860894097222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a79277",
+          "rgb": [
+            167,
+            146,
+            119
+          ],
+          "ratio": 0.18196614583333334,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:12.230Z",
+      "fileKey": "archive:clevelandart-1940.348-portrait-of-francesc",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "1fd0fd0fe0ff07e03e0de0f01f01f8038000",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "9fa0482b-3e23-4b43-9b1c-445d0a856354",
+      "title": "Portrait of Juan Maria Osorio",
+      "titleEn": "Portrait of Juan Maria Osorio",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/9fa0482b-3e23-4b43-9b1c-445d0a856354.jpg",
+      "thumbUrl": "/stills/9fa0482b-3e23-4b43-9b1c-445d0a856354.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1946.431-portrait-of-juan-mar",
+      "author": "Agustín Esteve y Marques (Spanish, 1753–c. 1820)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "cyan",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#5e513c",
+          "rgb": [
+            94,
+            81,
+            60
+          ],
+          "ratio": 0.4920789930555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#403d31",
+          "rgb": [
+            64,
+            61,
+            49
+          ],
+          "ratio": 0.16731770833333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#86643e",
+          "rgb": [
+            134,
+            100,
+            62
+          ],
+          "ratio": 0.16048177083333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#48656a",
+          "rgb": [
+            72,
+            101,
+            106
+          ],
+          "ratio": 0.0964626736111111,
+          "bucket": "cyan"
+        },
+        {
+          "hex": "#b3957d",
+          "rgb": [
+            179,
+            149,
+            125
+          ],
+          "ratio": 0.08365885416666667,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:13.212Z",
+      "fileKey": "archive:clevelandart-1946.431-portrait-of-juan-mar",
+      "kind": "photo",
+      "photographer": "Agustín Esteve y Marques (Spanish, 1753–c. 1820)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "7497600f60ef07f17f1fb0db00b001080062",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "c65ad3d6-0ba4-44ac-833c-65a51f59e511",
+      "title": "Portrait of Charles Howard, 2nd Baron Howard of Effingham, later 1st Earl of Nottingham",
+      "titleEn": "Portrait of Charles Howard, 2nd Baron Howard of Effingham, later 1st Earl of Nottingham",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c65ad3d6-0ba4-44ac-833c-65a51f59e511.jpg",
+      "thumbUrl": "/stills/c65ad3d6-0ba4-44ac-833c-65a51f59e511.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1960.39-portrait-of-charles",
+      "author": "Nicholas Hilliard (English, c. 1547–1619)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "brown",
+        "blue",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#c3c2c6",
+          "rgb": [
+            195,
+            194,
+            198
+          ],
+          "ratio": 0.3638237847222222,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#12466e",
+          "rgb": [
+            18,
+            70,
+            110
+          ],
+          "ratio": 0.20052083333333334,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#beab91",
+          "rgb": [
+            190,
+            171,
+            145
+          ],
+          "ratio": 0.17903645833333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#302c22",
+          "rgb": [
+            48,
+            44,
+            34
+          ],
+          "ratio": 0.1531032986111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#857a69",
+          "rgb": [
+            133,
+            122,
+            105
+          ],
+          "ratio": 0.103515625,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:16.998Z",
+      "fileKey": "archive:clevelandart-1960.39-portrait-of-charles",
+      "kind": "photo",
+      "photographer": "Nicholas Hilliard (English, c. 1547–1619)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "ffff1fc07c038698e98e18e18419f1ffbff7",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "3b498399-9fe2-4b7f-8a26-4204dab091df",
+      "title": "Allegorical Scene: Couple before a Statue",
+      "titleEn": "Allegorical Scene: Couple before a Statue",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/3b498399-9fe2-4b7f-8a26-4204dab091df.jpg",
+      "thumbUrl": "/stills/3b498399-9fe2-4b7f-8a26-4204dab091df.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1956.302-allegorical-scene-co",
+      "author": "F. Müller (German)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#8e7f66",
+          "rgb": [
+            142,
+            127,
+            102
+          ],
+          "ratio": 0.21788194444444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#b09c7c",
+          "rgb": [
+            176,
+            156,
+            124
+          ],
+          "ratio": 0.21516927083333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ccb38c",
+          "rgb": [
+            204,
+            179,
+            140
+          ],
+          "ratio": 0.2084418402777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#dbc298",
+          "rgb": [
+            219,
+            194,
+            152
+          ],
+          "ratio": 0.18836805555555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#605747",
+          "rgb": [
+            96,
+            87,
+            71
+          ],
+          "ratio": 0.1701388888888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:20.347Z",
+      "fileKey": "archive:clevelandart-1956.302-allegorical-scene-co",
+      "kind": "photo",
+      "photographer": "F. Müller (German)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "38e31c22c6f41fe37e1fe1ec3e63f63f21f2",
+      "category": "photo",
+      "people": "two",
+      "subjects": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "6c5f4246-290e-4242-862d-367e5fdd670a",
+      "title": "Portrait of a Man with a White Ruff",
+      "titleEn": "Portrait of a Man with a White Ruff",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/6c5f4246-290e-4242-862d-367e5fdd670a.jpg",
+      "thumbUrl": "/stills/6c5f4246-290e-4242-862d-367e5fdd670a.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1940.1208-portrait-of-a-man-wi",
+      "author": "Heinrich Friedrich Füger (German, 1751–1818)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "gray",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#9e9b92",
+          "rgb": [
+            158,
+            155,
+            146
+          ],
+          "ratio": 0.3409288194444444,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#625942",
+          "rgb": [
+            98,
+            89,
+            66
+          ],
+          "ratio": 0.22298177083333334,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#938153",
+          "rgb": [
+            147,
+            129,
+            83
+          ],
+          "ratio": 0.1804470486111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#3b392d",
+          "rgb": [
+            59,
+            57,
+            45
+          ],
+          "ratio": 0.1300998263888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#cec2a5",
+          "rgb": [
+            206,
+            194,
+            165
+          ],
+          "ratio": 0.1255425347222222,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-14T11:24:23.006Z",
+      "fileKey": "archive:clevelandart-1940.1208-portrait-of-a-man-wi",
+      "kind": "photo",
+      "photographer": "Heinrich Friedrich Füger (German, 1751–1818)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "f8fcf3df9bbdbf8bf0b00800804c19e73f07"
     }
   ],
-  "lastIngestDate": "2026-12-13",
+  "lastIngestDate": "2026-12-14",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -426906,7 +427642,36 @@
     "File:Aerial landscape (AM 87468-1).jpg",
     "File:A description of the villa of Mr. Horace Walpole, youngest son of Sir Robert Walpole Earl of Orford, at Strawberry-Hill near Twickenham, Middlesex - with an inventory of t (IA descriptionofvil00walp 0).pdf",
     "File:Живописное обозрение 1890, № 01-26 (1 янв. - 24 июня); № 27-52 (1 июля - 23 дек.) Page 0056.jpg",
-    "File:Turkey; Iznik - Two Tiles - Google Art Project.jpg"
+    "File:Turkey; Iznik - Two Tiles - Google Art Project.jpg",
+    "archive:mma_dressing_gown_173765",
+    "archive:brooklynmuseum-o1811-girl-in-a-japanese-costume",
+    "archive:mma_dress_97797",
+    "archive:brooklynmuseum-o7-woman-in-japanese-costume",
+    "archive:mma_dressing_gown_175585",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1939-08-30",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1932-06-09",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1956-08-25",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1984-02-17",
+    "archive:Triceratops-sculpture-by-charles-r-knight",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1946-01-14",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1972-04-25",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1975-06-18",
+    "archive:clevelandart-1940.348-portrait-of-francesc",
+    "archive:clevelandart-1946.431-portrait-of-juan-mar",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1940-08-17",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1934-12-25",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1947-07-05",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1943-08-29",
+    "archive:clevelandart-1960.39-portrait-of-charles",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1958-10-21",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1949-05-06",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1935-11-13",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1983-03-16",
+    "archive:clevelandart-1956.302-allegorical-scene-co",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1991-02-21",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1991-06-09",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-06-25",
+    "archive:clevelandart-1940.1208-portrait-of-a-man-wi"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -431896,6 +432661,15 @@
     "3986644f2cf18f18708e04c20c0088000000",
     "fffffffffbfd0183c0be0e00870080000000",
     "fc1fc1ff1ff1fb1ff1b812412012003fe000",
-    "cdf400818b3e9e7bf79b6fc684682780deef"
+    "cdf400818b3e9e7bf79b6fc684682780deef",
+    "0600e00e004000007007e0fe1fe1fe3fe3fe",
+    "3ff0610790601fb1fb0702675ff1fd3f93f8",
+    "f07f07f07f03f03f07faff8ff8ff9fffffff",
+    "c4390bb0bb0bb0fe0fe0fe0fe0fe0fe0fe07",
+    "1fd0fd0fe0ff07e03e0de0f01f01f8038000",
+    "7497600f60ef07f17f1fb0db00b001080062",
+    "ffff1fc07c038698e98e18e18419f1ffbff7",
+    "38e31c22c6f41fe37e1fe1ec3e63f63f21f2",
+    "f8fcf3df9bbdbf8bf0b00800804c19e73f07"
   ]
 }
