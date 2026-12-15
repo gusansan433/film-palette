@@ -419396,10 +419396,252 @@
       "kind": "photo",
       "photographer": "Heinrich Friedrich Füger (German, 1751–1818)",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "f8fcf3df9bbdbf8bf0b00800804c19e73f07"
+      "contentHash": "f8fcf3df9bbdbf8bf0b00800804c19e73f07",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "people"
+      ]
+    },
+    {
+      "id": "c62e3693-37e3-411a-8019-bc443f92642d",
+      "title": "Dress",
+      "titleEn": "Dress",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/c62e3693-37e3-411a-8019-bc443f92642d.jpg",
+      "thumbUrl": "/stills/c62e3693-37e3-411a-8019-bc443f92642d.jpg",
+      "pageUrl": "https://archive.org/details/mma_dress_103065",
+      "author": "Internet Archive",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/mma_dress_103065",
+      "buckets": [
+        "brown",
+        "white"
+      ],
+      "palette": [
+        {
+          "hex": "#ecebe8",
+          "rgb": [
+            236,
+            235,
+            232
+          ],
+          "ratio": 0.3725043402777778,
+          "bucket": "white"
+        },
+        {
+          "hex": "#704b27",
+          "rgb": [
+            112,
+            75,
+            39
+          ],
+          "ratio": 0.26171875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#866137",
+          "rgb": [
+            134,
+            97,
+            55
+          ],
+          "ratio": 0.20182291666666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#472f19",
+          "rgb": [
+            71,
+            47,
+            25
+          ],
+          "ratio": 0.12586805555555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#bebbae",
+          "rgb": [
+            190,
+            187,
+            174
+          ],
+          "ratio": 0.0380859375,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-15T18:07:03.219Z",
+      "fileKey": "archive:mma_dress_103065",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "e73c01e03f07f07e07c03c01801800c01f87",
+      "category": "photo",
+      "subjects": [
+        "costume",
+        "design"
+      ]
+    },
+    {
+      "id": "594837a6-7042-4719-894d-5874ad42c4b7",
+      "title": "Aerial view of coastal zone, Tomales, California",
+      "titleEn": "Aerial view of coastal zone, Tomales, California",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/594837a6-7042-4719-894d-5874ad42c4b7.jpg",
+      "thumbUrl": "/stills/594837a6-7042-4719-894d-5874ad42c4b7.jpg",
+      "pageUrl": "https://archive.org/details/capehlm_002018",
+      "author": "Siemens, Don",
+      "license": "Public domain",
+      "licenseUrl": "https://archive.org/details/capehlm_002018",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#352926",
+          "rgb": [
+            53,
+            41,
+            38
+          ],
+          "ratio": 0.3232421875,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#513c35",
+          "rgb": [
+            81,
+            60,
+            53
+          ],
+          "ratio": 0.2813585069444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#6f4d44",
+          "rgb": [
+            111,
+            77,
+            68
+          ],
+          "ratio": 0.220703125,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#8a5c50",
+          "rgb": [
+            138,
+            92,
+            80
+          ],
+          "ratio": 0.1298828125,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#ac7870",
+          "rgb": [
+            172,
+            120,
+            112
+          ],
+          "ratio": 0.04481336805555555,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-15T18:07:05.398Z",
+      "fileKey": "archive:capehlm_002018",
+      "kind": "photo",
+      "photographer": "Siemens, Don",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0020027fc180049fffff89f807e0bb1f63e7",
+      "category": "photo",
+      "subjects": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "6cab0cd1-b50e-49aa-a89a-24fb048481ed",
+      "title": "Marble unfinished sculpted head archmus Heraklion",
+      "titleEn": "Marble unfinished sculpted head archmus Heraklion",
+      "titleZh": "未注明",
+      "director": "未注明",
+      "source": "commons",
+      "imageUrl": "/stills/6cab0cd1-b50e-49aa-a89a-24fb048481ed.jpg",
+      "thumbUrl": "/stills/6cab0cd1-b50e-49aa-a89a-24fb048481ed.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marble_unfinished_sculpted_head_archmus_Heraklion.jpg",
+      "author": "Jebulon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "buckets": [
+        "brown",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#51403a",
+          "rgb": [
+            81,
+            64,
+            58
+          ],
+          "ratio": 0.4041883680555556,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#c7a789",
+          "rgb": [
+            199,
+            167,
+            137
+          ],
+          "ratio": 0.1865234375,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a4815f",
+          "rgb": [
+            164,
+            129,
+            95
+          ],
+          "ratio": 0.18424479166666666,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#806041",
+          "rgb": [
+            128,
+            96,
+            65
+          ],
+          "ratio": 0.1496310763888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#3f302c",
+          "rgb": [
+            63,
+            48,
+            44
+          ],
+          "ratio": 0.0754123263888889,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-15T18:11:03.537Z",
+      "fileKey": "File:Marble unfinished sculpted head archmus Heraklion.jpg",
+      "kind": "film",
+      "photographer": "Jebulon",
+      "sourceLabel": "维基共享资源",
+      "contentHash": "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe"
     }
   ],
-  "lastIngestDate": "2026-12-14",
+  "lastIngestDate": "2026-12-15",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -427671,7 +427913,15 @@
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1991-02-21",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1991-06-09",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1941-06-25",
-    "archive:clevelandart-1940.1208-portrait-of-a-man-wi"
+    "archive:clevelandart-1940.1208-portrait-of-a-man-wi",
+    "archive:mma_dress_88047",
+    "archive:hdl-met-inst-501754",
+    "archive:mma_dress_103065",
+    "archive:mma_terracotta_statue_of_a_bull_241363",
+    "archive:mma_terracotta_statuette_of_woman_with_bird_face_241097",
+    "archive:capehlm_002018",
+    "archive:mma_female_terracotta_figure_253495",
+    "File:Marble unfinished sculpted head archmus Heraklion.jpg"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -432670,6 +432920,9 @@
     "7497600f60ef07f17f1fb0db00b001080062",
     "ffff1fc07c038698e98e18e18419f1ffbff7",
     "38e31c22c6f41fe37e1fe1ec3e63f63f21f2",
-    "f8fcf3df9bbdbf8bf0b00800804c19e73f07"
+    "f8fcf3df9bbdbf8bf0b00800804c19e73f07",
+    "e73c01e03f07f07e07c03c01801800c01f87",
+    "0020027fc180049fffff89f807e0bb1f63e7",
+    "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe"
   ]
 }
