@@ -419638,10 +419638,170 @@
       "kind": "film",
       "photographer": "Jebulon",
       "sourceLabel": "维基共享资源",
-      "contentHash": "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe"
+      "contentHash": "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe",
+      "category": "film",
+      "subjects": [
+        "people"
+      ]
+    },
+    {
+      "id": "1bcd56cf-b382-49e8-a686-cda849687b3b",
+      "title": "Textile Fragment",
+      "titleEn": "Textile Fragment",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/1bcd56cf-b382-49e8-a686-cda849687b3b.jpg",
+      "thumbUrl": "/stills/1bcd56cf-b382-49e8-a686-cda849687b3b.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1920.1928-textile-fragment",
+      "author": "Internet Archive",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#96462f",
+          "rgb": [
+            150,
+            70,
+            47
+          ],
+          "ratio": 0.3517795138888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a63e2d",
+          "rgb": [
+            166,
+            62,
+            45
+          ],
+          "ratio": 0.3196614583333333,
+          "bucket": "red"
+        },
+        {
+          "hex": "#8a492f",
+          "rgb": [
+            138,
+            73,
+            47
+          ],
+          "ratio": 0.2887369791666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#f3e9e2",
+          "rgb": [
+            243,
+            233,
+            226
+          ],
+          "ratio": 0.026909722222222224,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#b88879",
+          "rgb": [
+            184,
+            136,
+            121
+          ],
+          "ratio": 0.012912326388888888,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-16T10:39:57.478Z",
+      "fileKey": "archive:clevelandart-1920.1928-textile-fragment",
+      "kind": "photo",
+      "photographer": "Internet Archive",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "fff00000200000800400700ec0ec1fc3ffff",
+      "category": "photo",
+      "subjects": [
+        "pattern"
+      ]
+    },
+    {
+      "id": "f3f4bf6a-8246-4041-9251-42e15268c70b",
+      "title": "[Morris Rath, Chicago White Sox, baseball card portrait] (1912., Library of Congress)",
+      "titleEn": "[Morris Rath, Chicago White Sox, baseball card portrait] (1912., Library of Congress)",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/f3f4bf6a-8246-4041-9251-42e15268c70b.jpg",
+      "thumbUrl": "/stills/f3f4bf6a-8246-4041-9251-42e15268c70b.jpg",
+      "pageUrl": "https://archive.org/details/loc-baseball-cards-2008678038-morris-rath-chicago-white-sox-baseball-c",
+      "author": "Library of Congress",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "buckets": [
+        "orange",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#513938",
+          "rgb": [
+            81,
+            57,
+            56
+          ],
+          "ratio": 0.29296875,
+          "bucket": "red"
+        },
+        {
+          "hex": "#e0c6a8",
+          "rgb": [
+            224,
+            198,
+            168
+          ],
+          "ratio": 0.24403211805555555,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#ebdbc6",
+          "rgb": [
+            235,
+            219,
+            198
+          ],
+          "ratio": 0.2150607638888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d0a785",
+          "rgb": [
+            208,
+            167,
+            133
+          ],
+          "ratio": 0.142578125,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#a37961",
+          "rgb": [
+            163,
+            121,
+            97
+          ],
+          "ratio": 0.10536024305555555,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-16T10:40:02.991Z",
+      "fileKey": "archive:loc-baseball-cards-2008678038-morris-rath-chicago-white-sox-baseball-c",
+      "kind": "photo",
+      "photographer": "Library of Congress",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "8388f88f88f88508708f098cffffffffffff"
     }
   ],
-  "lastIngestDate": "2026-12-15",
+  "lastIngestDate": "2026-12-16",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -427921,7 +428081,17 @@
     "archive:mma_terracotta_statuette_of_woman_with_bird_face_241097",
     "archive:capehlm_002018",
     "archive:mma_female_terracotta_figure_253495",
-    "File:Marble unfinished sculpted head archmus Heraklion.jpg"
+    "File:Marble unfinished sculpted head archmus Heraklion.jpg",
+    "archive:mma_dress_174493",
+    "archive:clevelandart-1920.1928-textile-fragment",
+    "archive:mma_mrs_william_morris_study_for_mariana_355628",
+    "archive:NasaLangleyResearchCenterNacaReunionXii195",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1968-12-11",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1919-07-02",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2013-03-02",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2011-01-27",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1979-09-06",
+    "archive:loc-baseball-cards-2008678038-morris-rath-chicago-white-sox-baseball-c"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -432923,6 +433093,8 @@
     "f8fcf3df9bbdbf8bf0b00800804c19e73f07",
     "e73c01e03f07f07e07c03c01801800c01f87",
     "0020027fc180049fffff89f807e0bb1f63e7",
-    "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe"
+    "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe",
+    "fff00000200000800400700ec0ec1fc3ffff",
+    "8388f88f88f88508708f098cffffffffffff"
   ]
 }
