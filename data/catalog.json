@@ -419798,10 +419798,1456 @@
       "kind": "photo",
       "photographer": "Library of Congress",
       "sourceLabel": "互联网档案馆",
-      "contentHash": "8388f88f88f88508708f098cffffffffffff"
+      "contentHash": "8388f88f88f88508708f098cffffffffffff",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "1a6af6c6-5440-45f7-bc8e-d27a9b6dddc9",
+      "title": "White Easter II (1924) painting",
+      "titleEn": "White Easter II (1924) painting",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/1a6af6c6-5440-45f7-bc8e-d27a9b6dddc9.jpg",
+      "thumbUrl": "/stills/1a6af6c6-5440-45f7-bc8e-d27a9b6dddc9.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/3590385/illustration-image-abstract-art-arrow",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "white",
+        "blue",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#e2dfe2",
+          "rgb": [
+            226,
+            223,
+            226
+          ],
+          "ratio": 0.3247612847222222,
+          "bucket": "white"
+        },
+        {
+          "hex": "#a4a6ae",
+          "rgb": [
+            164,
+            166,
+            174
+          ],
+          "ratio": 0.20865885416666666,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#362e32",
+          "rgb": [
+            54,
+            46,
+            50
+          ],
+          "ratio": 0.1762152777777778,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#6a7788",
+          "rgb": [
+            106,
+            119,
+            136
+          ],
+          "ratio": 0.1460503472222222,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#955e51",
+          "rgb": [
+            149,
+            94,
+            81
+          ],
+          "ratio": 0.1443142361111111,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-17T03:48:23.249Z",
+      "fileKey": "openverse:74e62d0e-a4a4-4239-80b2-99406e80767c",
+      "kind": "photo",
+      "photographer": "White Easter II",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "03c07c0fa0fe7b67f67f479cf9ef00e82c02",
+      "category": "painting",
+      "subjects": []
+    },
+    {
+      "id": "882a748e-5c05-46d3-972c-9988c07e0f4a",
+      "title": "Man in Armor (Mars?)",
+      "titleEn": "Man in Armor (Mars?)",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/882a748e-5c05-46d3-972c-9988c07e0f4a.jpg",
+      "thumbUrl": "/stills/882a748e-5c05-46d3-972c-9988c07e0f4a.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/437416",
+      "author": "Rembrandt",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#1c1815",
+          "rgb": [
+            28,
+            24,
+            21
+          ],
+          "ratio": 0.333984375,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#28201a",
+          "rgb": [
+            40,
+            32,
+            26
+          ],
+          "ratio": 0.3331163194444444,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#38291f",
+          "rgb": [
+            56,
+            41,
+            31
+          ],
+          "ratio": 0.21375868055555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5d3326",
+          "rgb": [
+            93,
+            51,
+            38
+          ],
+          "ratio": 0.10384114583333333,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#876f52",
+          "rgb": [
+            135,
+            111,
+            82
+          ],
+          "ratio": 0.015299479166666666,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-17T03:48:24.199Z",
+      "fileKey": "openverse:ca836bd7-6b0a-447a-83de-a5da1dbc35a4",
+      "kind": "photo",
+      "photographer": "Rembrandt",
+      "sourceLabel": "Met Museum",
+      "contentHash": "000860fe0f60fc0fc0f61e21e41ccf01901f",
+      "category": "photo",
+      "subjects": [
+        "people"
+      ]
+    },
+    {
+      "id": "363c29da-4a7d-430f-b6e3-bdab9565109f",
+      "title": "Portrait of a Man",
+      "titleEn": "Portrait of a Man",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/363c29da-4a7d-430f-b6e3-bdab9565109f.jpg",
+      "thumbUrl": "/stills/363c29da-4a7d-430f-b6e3-bdab9565109f.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1942.1149-portrait-of-a-man",
+      "author": "Nathaniel Rogers (American, 1788–1844)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#30302c",
+          "rgb": [
+            48,
+            48,
+            44
+          ],
+          "ratio": 0.4629991319444444,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#868472",
+          "rgb": [
+            134,
+            132,
+            114
+          ],
+          "ratio": 0.19813368055555555,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#aca58e",
+          "rgb": [
+            172,
+            165,
+            142
+          ],
+          "ratio": 0.1408420138888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#5e5e51",
+          "rgb": [
+            94,
+            94,
+            81
+          ],
+          "ratio": 0.12434895833333333,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#1e1f1c",
+          "rgb": [
+            30,
+            31,
+            28
+          ],
+          "ratio": 0.07367621527777778,
+          "bucket": "black"
+        }
+      ],
+      "addedAt": "2026-12-17T03:48:25.725Z",
+      "fileKey": "archive:clevelandart-1942.1149-portrait-of-a-man",
+      "kind": "photo",
+      "photographer": "Nathaniel Rogers (American, 1788–1844)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0001f81fc3fc7fe7fe7fe67e03e004000000",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait",
+        "people"
+      ]
+    },
+    {
+      "id": "ec4b81d0-98fe-4d5f-8c4a-156f989066c7",
+      "title": "Interior Gothic Church, 1793 johann",
+      "titleEn": "Interior Gothic Church, 1793 johann",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/ec4b81d0-98fe-4d5f-8c4a-156f989066c7.jpg",
+      "thumbUrl": "/stills/ec4b81d0-98fe-4d5f-8c4a-156f989066c7.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/18955546/interior-gothic-church-1793-johann-ludwig-ernst-morgenstern",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#645a3b",
+          "rgb": [
+            100,
+            90,
+            59
+          ],
+          "ratio": 0.2849392361111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#3b372a",
+          "rgb": [
+            59,
+            55,
+            42
+          ],
+          "ratio": 0.2778862847222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#86794f",
+          "rgb": [
+            134,
+            121,
+            79
+          ],
+          "ratio": 0.2612847222222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a29565",
+          "rgb": [
+            162,
+            149,
+            101
+          ],
+          "ratio": 0.11979166666666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c3b886",
+          "rgb": [
+            195,
+            184,
+            134
+          ],
+          "ratio": 0.056098090277777776,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-17T03:48:28.139Z",
+      "fileKey": "openverse:eea085e6-099f-46a0-8d56-e52056468a0f",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "8000069c6b26bc0bb0bb3bf7bf6ae43d63c4",
+      "category": "photo",
+      "people": "none",
+      "subjects": [
+        "architecture",
+        "interior"
+      ]
+    },
+    {
+      "id": "94650885-5e56-41c8-b6a2-575fb8b59c67",
+      "title": "Two Young Peasant Women (1891–92)",
+      "titleEn": "Two Young Peasant Women (1891–92)",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/94650885-5e56-41c8-b6a2-575fb8b59c67.jpg",
+      "thumbUrl": "/stills/94650885-5e56-41c8-b6a2-575fb8b59c67.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/3546580/illustration-image-art-botanical-people",
+      "author": "themet",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "gray",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#b3a98d",
+          "rgb": [
+            179,
+            169,
+            141
+          ],
+          "ratio": 0.2502170138888889,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#8f8774",
+          "rgb": [
+            143,
+            135,
+            116
+          ],
+          "ratio": 0.22721354166666666,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#d5c6b5",
+          "rgb": [
+            213,
+            198,
+            181
+          ],
+          "ratio": 0.2007378472222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#60655e",
+          "rgb": [
+            96,
+            101,
+            94
+          ],
+          "ratio": 0.1826171875,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#35393b",
+          "rgb": [
+            53,
+            57,
+            59
+          ],
+          "ratio": 0.1392144097222222,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-17T03:48:31.736Z",
+      "fileKey": "openverse:505c7a3c-90ab-406e-9298-a6d2bf2291f2",
+      "kind": "photo",
+      "photographer": "Two Young Peasant Women",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "0ff07f3e3af20700f07f07f8bf8af8ef06f0",
+      "category": "photo",
+      "people": "two",
+      "subjects": []
+    },
+    {
+      "id": "480039be-aef7-4e59-a058-f3762205f8c6",
+      "title": "KAZIMIR MALEVICH 1928-1929 - Spring - Garden in Blossom / oil on canvas, 44.0 × 65.0 cm",
+      "titleEn": "KAZIMIR MALEVICH 1928-1929 - Spring - Garden in Blossom / oil on canvas, 44.0 × 65.0 cm",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/480039be-aef7-4e59-a058-f3762205f8c6.jpg",
+      "thumbUrl": "/stills/480039be-aef7-4e59-a058-f3762205f8c6.jpg",
+      "pageUrl": "https://www.flickr.com/photos/140907479@N08/55684717056",
+      "author": "Crystal.Rain",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "cyan",
+        "orange",
+        "green",
+        "yellow"
+      ],
+      "palette": [
+        {
+          "hex": "#4d7e8c",
+          "rgb": [
+            77,
+            126,
+            140
+          ],
+          "ratio": 0.2540147569444444,
+          "bucket": "cyan"
+        },
+        {
+          "hex": "#b49d83",
+          "rgb": [
+            180,
+            157,
+            131
+          ],
+          "ratio": 0.22276475694444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#79989c",
+          "rgb": [
+            121,
+            152,
+            156
+          ],
+          "ratio": 0.2182074652777778,
+          "bucket": "cyan"
+        },
+        {
+          "hex": "#87967a",
+          "rgb": [
+            135,
+            150,
+            122
+          ],
+          "ratio": 0.20496961805555555,
+          "bucket": "green"
+        },
+        {
+          "hex": "#bdb8a4",
+          "rgb": [
+            189,
+            184,
+            164
+          ],
+          "ratio": 0.10004340277777778,
+          "bucket": "yellow"
+        }
+      ],
+      "addedAt": "2026-12-17T03:48:32.686Z",
+      "fileKey": "openverse:a18492fa-02a4-444d-85b2-9365d4955fda",
+      "kind": "photo",
+      "photographer": "Kazimir Malevich",
+      "sourceLabel": "Flickr",
+      "contentHash": "0000008020120fe08f7ef05e4fe6fe6fc7de",
+      "category": "painting",
+      "subjects": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fb492a63-6529-4663-9d6d-008ed01c0115",
+      "title": "Pendant collar by Chinese artist",
+      "titleEn": "Pendant collar by Chinese artist",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/fb492a63-6529-4663-9d6d-008ed01c0115.jpg",
+      "thumbUrl": "/stills/fb492a63-6529-4663-9d6d-008ed01c0115.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/27457791/pendant-collar-chinese-artist",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "blue",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#c3c0be",
+          "rgb": [
+            195,
+            192,
+            190
+          ],
+          "ratio": 0.32421875,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#b2b1af",
+          "rgb": [
+            178,
+            177,
+            175
+          ],
+          "ratio": 0.2588975694444444,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#3e4e5e",
+          "rgb": [
+            62,
+            78,
+            94
+          ],
+          "ratio": 0.19129774305555555,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#7f634b",
+          "rgb": [
+            127,
+            99,
+            75
+          ],
+          "ratio": 0.13834635416666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#202128",
+          "rgb": [
+            32,
+            33,
+            40
+          ],
+          "ratio": 0.08723958333333333,
+          "bucket": "blue"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:01.031Z",
+      "fileKey": "openverse:0cfaff7f-87c2-4ecf-8437-7e54d4b32cb7",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "fff7fc8f3e0fe0fc07803803001001db7fff",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "8b4528de-740b-4dc3-9afa-0b58b83527c1",
+      "title": "Apollo Muses (ca. 1580) Domenico",
+      "titleEn": "Apollo Muses (ca. 1580) Domenico",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/8b4528de-740b-4dc3-9afa-0b58b83527c1.jpg",
+      "thumbUrl": "/stills/8b4528de-740b-4dc3-9afa-0b58b83527c1.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/27457720/apollo-and-the-muses-ca-1580-domenico-tintoretto",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#3e3529",
+          "rgb": [
+            62,
+            53,
+            41
+          ],
+          "ratio": 0.2267795138888889,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#201a16",
+          "rgb": [
+            32,
+            26,
+            22
+          ],
+          "ratio": 0.22645399305555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#2c251d",
+          "rgb": [
+            44,
+            37,
+            29
+          ],
+          "ratio": 0.2192925347222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5a4a37",
+          "rgb": [
+            90,
+            74,
+            55
+          ],
+          "ratio": 0.19694010416666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#856d50",
+          "rgb": [
+            133,
+            109,
+            80
+          ],
+          "ratio": 0.13053385416666666,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:01.838Z",
+      "fileKey": "openverse:a20d7393-8ea8-45a2-8ef7-d33cc109e2c2",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "fc0ffcdfeffffa5f40f44606200020000000",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "c8f6567c-3c31-4cbe-a2c2-7232934ef11e",
+      "title": "KAZIMIR MALEVICH 1933 - Self-Portrait (Artist) / oil on canvas, 73.0 x 66.0 cm",
+      "titleEn": "KAZIMIR MALEVICH 1933 - Self-Portrait (Artist) / oil on canvas, 73.0 x 66.0 cm",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/c8f6567c-3c31-4cbe-a2c2-7232934ef11e.jpg",
+      "thumbUrl": "/stills/c8f6567c-3c31-4cbe-a2c2-7232934ef11e.jpg",
+      "pageUrl": "https://www.flickr.com/photos/140907479@N08/55685178162",
+      "author": "Crystal.Rain",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "green",
+        "red",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#f5eeb9",
+          "rgb": [
+            245,
+            238,
+            185
+          ],
+          "ratio": 0.4527994791666667,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#22342d",
+          "rgb": [
+            34,
+            52,
+            45
+          ],
+          "ratio": 0.2710503472222222,
+          "bucket": "green"
+        },
+        {
+          "hex": "#89382b",
+          "rgb": [
+            137,
+            56,
+            43
+          ],
+          "ratio": 0.1652560763888889,
+          "bucket": "red"
+        },
+        {
+          "hex": "#a07459",
+          "rgb": [
+            160,
+            116,
+            89
+          ],
+          "ratio": 0.07725694444444445,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c6aa8e",
+          "rgb": [
+            198,
+            170,
+            142
+          ],
+          "ratio": 0.033637152777777776,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:02.603Z",
+      "fileKey": "openverse:c971fae6-1dc0-487a-bb96-0c532816543f",
+      "kind": "photo",
+      "photographer": "Kazimir Malevich",
+      "sourceLabel": "Flickr",
+      "contentHash": "f1ff1ff3ffbffbfc07803803803041001001",
+      "category": "painting",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "034d573f-9f65-413b-912b-43ce03d530b2",
+      "title": "Ballade de Noël (1895) Henri",
+      "titleEn": "Ballade de Noël (1895) Henri",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/034d573f-9f65-413b-912b-43ce03d530b2.jpg",
+      "thumbUrl": "/stills/034d573f-9f65-413b-912b-43ce03d530b2.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/10052118/ballade-noel-1895-henri-toulouse-lautrec",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "yellow",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#dacbad",
+          "rgb": [
+            218,
+            203,
+            173
+          ],
+          "ratio": 0.3266059027777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#f2e4c7",
+          "rgb": [
+            242,
+            228,
+            199
+          ],
+          "ratio": 0.234375,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#c2b498",
+          "rgb": [
+            194,
+            180,
+            152
+          ],
+          "ratio": 0.18858506944444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#a1947f",
+          "rgb": [
+            161,
+            148,
+            127
+          ],
+          "ratio": 0.138671875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#83796a",
+          "rgb": [
+            131,
+            121,
+            106
+          ],
+          "ratio": 0.11176215277777778,
+          "bucket": "brown"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:04.492Z",
+      "fileKey": "openverse:cd35e7f3-8f85-49ee-8d9f-768a8913392d",
+      "kind": "photo",
+      "photographer": "Ballade de Noël",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "eb3e13c17c03e03e03e03e0ff0fe4fe4ff7f",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "d232b5cf-3d4e-4baa-b734-f941f11b4078",
+      "title": "Portrait of Louis XVIII",
+      "titleEn": "Portrait of Louis XVIII",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/d232b5cf-3d4e-4baa-b734-f941f11b4078.jpg",
+      "thumbUrl": "/stills/d232b5cf-3d4e-4baa-b734-f941f11b4078.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1942.1134-portrait-of-louis-xv",
+      "author": "Jean-Baptiste Jacques Augustin (French, 1759–1832)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "gray",
+        "blue"
+      ],
+      "palette": [
+        {
+          "hex": "#34322c",
+          "rgb": [
+            52,
+            50,
+            44
+          ],
+          "ratio": 0.3616536458333333,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#877347",
+          "rgb": [
+            135,
+            115,
+            71
+          ],
+          "ratio": 0.23231336805555555,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#5d503b",
+          "rgb": [
+            93,
+            80,
+            59
+          ],
+          "ratio": 0.2280815972222222,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#131336",
+          "rgb": [
+            19,
+            19,
+            54
+          ],
+          "ratio": 0.1257595486111111,
+          "bucket": "blue"
+        },
+        {
+          "hex": "#b6a27b",
+          "rgb": [
+            182,
+            162,
+            123
+          ],
+          "ratio": 0.052191840277777776,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:06.597Z",
+      "fileKey": "archive:clevelandart-1942.1134-portrait-of-louis-xv",
+      "kind": "photo",
+      "photographer": "Jean-Baptiste Jacques Augustin (French, 1759–1832)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "0003c03de2662f62e636e24620630e3fe3fe",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "927e2ad8-486e-48f7-8d09-e2850da4a639",
+      "title": "Portrait of Arthur Wellesley, later 1st Duke of Wellington",
+      "titleEn": "Portrait of Arthur Wellesley, later 1st Duke of Wellington",
+      "titleZh": "",
+      "director": "",
+      "source": "archive",
+      "imageUrl": "/stills/927e2ad8-486e-48f7-8d09-e2850da4a639.jpg",
+      "thumbUrl": "/stills/927e2ad8-486e-48f7-8d09-e2850da4a639.jpg",
+      "pageUrl": "https://archive.org/details/clevelandart-1942.1154-portrait-of-arthur-w",
+      "author": "John Wright (British, 1745–1820)",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "brown",
+        "orange",
+        "yellow",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#44392e",
+          "rgb": [
+            68,
+            57,
+            46
+          ],
+          "ratio": 0.2644314236111111,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a69989",
+          "rgb": [
+            166,
+            153,
+            137
+          ],
+          "ratio": 0.2624782986111111,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#f8f7f4",
+          "rgb": [
+            248,
+            247,
+            244
+          ],
+          "ratio": 0.1957465277777778,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#716555",
+          "rgb": [
+            113,
+            101,
+            85
+          ],
+          "ratio": 0.1684027777777778,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a02e2a",
+          "rgb": [
+            160,
+            46,
+            42
+          ],
+          "ratio": 0.10894097222222222,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:07.608Z",
+      "fileKey": "archive:clevelandart-1942.1154-portrait-of-arthur-w",
+      "kind": "photo",
+      "photographer": "John Wright (British, 1745–1820)",
+      "sourceLabel": "互联网档案馆",
+      "contentHash": "80180386f87f83f80f847863823809869879",
+      "category": "photo",
+      "people": "one",
+      "subjects": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "107307bd-4f8c-4b1e-8b14-1772d61d2b11",
+      "title": "Edvard Munch 's Weeping Nude",
+      "titleEn": "Edvard Munch 's Weeping Nude",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/107307bd-4f8c-4b1e-8b14-1772d61d2b11.jpg",
+      "thumbUrl": "/stills/107307bd-4f8c-4b1e-8b14-1772d61d2b11.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/20950532/edvard-munchs",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "red",
+        "black"
+      ],
+      "palette": [
+        {
+          "hex": "#25292b",
+          "rgb": [
+            37,
+            41,
+            43
+          ],
+          "ratio": 0.2631293402777778,
+          "bucket": "black"
+        },
+        {
+          "hex": "#6e342f",
+          "rgb": [
+            110,
+            52,
+            47
+          ],
+          "ratio": 0.21668836805555555,
+          "bucket": "red"
+        },
+        {
+          "hex": "#b4989c",
+          "rgb": [
+            180,
+            152,
+            156
+          ],
+          "ratio": 0.1843532986111111,
+          "bucket": "red"
+        },
+        {
+          "hex": "#9e7a7c",
+          "rgb": [
+            158,
+            122,
+            124
+          ],
+          "ratio": 0.1704644097222222,
+          "bucket": "red"
+        },
+        {
+          "hex": "#875853",
+          "rgb": [
+            135,
+            88,
+            83
+          ],
+          "ratio": 0.16536458333333334,
+          "bucket": "red"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:08.940Z",
+      "fileKey": "openverse:bbee5bc1-bca0-40fe-9f2a-f3694061975b",
+      "kind": "photo",
+      "photographer": "Edvard Munch",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "ffff3fe1fe1ea1c21001838ef81f80fe1000",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "37b25d37-bbda-4536-a319-e2994cdbbc9a",
+      "title": "KAZIMIR MALEVICH 1928-1929 - Haymaking / oil on canvas, 86.5 × 66.0 cm",
+      "titleEn": "KAZIMIR MALEVICH 1928-1929 - Haymaking / oil on canvas, 86.5 × 66.0 cm",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/37b25d37-bbda-4536-a319-e2994cdbbc9a.jpg",
+      "thumbUrl": "/stills/37b25d37-bbda-4536-a319-e2994cdbbc9a.jpg",
+      "pageUrl": "https://www.flickr.com/photos/140907479@N08/55683730977",
+      "author": "Crystal.Rain",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "gray",
+        "green",
+        "cyan",
+        "red"
+      ],
+      "palette": [
+        {
+          "hex": "#1a5845",
+          "rgb": [
+            26,
+            88,
+            69
+          ],
+          "ratio": 0.3058810763888889,
+          "bucket": "green"
+        },
+        {
+          "hex": "#2d8a74",
+          "rgb": [
+            45,
+            138,
+            116
+          ],
+          "ratio": 0.21549479166666666,
+          "bucket": "cyan"
+        },
+        {
+          "hex": "#d0d0cc",
+          "rgb": [
+            208,
+            208,
+            204
+          ],
+          "ratio": 0.18131510416666666,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#a33842",
+          "rgb": [
+            163,
+            56,
+            66
+          ],
+          "ratio": 0.1508246527777778,
+          "bucket": "red"
+        },
+        {
+          "hex": "#9da595",
+          "rgb": [
+            157,
+            165,
+            149
+          ],
+          "ratio": 0.146484375,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:09.837Z",
+      "fileKey": "openverse:2b247bf3-a81c-4cd9-ae32-2ca970038d3b",
+      "kind": "photo",
+      "photographer": "Kazimir Malevich",
+      "sourceLabel": "Flickr",
+      "contentHash": "ac09c2dc93c93c423ce9dd841a10b10b0096",
+      "category": "painting",
+      "subjects": []
+    },
+    {
+      "id": "829418cf-ef3f-466d-9df8-4a30c2c373a8",
+      "title": "Dupas Deposition (Déposition Dupas) (1896)",
+      "titleEn": "Dupas Deposition (Déposition Dupas) (1896)",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/829418cf-ef3f-466d-9df8-4a30c2c373a8.jpg",
+      "thumbUrl": "/stills/829418cf-ef3f-466d-9df8-4a30c2c373a8.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/10052483/dupas-deposition-deposition-dupas-1896-henri-toulouse-lautrec",
+      "author": "rawpixel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#eab97e",
+          "rgb": [
+            234,
+            185,
+            126
+          ],
+          "ratio": 0.3208550347222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e7b67b",
+          "rgb": [
+            231,
+            182,
+            123
+          ],
+          "ratio": 0.2759331597222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#e0b277",
+          "rgb": [
+            224,
+            178,
+            119
+          ],
+          "ratio": 0.1796875,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d6aa72",
+          "rgb": [
+            214,
+            170,
+            114
+          ],
+          "ratio": 0.14583333333333334,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#c8a06c",
+          "rgb": [
+            200,
+            160,
+            108
+          ],
+          "ratio": 0.07769097222222222,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:11.610Z",
+      "fileKey": "openverse:466d3ba7-791d-4b5e-ab99-d04a389db28c",
+      "kind": "photo",
+      "photographer": "rawpixel",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "ffffede09409213c03f83f83fc1fc1fc1bcf",
+      "category": "photo",
+      "subjects": []
+    },
+    {
+      "id": "d0e2a6cd-dab1-4313-adbd-14c38fcbb915",
+      "title": "Mogao Caves",
+      "titleEn": "Mogao Caves",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/d0e2a6cd-dab1-4313-adbd-14c38fcbb915.jpg",
+      "thumbUrl": "/stills/d0e2a6cd-dab1-4313-adbd-14c38fcbb915.jpg",
+      "pageUrl": "https://www.flickr.com/photos/7138083@N04/54378079403",
+      "author": "xiquinhosilva",
+      "license": "BY",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "buckets": [
+        "orange",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#7f5a43",
+          "rgb": [
+            127,
+            90,
+            67
+          ],
+          "ratio": 0.2740885416666667,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#a07659",
+          "rgb": [
+            160,
+            118,
+            89
+          ],
+          "ratio": 0.2506510416666667,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#5d3b28",
+          "rgb": [
+            93,
+            59,
+            40
+          ],
+          "ratio": 0.19596354166666666,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#b09679",
+          "rgb": [
+            176,
+            150,
+            121
+          ],
+          "ratio": 0.1732855902777778,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#d3b89b",
+          "rgb": [
+            211,
+            184,
+            155
+          ],
+          "ratio": 0.10601128472222222,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:14.311Z",
+      "fileKey": "openverse:3aa966d2-18d0-46e6-80c1-d107e6313ac9",
+      "kind": "photo",
+      "photographer": "xiquinhosilva",
+      "sourceLabel": "Flickr",
+      "contentHash": "00001821c39c0980e80c8f98fb8fbeff7fff",
+      "category": "painting",
+      "subjects": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "811b02fd-a48b-484f-8c7a-bac00c2074b6",
+      "title": "KAZIMIR MALEVICH 1932-1933 - Girl with a Red Pole / oil on canvas, 72.5 × 60.5 cm",
+      "titleEn": "KAZIMIR MALEVICH 1932-1933 - Girl with a Red Pole / oil on canvas, 72.5 × 60.5 cm",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/811b02fd-a48b-484f-8c7a-bac00c2074b6.jpg",
+      "thumbUrl": "/stills/811b02fd-a48b-484f-8c7a-bac00c2074b6.jpg",
+      "pageUrl": "https://www.flickr.com/photos/140907479@N08/55683736157",
+      "author": "Crystal.Rain",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "yellow",
+        "red",
+        "orange"
+      ],
+      "palette": [
+        {
+          "hex": "#dcdac8",
+          "rgb": [
+            220,
+            218,
+            200
+          ],
+          "ratio": 0.4448784722222222,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#762725",
+          "rgb": [
+            118,
+            39,
+            37
+          ],
+          "ratio": 0.20496961805555555,
+          "bucket": "red"
+        },
+        {
+          "hex": "#d4cfbe",
+          "rgb": [
+            212,
+            207,
+            190
+          ],
+          "ratio": 0.18565538194444445,
+          "bucket": "yellow"
+        },
+        {
+          "hex": "#bc643e",
+          "rgb": [
+            188,
+            100,
+            62
+          ],
+          "ratio": 0.1095920138888889,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#bb9788",
+          "rgb": [
+            187,
+            151,
+            136
+          ],
+          "ratio": 0.05490451388888889,
+          "bucket": "orange"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:15.193Z",
+      "fileKey": "openverse:3e389ea6-4aab-4473-a913-ea2279e4492c",
+      "kind": "photo",
+      "photographer": "Kazimir Malevich",
+      "sourceLabel": "Flickr",
+      "contentHash": "f1ff4ff4ffdff07f07e07e07c07d0fe0fe07",
+      "category": "painting",
+      "subjects": [
+        "people"
+      ]
+    },
+    {
+      "id": "137fa07c-483c-41d7-848b-98a075b180c9",
+      "title": "Last New England--The Beginning New",
+      "titleEn": "Last New England--The Beginning New",
+      "titleZh": "",
+      "director": "",
+      "source": "openverse",
+      "imageUrl": "/stills/137fa07c-483c-41d7-848b-98a075b180c9.jpg",
+      "thumbUrl": "/stills/137fa07c-483c-41d7-848b-98a075b180c9.jpg",
+      "pageUrl": "https://www.rawpixel.com/image/16406883/image-cloud-animal-plant",
+      "author": "artinstitutechicago",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "buckets": [
+        "orange",
+        "gray",
+        "brown"
+      ],
+      "palette": [
+        {
+          "hex": "#736b5c",
+          "rgb": [
+            115,
+            107,
+            92
+          ],
+          "ratio": 0.23741319444444445,
+          "bucket": "brown"
+        },
+        {
+          "hex": "#be9569",
+          "rgb": [
+            190,
+            149,
+            105
+          ],
+          "ratio": 0.2353515625,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#373a3e",
+          "rgb": [
+            55,
+            58,
+            62
+          ],
+          "ratio": 0.1921657986111111,
+          "bucket": "gray"
+        },
+        {
+          "hex": "#d9d3cc",
+          "rgb": [
+            217,
+            211,
+            204
+          ],
+          "ratio": 0.1802300347222222,
+          "bucket": "orange"
+        },
+        {
+          "hex": "#9fa4a3",
+          "rgb": [
+            159,
+            164,
+            163
+          ],
+          "ratio": 0.1548394097222222,
+          "bucket": "gray"
+        }
+      ],
+      "addedAt": "2026-12-17T03:49:17.533Z",
+      "fileKey": "openverse:a6b1a2cd-2849-497a-96d3-7ababebe1e20",
+      "kind": "photo",
+      "photographer": "artinstitutechicago",
+      "sourceLabel": "Rawpixel",
+      "contentHash": "effffffff00318c33900420108c37e184000"
     }
   ],
-  "lastIngestDate": "2026-12-16",
+  "lastIngestDate": "2026-12-17",
   "seenFileKeys": [
     "stills:04b85cc4-5a5c-4d95-9d52-460ceefa3ee5.jpg",
     "stills:0509b1d5-b5da-4b3c-8e65-edda97b86985.jpg",
@@ -428091,7 +429537,41 @@
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2013-03-02",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_2011-01-27",
     "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1979-09-06",
-    "archive:loc-baseball-cards-2008678038-morris-rath-chicago-white-sox-baseball-c"
+    "archive:loc-baseball-cards-2008678038-morris-rath-chicago-white-sox-baseball-c",
+    "archive:C1403CN127",
+    "archive:mma_textile_173347",
+    "archive:mma_textile_175591",
+    "openverse:74e62d0e-a4a4-4239-80b2-99406e80767c",
+    "openverse:ca836bd7-6b0a-447a-83de-a5da1dbc35a4",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1952-05-22",
+    "archive:clevelandart-1942.1149-portrait-of-a-man",
+    "openverse:eea085e6-099f-46a0-8d56-e52056468a0f",
+    "openverse:2a8ae043-9f0f-47df-ab0d-841a63c7ba2b",
+    "openverse:80b6c734-e771-48b7-acb4-ec17b6cc9a70",
+    "openverse:505c7a3c-90ab-406e-9298-a6d2bf2291f2",
+    "openverse:a18492fa-02a4-444d-85b2-9365d4955fda",
+    "openverse:f4a58bf0-3f80-4d11-9984-956e4572b8ea",
+    "openverse:29871b14-8331-4dd7-8bc1-7acf974d5106",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1970-02-13",
+    "openverse:0cfaff7f-87c2-4ecf-8437-7e54d4b32cb7",
+    "openverse:a20d7393-8ea8-45a2-8ef7-d33cc109e2c2",
+    "openverse:c971fae6-1dc0-487a-bb96-0c532816543f",
+    "openverse:cb008276-6885-42b6-a7fe-c8c6cafe5614",
+    "openverse:cd35e7f3-8f85-49ee-8d9f-768a8913392d",
+    "openverse:2790b867-575c-47b3-9078-46ef6064bcb3",
+    "openverse:2a759cdc-1e4b-4973-9577-9f558860d09e",
+    "archive:clevelandart-1942.1134-portrait-of-louis-xv",
+    "archive:clevelandart-1942.1154-portrait-of-arthur-w",
+    "openverse:bbee5bc1-bca0-40fe-9f2a-f3694061975b",
+    "openverse:2b247bf3-a81c-4cd9-ae32-2ca970038d3b",
+    "openverse:466d3ba7-791d-4b5e-ab99-d04a389db28c",
+    "openverse:b72401ad-2b61-450e-b346-afff5b65519f",
+    "openverse:6100af6a-e78c-4758-bf1c-315e0bef3061",
+    "archive:mount-wilson-observatory_150-foot-solar-tower_drawing_1979-02-10",
+    "openverse:3aa966d2-18d0-46e6-80c1-d107e6313ac9",
+    "openverse:3e389ea6-4aab-4473-a913-ea2279e4492c",
+    "openverse:e29d2c53-29ca-4698-be4f-caf1a78ba946",
+    "openverse:a6b1a2cd-2849-497a-96d3-7ababebe1e20"
   ],
   "seenContentHashes": [
     "ff8f20c0481cf3cffcf7ce58ffcffcffcd7e",
@@ -433095,6 +434575,24 @@
     "0020027fc180049fffff89f807e0bb1f63e7",
     "1fc1fc0f81f01fc1f81f01f00e80cc13e1fe",
     "fff00000200000800400700ec0ec1fc3ffff",
-    "8388f88f88f88508708f098cffffffffffff"
+    "8388f88f88f88508708f098cffffffffffff",
+    "03c07c0fa0fe7b67f67f479cf9ef00e82c02",
+    "000860fe0f60fc0fc0f61e21e41ccf01901f",
+    "0001f81fc3fc7fe7fe7fe67e03e004000000",
+    "8000069c6b26bc0bb0bb3bf7bf6ae43d63c4",
+    "0ff07f3e3af20700f07f07f8bf8af8ef06f0",
+    "0000008020120fe08f7ef05e4fe6fe6fc7de",
+    "fff7fc8f3e0fe0fc07803803001001db7fff",
+    "fc0ffcdfeffffa5f40f44606200020000000",
+    "f1ff1ff3ffbffbfc07803803803041001001",
+    "eb3e13c17c03e03e03e03e0ff0fe4fe4ff7f",
+    "0003c03de2662f62e636e24620630e3fe3fe",
+    "80180386f87f83f80f847863823809869879",
+    "ffff3fe1fe1ea1c21001838ef81f80fe1000",
+    "ac09c2dc93c93c423ce9dd841a10b10b0096",
+    "ffffede09409213c03f83f83fc1fc1fc1bcf",
+    "00001821c39c0980e80c8f98fb8fbeff7fff",
+    "f1ff4ff4ffdff07f07e07e07c07d0fe0fe07",
+    "effffffff00318c33900420108c37e184000"
   ]
 }
